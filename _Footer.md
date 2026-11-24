@@ -1,0 +1,1 @@
+All examples use **synthetic data**. Privacy: dpo@cml-intl.com · Security reports: [SECURITY.md](https://github.com/mykelu/mh-clinic-docs/blob/main/SECURITY.md) · Standards: [STANDARDS.md](https://github.com/mykelu/mh-clinic-docs/blob/main/STANDARDS.md) · Revised 25 November 2026

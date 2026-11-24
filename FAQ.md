@@ -1,0 +1,115 @@
+# FAQ and Troubleshooting
+
+> **Navigation:** [Home](Home) · [Getting Started](Getting-Started) · [Role Guides](Role-Guides) · [FAQ](FAQ) · [Glossary](Glossary)
+>
+> **Doc ID:** `MHD-WIK-14` · **Type:** Reference · **Audience:** Everyone, grouped by role · **Revised:** 25 November 2026 · All examples use synthetic data.
+
+Questions real users ask, grouped by role. Each answer is short and links to the full procedure. Jump to: [Everyone](#everyone) · [Patient and guardian](#patient-and-guardian) · [Front desk](#front-desk) · [Clinician](#clinician) · [Administrator](#administrator) · [Case manager](#case-manager) · [Corporate sponsor](#corporate-sponsor) · [Helpline](#helpline)
+
+## Everyone
+
+**I signed in but see "no access". What now?**
+Signing in proves who you are; it does not grant access. Ask your administrator to assign your role for the right company and brand.
+
+**My MFA code is rejected.**
+Check that your phone's clock is set automatically, then use the newest code. If you lost your device, contact your administrator; do not share codes with anyone. See [Manual 01](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/01-getting-started-and-mfa.md).
+
+**The screen locked while I was working.**
+Shared workstations lock after 15 minutes idle. Sign in again to continue, and lock your screen when you step away.
+
+**Is any data in these docs real?**
+No. Every example is synthetic.
+
+## Patient and guardian
+
+**I can't find my clinic's sign-in page.**
+Use the brand link your clinic gave you, `/client-access/[brand]`. Each brand has its own page.
+
+**How do I join a video visit?**
+Open your appointment in the portal, complete the **Prepare** step, then join from `/telehealth/[appointmentId]` a few minutes early. Test your camera and microphone first.
+
+**Where are my prescription and certificate?**
+In your portal's documents. Certificates carry a QR code anyone can check without seeing clinical details.
+
+**Can I manage my child's appointments?**
+Yes, once the clinic has verified you as the linked guardian.
+
+**Who do I contact about my personal data?**
+The Data Protection Officer: see [Security and Privacy](Security-and-Privacy).
+
+## Front desk
+
+**The booking won't save and shows a gate message.**
+One of the 8 booking checks failed (hours, shift, room, credential match, buffer, double-booking, HMO eligibility or age/consent). Read the gate named in the message, fix that item or pick another slot. See [Manual 02](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/02-scheduling-and-hmo-operations.md).
+
+**The HMO patient arrived but the LOA is still pending.**
+Keep the visit on hold until the LOA is approved, or offer self-pay with the client's consent, following your clinic's policy.
+
+**Someone cancelled. How do I fill the slot?**
+Open `/staff/waitlist` and offer the slot to the next matching client.
+
+**Why can't I see the clinical note?**
+By design: front desk roles never see clinical notes.
+
+## Clinician
+
+**I can't sign the prescription.**
+Check that your PRC licence and PTR are current (and S2 for regulated medicines) in your profile; an administrator maintains these. Only verified psychiatrists sign prescriptions. See [Manual 03](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/03-clinical-workflows-and-prescribing.md).
+
+**I saved a note and got a conflict message.**
+Someone else changed the record first. Reload, review their change, then re-apply yours. This protects against overwriting.
+
+**A `C-SSRS` screen came back positive. What happens next?**
+It goes to risk triage and the safety follow-up list. Complete or update the collaborative safety plan with the client.
+
+**The evaluation report won't release.**
+Under RA 10029 a psychologist (`RPsy`) must co-sign the psychometrician's (`RPm`) scoring packet before release. See [Manual 04](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/04-assessments-and-specialty-tracks.md).
+
+**The acupuncture session won't close.**
+The needle-count safety lock requires inserted and removed counts to match.
+
+## Administrator
+
+**A new staff member can't be booked.**
+Check, in order: invitation accepted, role granted at `/admin/team-access`, credentials valid at `/admin/professional-credential-validity`, shift and services assigned. Run the booking simulator from the configuration page to see which gate fails.
+
+**How do I see who opened a chart in an emergency?**
+Every `break_glass` access is in `/admin/audit` with the stated reason.
+
+**A report shows `*` instead of a number.**
+That cell has fewer than 5 people and is suppressed to protect privacy.
+
+## Case manager
+
+**A high-risk client missed their appointment.**
+Start outreach from `/staff/risk-triage` and log every attempt (phone, SMS, portal) so the time stamps are recorded. See the [Case Manager guide](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/07-case-manager-and-safety-responder.md).
+
+**How do I bring in other disciplines?**
+Open or update a case episode at `/case-manager/episodes` and add the referral.
+
+## Corporate sponsor
+
+**Why can't I see which employees used the program?**
+Sponsors only ever see aggregates. Individual names, dates and diagnoses are never shown.
+
+**Some departments are blank or show `*`.**
+Groups with fewer than 5 people are suppressed. Widen the date range or combine departments.
+
+## Helpline
+
+**I'm a caller. Do I have to give my name?**
+No. Helpline sessions are anonymous (`ANON-xxxx`). You only share details if you choose a warm referral to the clinic.
+
+**The helpline asks for a passcode or token.**
+The helpline is a benefit for members of a participating program. Use the passcode or member token from your employer or plan. Without one, the page shows national crisis resources instead. In an emergency, call **911**.
+
+**I'm a responder and the desk won't give me the next call.**
+After closing an `L1` (imminent life safety) session you have a mandatory 15-minute cooldown.
+
+---
+
+Not answered here? See the repository [FAQ](https://github.com/mykelu/mh-clinic-docs/blob/main/FAQ.md) or ask your administrator.
+
+---
+
+← Previous: [Role Guide: Corporate Sponsor & HR Viewer](Corporate-Sponsor-Guide) · [Home](Home) · Next: [Glossary](Glossary) →
