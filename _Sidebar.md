@@ -5,9 +5,11 @@
 - [Getting Started](Getting-Started)
 - [FAQ](FAQ)
 - [Short Visual Decks](Short-Deck-Library)
+- [Supporting Screenshot Index](Short-Deck-Library#supporting-screenshots)
 - [Professional Note Decks](Short-Deck-Library#assigned-appointment-notes)
 - [Specialty Prerequisite Decks](Short-Deck-Library#specialty-prerequisites)
 - [Nutrition Chart Draft Decks](Short-Deck-Library#nutrition-chart-drafts)
+- [Neurology and Acupuncture Draft Decks](Short-Deck-Library#neurology-and-acupuncture-drafts)
 
 **Role Guides**
 

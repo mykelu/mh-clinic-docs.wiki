@@ -8,6 +8,8 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 29 November 2026: task and outcome examples
 
+- Added a searchable screenshot gallery and Markdown index for original captures and supporting close-ups.
+- Added six neurology and acupuncture chart-entry, fictional-draft and incomplete-signing guides; later acupuncture screening edits are labeled unsaved.
 - Added three dedicated nutrition-chart entry, unsigned-draft and incomplete-signing decks.
 - Added four specialty prerequisite decks separating preparation, neurologist review, a verification stop and revocation.
 - Added separate psychologist, psychometrician and psychiatrist draft, revision, finalization and correction guides, with explicit record-entry scope and report-release boundaries.

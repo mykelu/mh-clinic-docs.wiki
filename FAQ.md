@@ -181,6 +181,10 @@ No. The [specialty prerequisite decks](Short-Deck-Library#specialty-prerequisite
 
 No. The [nutrition chart decks](Short-Deck-Library#nutrition-chart-drafts) show an unsigned draft and its retained entries after reload. Signing, consultation completion and client sharing are separate.
 
+## Does saving a specialty draft make it ready for signing?
+
+No. The [neurology and acupuncture examples](Short-Deck-Library#neurology-and-acupuncture-drafts) show retained fictional drafts with incomplete-signing limits. Matching count values alone do not establish a reviewed screening decision; the examples do not demonstrate chart signing or consultation completion.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →

@@ -76,6 +76,14 @@ Separate administrator decks show planned specialty types, reviewed neurologist 
 
 Dietitian decks show opening the dedicated chart for an assigned nutrition visit, saving an unsigned draft and checking the incomplete-signing boundary. Fictional recall and weight persist after reload. Generic session notes are unavailable for the shown visit; these examples do not demonstrate signing, consultation completion or client summary sharing.
 
+## Neurology and acupuncture drafts
+
+Each specialty has separate chart-entry, draft-save and incomplete-signing guides. Neurological examples retain fictional findings and an explicit recorded zero. Acupuncture examples retain a fictional count discrepancy and protocol revision, then show an unsaved unresolved-screening state; matching counts alone do not establish a clinical decision. These record examples do not teach assessment, procedure technique or clinical reconciliation, and do not demonstrate signing or consultation completion.
+
+## Supporting screenshots
+
+The [reviewed screenshot index](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/decks/persona-features/screenshots.md) links every original capture, including supporting close-ups, to related task guides. Its searchable HTML gallery works offline after extracting the repository; captured persona, dates, shared examples and separate fictional replays stay labeled.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →
