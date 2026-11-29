@@ -8,6 +8,7 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 29 November 2026: task and outcome examples
 
+- Added seven Accounting persona access paths and separate first-book creation and reviewed Bookkeeper-grant examples.
 - Added standalone CRM role views and separate access grant, import, merge, retention and mobile follow-up examples to the [short deck library](Short-Deck-Library).
 - Added separate booking decisions, pending/changed/confirmed appointment paths and assessment assignment/submission/review status guides.
 - Added separate client intake section and submission guides, including optional answers and clear draft-versus-saved status.

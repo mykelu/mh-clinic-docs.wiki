@@ -38,6 +38,10 @@ Booking guides distinguish a recorded decline, a pending reservation, a moved ap
 
 Standalone CRM examples show its own email/password sign-in and the Administrator, Manager, Member and Read-only workspace views. Administrator guides separate import preview from import, merge preview from the saved merge, and a retention request from its reviewed declined outcome. The mobile follow-up guide checks the saved next step after reload. A role in one workspace does not grant another workspace’s access.
 
+## Accounting book access
+
+Accounting examples separate standalone password entry from book grants. Seven persona paths show the selected book and actual role: owner, finance administrator, bookkeeper, finance approver, auditor, payroll operator and the two-grant payroll reviewer. Separate examples create a first book and grant Bookkeeper access. A fresh book does not demonstrate a financial posting, and ownership alone does not provide ledger or payroll access.
+
 ## Continue reading
 
 For broader context, use [Role Guides](Role-Guides), [Training and Labs](Training-and-Labs), or the [repository visual guide](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/VISUAL_GUIDE.md).

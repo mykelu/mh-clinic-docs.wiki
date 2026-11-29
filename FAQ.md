@@ -141,6 +141,14 @@ Check the selected workspace name and **Your access**. Standalone CRM has its ow
 
 No. Review the import rows or exact merge pair before the separate save action, then check the receipt. A retention request also needs a separate reviewed outcome; the illustrated **Declined** outcome keeps the contact active. Confirm retention and legal decisions with a lawyer or the Data Protection Officer.
 
+## Accounting owners: can ownership do all financial work?
+
+No. Check **Your access to this book** and its available work areas. Ownership and Finance administrator access provide configuration and role management; ledger and payroll work need separate grants. The [Short Deck Library](Short-Deck-Library) shows seven distinct book-access examples.
+
+## Payroll reviewers: why does the example show two grants?
+
+It combines **Finance approver** with **Payroll operator** in the selected book so the reviewer has both journal approval and payroll reading permissions. The preparer cannot approve their own pay run; an empty work queue does not demonstrate a completed review.
+
 
 ---
 
