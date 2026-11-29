@@ -120,6 +120,10 @@ Seven guides distinguish current-state groups, separate collection/refund amount
 
 Three guides distinguish owner-only, Finance administrator-only and Auditor-only access. Their current access cards, configured mapping, retained Pending receipt and offered actions are checked separately. Earlier fixture setup does not establish current staging or independent source-review authority.
 
+## HMO settlement stages
+
+Six guides separate a missing receivable, a mismatched file, a retained draft, the preparer’s unavailable review control, independent evidence review and separate posting with retained allocations. The file is a matching synthetic fixture, not a demonstrated Clinic export or authentic real-world evidence. **Review recorded** and **Posted** remain distinct states.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →

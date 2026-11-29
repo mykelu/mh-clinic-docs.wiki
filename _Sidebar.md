@@ -15,6 +15,7 @@
 - [Opening Imports and Reconciliation](Short-Deck-Library#opening-imports-and-independent-reconciliation)
 - [Receipt Periods and Export Scope](Short-Deck-Library#receipt-periods-and-export-scope)
 - [Isolated Finance Intake Access](Short-Deck-Library#isolated-finance-intake-access)
+- [HMO Settlement Stages](Short-Deck-Library#hmo-settlement-stages)
 - [Professional Note Decks](Short-Deck-Library#assigned-appointment-notes)
 - [Specialty Prerequisite Decks](Short-Deck-Library#specialty-prerequisites)
 - [Nutrition Chart Draft Decks](Short-Deck-Library#nutrition-chart-drafts)

@@ -221,6 +221,10 @@ No. The [receipt-period guides](Short-Deck-Library#receipt-periods-and-export-sc
 
 The [isolated-access guides](Short-Deck-Library#isolated-finance-intake-access) show source configuration without preparation or independent source review under owner-only access. The Finance administrator and Auditor examples each show their own exact grants and offered controls.
 
+## Does saving an HMO settlement draft post it?
+
+No. The [settlement-stage guides](Short-Deck-Library#hmo-settlement-stages) separate preparation, independent evidence review and posting. The example’s matching file and evidence references are fictional.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →
