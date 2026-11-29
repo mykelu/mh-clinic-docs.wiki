@@ -253,6 +253,10 @@ No. The [invoice and evidence guides](Short-Deck-Library#hmo-invoice-issuance-an
 
 The captured author sees a requirement for another company administrator and has no exact-review control for that draft. The [terms guides](Short-Deck-Library#hmo-service-rate-and-document-terms-review) separately show native service-rate and document-setting proposals, another administrator’s review and retained revision 1 after reload; all values are fictional.
 
+## Are case readiness, episode access and the care-gap summary interchangeable?
+
+No. The [case guides](Short-Deck-Library#case-episodes-and-care-gap-review) use distinct coordinator and assigned-episode accounts, preserve saved episode revisions and separate an empty queue filter from privacy-withheld summary counts. The revoked-assignment example shows unavailable access, not restored access or clinical-note authority.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →

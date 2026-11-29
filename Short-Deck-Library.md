@@ -150,6 +150,10 @@ The simplified remittance uploads illustrate file retention; readable PDF conten
 
 Eight guides keep rate and document-setting validation, proposals, author restrictions and independent review separate. The preparer has combined staff grants; the reviewer has administrator-only active staff grants. Each exact reviewed revision retains its fictional values after reload. The service example uses a flat rate, not tier pricing; document percentages and numbering are fictional. Account setup, real tax treatment, invoice issuance and Accounting posting are outside these examples.
 
+## Case episodes and care-gap review
+
+Six guides distinguish coordinator readiness from explicitly assigned case episodes, saved tier/reason updates, empty-filter recovery, the privacy-withheld care-gap matrix and unavailable access after revocation. The professional staff episode account has an explicit brand assignment and no clinical case-note access in the native check. Tier choices are fictional; these guides do not teach clinical triage or demonstrate shared care plans, milestones or restored access.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →
