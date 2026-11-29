@@ -209,6 +209,10 @@ No. The [Finance Intake decks](Short-Deck-Library#finance-intake-and-evidence-co
 
 No. The [source-control guides](Short-Deck-Library#source-pause-and-resumption) show retained earlier receipts, separate pause and resume reasons, and a two-entry history. Reopening does not demonstrate automatic retry or delivery.
 
+## Does a successful opening import check save a journal?
+
+No. The [opening-import guides](Short-Deck-Library#opening-imports-and-independent-reconciliation) separate row checking, draft saving, independent approval, posting and retained reconciliation evidence. Equal totals do not prove that changed source rows match the imported batch.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →

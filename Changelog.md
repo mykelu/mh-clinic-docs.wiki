@@ -8,6 +8,7 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 30 November 2026
 
+- Added ten opening-import, validation-recovery, exact-source comparison, export and independent-signoff guides.
 - Added four source pause, resumption, staging-availability and retained-history guides.
 - Added 14 Finance Intake, source-review, scoped-query, journal-reversal and retained evidence-correction guides.
 

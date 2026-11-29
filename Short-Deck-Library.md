@@ -108,6 +108,10 @@ Separate guides cover source mapping, manual staging, independent acceptance/rej
 
 Four source-control guides show a reasoned pause, the resulting source-specific staging choices, a separate reasoned resumption and a reviewer’s retained two-entry status history. Earlier staged receipts remain available. Reopening a source does not prove that new events were delivered or retried.
 
+## Opening imports and independent reconciliation
+
+Ten guides separate unsaved row checks, header and formula recovery, changed-input invalidation and saved drafts from exact posted-batch reconciliation. A changed source line can leave totals equal while preventing signoff. The download and independent-evidence guides check the exact comparison scope and the retained signoff; they do not demonstrate external filing or audit certification.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →
