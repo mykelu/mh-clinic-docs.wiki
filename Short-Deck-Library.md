@@ -2,7 +2,7 @@
 
 > **Navigation:** [Home](Home) · [Getting Started](Getting-Started) · [Role Guides](Role-Guides) · [FAQ](FAQ)
 >
-> **Doc ID:** `MHD-WIK-20` · **Type:** Reference · **Audience:** Everyone · **Revised:** 29 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-WIK-20` · **Type:** Reference · **Audience:** Everyone · **Revised:** 30 November 2026 · All examples use synthetic data.
 
 Use the [short deck library](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/decks/04-persona-feature-library.md) when you want one persona, one task and one outcome. Exported guides have Markdown, a browser presentation, a printable PDF and an editable PowerPoint file.
 
@@ -99,6 +99,10 @@ Separate decks show posted payable/receivable registration, an unissued invoice 
 ## Settlement allocations and remaining balances
 
 Separate decks show saved credits, offered receipts, supplier payments and refunds against posted evidence. Two rejection paths keep journal availability distinct from refundable cash, while an exhausted receipt list does not imply that the document is settled. Current history and original internal invoice totals remain distinct from the changing open balance; these examples do not initiate external transfers or establish customer issuance.
+
+## Finance Intake and evidence corrections
+
+Separate guides cover source mapping, manual staging, independent acceptance/rejection, exact-source scope and empty matching-journal states. Journal links, native reversal preparation/posting, reversed-evidence review and reasoned replacement have distinct outcomes. The two-entry history preserves earlier evidence, and the rejection path uses its own fictional source record. A staged receipt does not prove cash collection or external delivery.
 
 ---
 

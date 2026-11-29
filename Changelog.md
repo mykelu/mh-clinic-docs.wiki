@@ -2,9 +2,13 @@
 
 > **Navigation:** [Home](Home) · [Getting Started](Getting-Started) · [Role Guides](Role-Guides) · [FAQ](FAQ) · [Glossary](Glossary)
 >
-> **Doc ID:** `MHD-WIK-19` · **Type:** Reference · **Audience:** Everyone · **Revised:** 29 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-WIK-19` · **Type:** Reference · **Audience:** Everyone · **Revised:** 30 November 2026 · All examples use synthetic data.
 
 Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](https://github.com/mykelu/mh-clinic-docs/blob/main/CHANGELOG.md).
+
+## 30 November 2026
+
+- Added 14 Finance Intake, source-review, scoped-query, journal-reversal and retained evidence-correction guides.
 
 ## 29 November 2026: task and outcome examples
 

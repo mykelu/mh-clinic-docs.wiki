@@ -2,7 +2,7 @@
 
 > **Navigation:** [Home](Home) · [Getting Started](Getting-Started) · [Role Guides](Role-Guides) · [FAQ](FAQ) · [Glossary](Glossary)
 >
-> **Doc ID:** `MHD-WIK-14` · **Type:** Reference · **Audience:** Everyone, grouped by role · **Revised:** 29 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-WIK-14` · **Type:** Reference · **Audience:** Everyone, grouped by role · **Revised:** 30 November 2026 · All examples use synthetic data.
 
 Questions real users ask, grouped by role. Each answer is short and links to the full procedure. Jump to: [Everyone](#everyone) · [Patient and guardian](#patient-and-guardian) · [Front desk](#front-desk) · [Clinician](#clinician) · [Administrator](#administrator) · [Case manager](#case-manager) · [Corporate sponsor](#corporate-sponsor) · [Helpline](#helpline)
 
@@ -200,6 +200,10 @@ No. The [invoice-state decks](Short-Deck-Library#posted-documents-and-internal-i
 ## Why did a refund increase the open receivable?
 
 A refund allocation adds its amount back after a recorded cash settlement. The [settlement decks](Short-Deck-Library#settlement-allocations-and-remaining-balances) distinguish credits, receipts, refunds and rejected attempts while preserving the original internal invoice total. They allocate posted evidence rather than initiating transfers.
+
+## Does accepting a Finance Intake receipt post its journal?
+
+No. The [Finance Intake decks](Short-Deck-Library#finance-intake-and-evidence-corrections) separate staging, independent source review and a saved link to eligible posted evidence. Earlier journal relationships remain available after a reviewed correction.
 
 ---
 
