@@ -8,6 +8,7 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 30 November 2026
 
+- Added seven HMO invoice issuance, native download and retained remittance-evidence guides.
 - Added nine HMO statement preparation, same-save recovery, native download and retained payer-confirmation guides.
 - Added five HMO referral-preview, validation, Requested-state, filter-recovery and missing-statement-link guides.
 - Added five HMO entrance, sign-in-option, assigned-program and unmatched-branch recovery guides.

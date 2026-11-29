@@ -140,6 +140,12 @@ Five guides separate paste preview and explicit field application, incomplete-pr
 
 Nine guides separate an empty completed-visit period, fictional previews and printable downloads, no-write review, recovery of the same save, submission and the assigned payer’s review, native statement download and retained confirmation. The clinic grants are combined; the payer is a separate account with an assigned contract and no active staff grants. Rates are fictional. Confirmation does not issue an invoice or record payment; the missing-link guide remains a separate boundary case.
 
+## HMO invoice issuance and remittance evidence
+
+Seven guides separate missing invoice terms, review without issuance, explicit issuance and its retained record, native issued-invoice download, remittance input review, recording and retained file downloads. Fictional terms setup and independent approval are outside these examples. The synthetic files illustrate retention, not authenticity, bank settlement, tax eligibility or Accounting posting; clinic grants remain combined.
+
+
+The simplified remittance uploads illustrate file retention; readable PDF contents are not demonstrated.
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →

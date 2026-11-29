@@ -245,6 +245,10 @@ Clear the nonmatching search and refresh to check the existing request. For a st
 
 No. The [statement guides](Short-Deck-Library#hmo-statement-preparation-and-payer-confirmation) separate clinic preview, explicit save and submission from the assigned payer’s review, download and **Confirm statement** action. The fictional confirmation remains after reload but does not issue an invoice or record payment.
 
+## Does payer confirmation or recorded remittance evidence establish payment?
+
+No. The [invoice and evidence guides](Short-Deck-Library#hmo-invoice-issuance-and-remittance-evidence) separate confirmation, explicit invoice issuance, evidence recording and retained file downloads. The fictional examples do not authenticate financial documents, verify bank settlement or post an Accounting settlement; the simplified uploads illustrate retention, and readable PDF contents are not demonstrated.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →
