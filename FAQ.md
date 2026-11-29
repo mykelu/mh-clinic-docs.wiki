@@ -17,6 +17,9 @@ No. Import, matching and independent reconciliation are separate actions. The [S
 **Do saved accounting close checks show current readiness?**
 No. Saved checks describe the selected historical close; a later reopening and current readiness need separate review. The [Short Deck Library](Short-Deck-Library) separates these paths and explains the combined access needed to close or reopen.
 
+**Does statutory module acceptance release an edition or file it externally?**
+No. The fictional example remains **Acceptance recorded · awaiting release**. The [Short Deck Library](Short-Deck-Library) separates independent review, current-designation signoff and acceptance from release or filing.
+
 **Are all planned guides finished?**
 No. The library shows pending content review and screenshot gaps separately from checked exports. A preview or unavailable screen does not demonstrate a live clinical service.
 

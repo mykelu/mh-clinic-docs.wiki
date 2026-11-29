@@ -54,6 +54,10 @@ Separate bank guides cover CSV import, rejected-header recovery, offered posted-
 
 Period guides separate configuration, current readiness blockers, closing, reopening and saved close snapshots. The illustrated owner also holds Bookkeeper access; configuration authority alone does not provide ledger access. Historical saved checks describe their selected close, even when the period has since reopened.
 
+## Statutory preparation and review evidence
+
+Statutory guides separate drafting, contribution-schedule attachment, independent configuration review, owner designation, accountant signoff, module acceptance and designation revocation. The signatory example requires Finance approver access plus a current owner-recorded statutory designation. All sources, qualification references and contribution amounts are fictional; acceptance remains awaiting release and does not demonstrate a completed filing. See the [repository glossary](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md) for terminology.
+
 ## Continue reading
 
 For broader context, use [Role Guides](Role-Guides), [Training and Labs](Training-and-Labs), or the [repository visual guide](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/VISUAL_GUIDE.md).
