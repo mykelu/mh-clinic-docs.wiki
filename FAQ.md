@@ -11,6 +11,9 @@ Questions real users ask, grouped by role. Each answer is short and links to the
 **Can I choose a short guide for my role and task?**
 Yes. Open the [Short Deck Library](Short-Deck-Library). Exported guides have HTML, PDF, editable PowerPoint and Markdown versions.
 
+**Does importing a bank statement reconcile it?**
+No. Import, matching and independent reconciliation are separate actions. The [Short Deck Library](Short-Deck-Library) also separates reopening a reconciliation from removing a match.
+
 **Are all planned guides finished?**
 No. The library shows pending content review and screenshot gaps separately from checked exports. A preview or unavailable screen does not demonstrate a live clinical service.
 

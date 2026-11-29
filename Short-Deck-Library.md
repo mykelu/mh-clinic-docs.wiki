@@ -46,6 +46,10 @@ Accounting examples separate standalone password entry from book grants. Seven p
 
 Opening-journal guides separate balanced previews, incomplete-line feedback, unequal totals, saved drafts, independent approval and posting. Empty approval and posting queues apply only to the selected book and view. Payroll guides separate manual preparation, independent review and linking an already posted matching journal, with explicit minor-unit examples.
 
+## Bank statements and corrections
+
+Separate bank guides cover CSV import, rejected-header recovery, offered posted-line matching and independent reconciliation. Correction guides distinguish reopening a reconciled statement from removing an incorrect match; neither action reverses its posted journal. Images show synthetic minor-unit balances, reasons and saved statement evidence.
+
 ## Continue reading
 
 For broader context, use [Role Guides](Role-Guides), [Training and Labs](Training-and-Labs), or the [repository visual guide](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/VISUAL_GUIDE.md).
