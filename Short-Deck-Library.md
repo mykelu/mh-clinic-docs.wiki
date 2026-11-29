@@ -26,6 +26,10 @@ The checked library includes staff sign-in choices, current pilot availability n
 
 Service catalog guides separately illustrate reviewing without saving, confirmed creation, duration validation, fresh review after an edit and retained duplicate-code conflicts. A comparison is not a save receipt.
 
+## Client intake examples
+
+Separate short decks cover the five optional intake sections, first submission and saving an update. Navigation keeps answers in the tab; confirmed submission saves to the clinic record. **Submitted for professional review.** does not mean professional review is complete.
+
 ## Continue reading
 
 For broader context, use [Role Guides](Role-Guides), [Training and Labs](Training-and-Labs), or the [repository visual guide](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/VISUAL_GUIDE.md).
