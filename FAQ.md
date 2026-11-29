@@ -205,6 +205,10 @@ A refund allocation adds its amount back after a recorded cash settlement. The [
 
 No. The [Finance Intake decks](Short-Deck-Library#finance-intake-and-evidence-corrections) separate staging, independent source review and a saved link to eligible posted evidence. Earlier journal relationships remain available after a reviewed correction.
 
+## Does pausing Finance Intake delete earlier receipts?
+
+No. The [source-control guides](Short-Deck-Library#source-pause-and-resumption) show retained earlier receipts, separate pause and resume reasons, and a two-entry history. Reopening does not demonstrate automatic retry or delivery.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →

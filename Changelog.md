@@ -8,6 +8,7 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 30 November 2026
 
+- Added four source pause, resumption, staging-availability and retained-history guides.
 - Added 14 Finance Intake, source-review, scoped-query, journal-reversal and retained evidence-correction guides.
 
 ## 29 November 2026: task and outcome examples

@@ -104,6 +104,10 @@ Separate decks show saved credits, offered receipts, supplier payments and refun
 
 Separate guides cover source mapping, manual staging, independent acceptance/rejection, exact-source scope and empty matching-journal states. Journal links, native reversal preparation/posting, reversed-evidence review and reasoned replacement have distinct outcomes. The two-entry history preserves earlier evidence, and the rejection path uses its own fictional source record. A staged receipt does not prove cash collection or external delivery.
 
+## Source pause and resumption
+
+Four source-control guides show a reasoned pause, the resulting source-specific staging choices, a separate reasoned resumption and a reviewer’s retained two-entry status history. Earlier staged receipts remain available. Reopening a source does not prove that new events were delivered or retried.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →
