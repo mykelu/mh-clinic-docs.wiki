@@ -149,6 +149,14 @@ No. Check **Your access to this book** and its available work areas. Ownership a
 
 It combines **Finance approver** with **Payroll operator** in the selected book so the reviewer has both journal approval and payroll reading permissions. The preparer cannot approve their own pay run; an empty work queue does not demonstrate a completed review.
 
+## Bookkeepers: is a balanced preview a posted journal?
+
+Preview, draft saving, independent approval and posting are separate actions. Check the receipt and current journal state; approval can still leave a journal displaying **draft** before eligible posting. See the [Short Deck Library](Short-Deck-Library) for the separate actions and validation outcomes.
+
+## Payroll users: what do the example amounts mean?
+
+The input rows use **minor units**: salary `1000` plus allowance `250`, less deduction `100`, gives net `1150`, or PHP 11.50 in the example. Independent review checks the employee and journal details, while linkage requires an already posted matching journal. Use your team’s reviewed figures for the selected period.
+
 
 ---
 

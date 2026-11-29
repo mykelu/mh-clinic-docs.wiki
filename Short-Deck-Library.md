@@ -42,6 +42,10 @@ Standalone CRM examples show its own email/password sign-in and the Administrato
 
 Accounting examples separate standalone password entry from book grants. Seven persona paths show the selected book and actual role: owner, finance administrator, bookkeeper, finance approver, auditor, payroll operator and the two-grant payroll reviewer. Separate examples create a first book and grant Bookkeeper access. A fresh book does not demonstrate a financial posting, and ownership alone does not provide ledger or payroll access.
 
+## Journal and payroll outcomes
+
+Opening-journal guides separate balanced previews, incomplete-line feedback, unequal totals, saved drafts, independent approval and posting. Empty approval and posting queues apply only to the selected book and view. Payroll guides separate manual preparation, independent review and linking an already posted matching journal, with explicit minor-unit examples.
+
 ## Continue reading
 
 For broader context, use [Role Guides](Role-Guides), [Training and Labs](Training-and-Labs), or the [repository visual guide](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/VISUAL_GUIDE.md).
