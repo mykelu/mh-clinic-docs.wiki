@@ -281,6 +281,10 @@ No. The [configuration guides](Short-Deck-Library#accounting-book-configuration)
 
 No. The [posting-rule guides](Short-Deck-Library#posting-rule-authors-and-reviewers) separate retained Draft, below/at-threshold samples, author withdrawal and a different Finance approver’s explicit publication of a separate replacement. Empty current review queues preserve version history. Fictional thresholds and source references are not real policy advice or journal posting.
 
+## Does a covered CRM control illustrate every outcome?
+
+No. The [CRM control mappings](Short-Deck-Library#crm-control-coverage) reuse three exact Administrator examples: granting Manager access, merging a reviewed contact pair and recording a declined retention outcome. Other role combinations and disposition choices remain separate work.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →

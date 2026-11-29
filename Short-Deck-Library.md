@@ -178,6 +178,10 @@ Fourteen guides separate unsaved preparation, rejected time-zone feedback and re
 
 Twenty guides distinguish unsaved proposals, retained Draft versions, below/at-threshold comparison, author publication boundaries, reasoned withdrawal and a separate replacement’s independent publication. Exact owner-only and Finance administrator-only author scopes use separate books; an isolated Finance approver inspects history, compares and publishes the owner-book replacement. Empty current review queues remain distinct from retained version history and dated published-rule reads. Policy values and provenance are fictional; the examples do not post journals or certify real policies.
 
+## CRM control coverage
+
+Three Administrator controls reuse existing Manager-grant, reviewed contact-pair merge and declined-retention guides. The coverage map records the exact checked examples, preserving separate work for other grants, roles, merge outcomes and completed disposition. The deck and screenshot totals are unchanged by these mappings.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →
