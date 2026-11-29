@@ -146,6 +146,10 @@ Seven guides separate missing invoice terms, review without issuance, explicit i
 
 
 The simplified remittance uploads illustrate file retention; readable PDF contents are not demonstrated.
+## HMO service-rate and document-terms review
+
+Eight guides keep rate and document-setting validation, proposals, author restrictions and independent review separate. The preparer has combined staff grants; the reviewer has administrator-only active staff grants. Each exact reviewed revision retains its fictional values after reload. The service example uses a flat rate, not tier pricing; document percentages and numbering are fictional. Account setup, real tax treatment, invoice issuance and Accounting posting are outside these examples.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →

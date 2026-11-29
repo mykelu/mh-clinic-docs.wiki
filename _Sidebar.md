@@ -21,6 +21,7 @@
 - [HMO Referral Preparation and Request Review](Short-Deck-Library#hmo-referral-preparation-and-request-review)
 - [HMO Statement Preparation and Payer Confirmation](Short-Deck-Library#hmo-statement-preparation-and-payer-confirmation)
 - [HMO Invoice Issuance and Remittance Evidence](Short-Deck-Library#hmo-invoice-issuance-and-remittance-evidence)
+- [HMO Service-Rate and Document-Terms Review](Short-Deck-Library#hmo-service-rate-and-document-terms-review)
 - [Professional Note Decks](Short-Deck-Library#assigned-appointment-notes)
 - [Specialty Prerequisite Decks](Short-Deck-Library#specialty-prerequisites)
 - [Nutrition Chart Draft Decks](Short-Deck-Library#nutrition-chart-drafts)

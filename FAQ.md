@@ -249,6 +249,10 @@ No. The [statement guides](Short-Deck-Library#hmo-statement-preparation-and-paye
 
 No. The [invoice and evidence guides](Short-Deck-Library#hmo-invoice-issuance-and-remittance-evidence) separate confirmation, explicit invoice issuance, evidence recording and retained file downloads. The fictional examples do not authenticate financial documents, verify bank settlement or post an Accounting settlement; the simplified uploads illustrate retention, and readable PDF contents are not demonstrated.
 
+## Can an administrator review their own HMO terms draft?
+
+The captured author sees a requirement for another company administrator and has no exact-review control for that draft. The [terms guides](Short-Deck-Library#hmo-service-rate-and-document-terms-review) separately show native service-rate and document-setting proposals, another administrator’s review and retained revision 1 after reload; all values are fictional.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →
