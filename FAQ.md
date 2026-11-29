@@ -257,6 +257,10 @@ The captured author sees a requirement for another company administrator and has
 
 No. The [case guides](Short-Deck-Library#case-episodes-and-care-gap-review) use distinct coordinator and assigned-episode accounts, preserve saved episode revisions and separate an empty queue filter from privacy-withheld summary counts. The revoked-assignment example shows unavailable access, not restored access or clinical-note authority.
 
+## Does sharing a care plan grant editing or milestone-evidence access?
+
+The [shared-plan guides](Short-Deck-Library#shared-care-plans-and-milestone-history) show the selected treating psychologist reading the goal, stages and assigned task without those controls. Clearing membership also unassigns that person’s task in the draft; after save, the recipient has no plan readback, while the manager retains the changed plan and milestone history.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →

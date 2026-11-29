@@ -154,6 +154,10 @@ Eight guides keep rate and document-setting validation, proposals, author restri
 
 Six guides distinguish coordinator readiness from explicitly assigned case episodes, saved tier/reason updates, empty-filter recovery, the privacy-withheld care-gap matrix and unavailable access after revocation. The professional staff episode account has an explicit brand assignment and no clinical case-note access in the native check. Tier choices are fictional; these guides do not teach clinical triage or demonstrate shared care plans, milestones or restored access.
 
+## Shared care plans and milestone history
+
+Nine guides separate unsaved preparation, explicit plan save with retained data, the selected psychologist’s read-only view, dated Completed/Voided milestones, dependent task unassignment and saved membership withdrawal. The empty recipient views before membership and after withdrawal have separate guides. Case assignment, plan membership, task assignment, milestone evidence and clinical-history access remain distinct; all examples and qualification records are fictional.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →
