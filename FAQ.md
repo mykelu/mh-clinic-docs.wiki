@@ -265,6 +265,10 @@ The [shared-plan guides](Short-Deck-Library#shared-care-plans-and-milestone-hist
 
 No. The [current-status guides](Short-Deck-Library#current-integration-status-lookup) read the selected brand’s exact fictional collection, refund or referral evidence. Separate validation and simulated retry examples do not execute financial actions, authenticate a real transfer or establish a clinical outcome.
 
+## Does recording an appointment-outreach request contact the client?
+
+No. The [request guides](Short-Deck-Library#appointment-outreach-request-records) distinguish **Recorded in Clinic** from downstream delivery, attempted contact and client contact. The simulated lost-response example uses **Retry same request** and retains one entry; the illustrated appointment fields remain unchanged.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →

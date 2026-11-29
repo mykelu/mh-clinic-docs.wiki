@@ -25,6 +25,7 @@
 - [Case Episodes and Care-Gap Review](Short-Deck-Library#case-episodes-and-care-gap-review)
 - [Shared Care Plans and Milestone History](Short-Deck-Library#shared-care-plans-and-milestone-history)
 - [Current Integration-Status Lookup](Short-Deck-Library#current-integration-status-lookup)
+- [Appointment-Outreach Request Records](Short-Deck-Library#appointment-outreach-request-records)
 - [Professional Note Decks](Short-Deck-Library#assigned-appointment-notes)
 - [Specialty Prerequisite Decks](Short-Deck-Library#specialty-prerequisites)
 - [Nutrition Chart Draft Decks](Short-Deck-Library#nutrition-chart-drafts)

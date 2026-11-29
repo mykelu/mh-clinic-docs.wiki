@@ -162,6 +162,10 @@ Nine guides separate unsaved preparation, explicit plan save with retained data,
 
 Twelve guides separate exact collection, refund and referral outcomes from local-reference validation and retrying a simulated temporary destination failure. **No receipt**, **Received**, **Posted**, **Reconciled**, **Reversed**, **Delivery unconfirmed** and **Follow-up recorded** keep their specific meanings. The account has combined administrator, coordinator and professional staff grants. Checking a source reads current evidence; it does not perform delivery, financial posting, bank reconciliation or referral follow-up.
 
+## Appointment-outreach request records
+
+Seven guides distinguish missing appointment context, empty history, unsaved preparation, retained follow-up and other-contact requests, same-request recovery after a simulated lost response and unavailable scope rechecking. **Recorded in Clinic** remains distinct from CRM delivery and contact outcomes. The captured account has coordinator and professional grants; appointment fields remain unchanged, training references are minimized, and unavailable access is not illustrated as restored.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →
