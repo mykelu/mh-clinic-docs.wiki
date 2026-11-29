@@ -34,6 +34,10 @@ Separate short decks cover the five optional intake sections, first submission a
 
 Booking guides distinguish a recorded decline, a pending reservation, a moved appointment, a changed-appointment notice and confirmation of the reviewed replacement. Assessment guides distinguish coordinator assignment, client submission, saved professional observations and the status each persona can see. The example assessment is invented and has no clinical meaning.
 
+## CRM roles and saved outcomes
+
+Standalone CRM examples show its own email/password sign-in and the Administrator, Manager, Member and Read-only workspace views. Administrator guides separate import preview from import, merge preview from the saved merge, and a retention request from its reviewed declined outcome. The mobile follow-up guide checks the saved next step after reload. A role in one workspace does not grant another workspace’s access.
+
 ## Continue reading
 
 For broader context, use [Role Guides](Role-Guides), [Training and Labs](Training-and-Labs), or the [repository visual guide](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/VISUAL_GUIDE.md).

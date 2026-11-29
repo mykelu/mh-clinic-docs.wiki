@@ -133,6 +133,14 @@ No. Check the current appointment status. A recorded decline reserves no time, a
 
 No. Assignment, client submission and saved professional observations are separate actions. The client task and coordinator panel show their respective status views. The short decks use an invented exercise rather than a licensed clinical questionnaire.
 
+## CRM users: which role applies to this workspace?
+
+Check the selected workspace name and **Your access**. Standalone CRM has its own email/password sign-in; the [Short Deck Library](Short-Deck-Library) shows separate Administrator, Manager, Member and Read-only views. A role in one workspace does not grant access to another.
+
+## CRM administrators: is a preview the saved result?
+
+No. Review the import rows or exact merge pair before the separate save action, then check the receipt. A retention request also needs a separate reviewed outcome; the illustrated **Declined** outcome keeps the contact active. Confirm retention and legal decisions with a lawyer or the Data Protection Officer.
+
 
 ---
 
