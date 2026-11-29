@@ -2,9 +2,14 @@
 
 > **Navigation:** [Home](Home) · [Getting Started](Getting-Started) · [Role Guides](Role-Guides) · [FAQ](FAQ) · [Glossary](Glossary)
 >
-> **Doc ID:** `MHD-WIK-19` · **Type:** Reference · **Audience:** Everyone · **Revised:** 25 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-WIK-19` · **Type:** Reference · **Audience:** Everyone · **Revised:** 29 November 2026 · All examples use synthetic data.
 
 Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](https://github.com/mykelu/mh-clinic-docs/blob/main/CHANGELOG.md).
+
+## 29 November 2026
+
+- Added the [Short Deck Library](Short-Deck-Library) front door, four-format guidance and links to screenshot coverage.
+- Updated the Home page, FAQ and sidebar; corrected the sidebar’s two repository shortcuts.
 
 ## 25 November 2026
 
@@ -13,4 +18,4 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ---
 
-← Previous: [Security and Privacy](Security-and-Privacy) · [Home](Home)
+← Previous: [Short Deck Library](Short-Deck-Library) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Home](Home) →

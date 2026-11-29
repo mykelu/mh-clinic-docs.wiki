@@ -1,10 +1,13 @@
 **[Home](Home)**
 
 **Start**
+
 - [Getting Started](Getting-Started)
 - [FAQ](FAQ)
+- [Short Visual Decks](Short-Deck-Library)
 
 **Role Guides**
+
 - [All roles](Role-Guides)
 - [Company & Branch Administrator](Administrator-Guide)
 - [Front Desk Coordinator](Front-Desk-Guide)
@@ -18,6 +21,7 @@
 - [Corporate Sponsor & HR Viewer](Corporate-Sponsor-Guide)
 
 **Reference**
+
 - [Glossary](Glossary)
 - [Features Overview](Features-Overview)
 - [Training and Labs](Training-and-Labs)
@@ -25,5 +29,6 @@
 - [Changelog](Changelog)
 
 **Repository**
-- {r("README.md","Knowledge base")}
-- {r("STANDARDS.md","Documentation standards")}
+
+- [Knowledge base](https://github.com/mykelu/mh-clinic-docs/blob/main/README.md)
+- [Documentation standards](https://github.com/mykelu/mh-clinic-docs/blob/main/STANDARDS.md)

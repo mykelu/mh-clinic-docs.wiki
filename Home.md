@@ -2,13 +2,15 @@
 
 > **Navigation:** [Home](Home) · [Getting Started](Getting-Started) · [Role Guides](Role-Guides) · [FAQ](FAQ) · [Glossary](Glossary)
 >
-> **Doc ID:** `MHD-WIK-01` · **Type:** Reference · **Audience:** Everyone · **Revised:** 25 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-WIK-01` · **Type:** Reference · **Audience:** Everyone · **Revised:** 29 November 2026 · All examples use synthetic data.
 
 Welcome to the **MH-Clinic wiki**, the friendly front door to the MH-Clinic knowledge base. MH-Clinic is a multi-tenant platform for mental health, integrative medicine and institutional counseling in the Philippines. It covers scheduling, clinical documentation, prescribing, assessments, billing and HMO operations, case management, an anonymous helpline, and reporting.
 
 The wiki gives you short answers and points you to the full manuals in the [knowledge base repository](https://github.com/mykelu/mh-clinic-docs/blob/main/README.md).
 
 ## Start here
+
+- [Short Visual Decks](Short-Deck-Library): choose a persona and task, then use HTML, PDF, PowerPoint or Markdown.
 
 | If you are… | Go to |
 | :--- | :--- |
@@ -36,4 +38,4 @@ The wiki gives you short answers and points you to the full manuals in the [know
 
 ---
 
-[Home](Home) · Next: [Getting Started](Getting-Started) →
+← Previous: [Role Guides](Role-Guides) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Getting Started](Getting-Started) →

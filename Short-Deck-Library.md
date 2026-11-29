@@ -1,0 +1,29 @@
+# Persona and Feature Short Deck Library
+
+> **Navigation:** [Home](Home) · [Getting Started](Getting-Started) · [Role Guides](Role-Guides) · [FAQ](FAQ)
+>
+> **Doc ID:** `MHD-WIK-20` · **Type:** Reference · **Audience:** Everyone · **Revised:** 29 November 2026 · All examples use synthetic data.
+
+Use the [short deck library](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/decks/04-persona-feature-library.md) when you want one persona, one task and one outcome. Exported guides have Markdown, a browser presentation, a printable PDF and an editable PowerPoint file.
+
+## Find your guide
+
+1. Open the [library and format links](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/decks/04-persona-feature-library.md).
+2. Choose your persona, application and task. Your actual role, assignment and permissions still apply.
+3. Read the expected result before continuing to another task.
+
+To use the HTML library offline, download and extract the repository, then open `decks/persona-features/index.html`. Keep the extracted folders together so screenshots load.
+
+## Understand coverage
+
+The library is expanding. The [coverage tracker](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/decks/persona-features/coverage.csv) separates exported guides from paths still needing content review, screenshots or export checks. A planned path is not a finished guide, and a captured click does not prove success.
+
+Screenshots use fictional records. Contact details are anonymized and setup values are hidden. Captions identify shared interface examples. Preview and unavailable screens show the current boundary rather than a live clinical service.
+
+## Continue reading
+
+For broader context, use [Role Guides](Role-Guides), [Training and Labs](Training-and-Labs), or the [repository visual guide](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/VISUAL_GUIDE.md).
+
+---
+
+← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →

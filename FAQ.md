@@ -2,11 +2,17 @@
 
 > **Navigation:** [Home](Home) · [Getting Started](Getting-Started) · [Role Guides](Role-Guides) · [FAQ](FAQ) · [Glossary](Glossary)
 >
-> **Doc ID:** `MHD-WIK-14` · **Type:** Reference · **Audience:** Everyone, grouped by role · **Revised:** 25 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-WIK-14` · **Type:** Reference · **Audience:** Everyone, grouped by role · **Revised:** 29 November 2026 · All examples use synthetic data.
 
 Questions real users ask, grouped by role. Each answer is short and links to the full procedure. Jump to: [Everyone](#everyone) · [Patient and guardian](#patient-and-guardian) · [Front desk](#front-desk) · [Clinician](#clinician) · [Administrator](#administrator) · [Case manager](#case-manager) · [Corporate sponsor](#corporate-sponsor) · [Helpline](#helpline)
 
 ## Everyone
+
+**Can I choose a short guide for my role and task?**
+Yes. Open the [Short Deck Library](Short-Deck-Library). Exported guides have HTML, PDF, editable PowerPoint and Markdown versions.
+
+**Are all planned guides finished?**
+No. The library shows pending content review and screenshot gaps separately from checked exports. A preview or unavailable screen does not demonstrate a live clinical service.
 
 **I signed in but see "no access". What now?**
 Signing in proves who you are; it does not grant access. Ask your administrator to assign your role for the right company and brand.
@@ -106,10 +112,9 @@ The helpline is a benefit for members of a participating program. Use the passco
 **I'm a responder and the desk won't give me the next call.**
 After closing an `L1` (imminent life safety) session you have a mandatory 15-minute cooldown.
 
----
 
 Not answered here? See the repository [FAQ](https://github.com/mykelu/mh-clinic-docs/blob/main/FAQ.md) or ask your administrator.
 
 ---
 
-← Previous: [Role Guide: Corporate Sponsor & HR Viewer](Corporate-Sponsor-Guide) · [Home](Home) · Next: [Glossary](Glossary) →
+← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →
