@@ -60,6 +60,10 @@ Statutory guides separate drafting, contribution-schedule attachment, independen
 
 Separate role-access guides show the actual isolated book grants, a payroll-only unavailable workspace and a currently designated signatory whose edition still lacks book setup and current configuration review. A role that can view the page may lack drafting or review authority, and visible configuration-review controls do not establish edition readiness. Other statutory and withholding tasks remain separate.
 
+## Assigned appointment notes
+
+Psychotherapist, counselor and coach each have separate draft-save, saved-change, finalization and reasoned-correction guides using their own fictional appointment. A draft is not a finalized note; a later addendum preserves earlier versions. Basic note examples do not demonstrate institutional chart reviews, prescription or certificate signing, or consultation attestation.
+
 ## Continue reading
 
 For broader context, use [Role Guides](Role-Guides), [Training and Labs](Training-and-Labs), or the [repository visual guide](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/VISUAL_GUIDE.md).

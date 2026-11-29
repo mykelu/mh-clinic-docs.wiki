@@ -8,6 +8,7 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 29 November 2026: task and outcome examples
 
+- Added 12 assigned-appointment note guides for psychotherapist, counselor and coach, separating drafts, revisions, finalization and retained reasoned corrections.
 - Added eight statutory role-access and prerequisite guides, including payroll-only unavailable access and current designation with missing signoff prerequisites.
 - Added seven statutory-preparation guides with separate access combinations and an explicit acceptance-awaiting-release outcome; sources, qualifications and contribution inputs are fictional.
 - Added five period guides for configuration, close blockers, closing, reopening and saved historical close checks, with explicit combined-access requirements.

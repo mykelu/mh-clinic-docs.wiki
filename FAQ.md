@@ -8,6 +8,9 @@ Questions real users ask, grouped by role. Each answer is short and links to the
 
 ## Everyone
 
+**Does saving a session note finalize it, and can I correct a locked note?**
+Saving a draft or draft changes is separate from **Finalize and lock**. The author’s **Append addendum** action records a reasoned correction while preserving earlier versions; the [Short Deck Library](Short-Deck-Library) shows these as separate tasks for three professional personas.
+
 **Does statutory page access or a reviewer designation make an edition ready?**
 No. The [Short Deck Library](Short-Deck-Library) separates actual book grants, owner-only designation and missing setup or review prerequisites. A payroll-only bookmark can show **Accounting record not found.**; check the selected book and session before asking about appropriate access.
 
