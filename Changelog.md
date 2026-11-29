@@ -8,6 +8,7 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 29 November 2026: task and outcome examples
 
+- Added five period guides for configuration, close blockers, closing, reopening and saved historical close checks, with explicit combined-access requirements.
 - Added six bank-statement guides covering CSV import and header recovery, matching, independent reconciliation, reopening and match removal.
 - Added opening-journal validation, preview, draft, independent approval, posting and empty-queue examples, plus payroll preparation, review and posted-journal linkage.
 - Added seven Accounting persona access paths and separate first-book creation and reviewed Bookkeeper-grant examples.

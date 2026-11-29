@@ -14,6 +14,9 @@ Yes. Open the [Short Deck Library](Short-Deck-Library). Exported guides have HTM
 **Does importing a bank statement reconcile it?**
 No. Import, matching and independent reconciliation are separate actions. The [Short Deck Library](Short-Deck-Library) also separates reopening a reconciliation from removing a match.
 
+**Do saved accounting close checks show current readiness?**
+No. Saved checks describe the selected historical close; a later reopening and current readiness need separate review. The [Short Deck Library](Short-Deck-Library) separates these paths and explains the combined access needed to close or reopen.
+
 **Are all planned guides finished?**
 No. The library shows pending content review and screenshot gaps separately from checked exports. A preview or unavailable screen does not demonstrate a live clinical service.
 

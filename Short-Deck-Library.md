@@ -50,6 +50,10 @@ Opening-journal guides separate balanced previews, incomplete-line feedback, une
 
 Separate bank guides cover CSV import, rejected-header recovery, offered posted-line matching and independent reconciliation. Correction guides distinguish reopening a reconciled statement from removing an incorrect match; neither action reverses its posted journal. Images show synthetic minor-unit balances, reasons and saved statement evidence.
 
+## Accounting periods and saved checks
+
+Period guides separate configuration, current readiness blockers, closing, reopening and saved close snapshots. The illustrated owner also holds Bookkeeper access; configuration authority alone does not provide ledger access. Historical saved checks describe their selected close, even when the period has since reopened.
+
 ## Continue reading
 
 For broader context, use [Role Guides](Role-Guides), [Training and Labs](Training-and-Labs), or the [repository visual guide](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/VISUAL_GUIDE.md).
