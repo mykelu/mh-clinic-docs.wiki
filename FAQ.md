@@ -125,6 +125,15 @@ No. **Review service change** prepares the comparison; **Confirm reviewed servic
 No. Section navigation keeps answers in the current tab. Review before selecting **Submit intake** or **Save updated intake**, then wait for the submission receipt and timestamp. Questions are optional. Saving is separate from completed professional review; see the [Short Deck Library](Short-Deck-Library).
 
 
+## Is a reserved booking already confirmed?
+
+No. Check the current appointment status. A recorded decline reserves no time, and acceptance may produce **Awaiting clinic confirmation**. Review changed dates and times before confirming. See the [Short Deck Library](Short-Deck-Library) for separate paths.
+
+## Is submitting an assessment the same as professional review?
+
+No. Assignment, client submission and saved professional observations are separate actions. The client task and coordinator panel show their respective status views. The short decks use an invented exercise rather than a licensed clinical questionnaire.
+
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →
