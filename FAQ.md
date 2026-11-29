@@ -193,6 +193,10 @@ No. The [protocol-reference decks](Short-Deck-Library#protocol-reference-decisio
 
 No. The [obligation calendar decks](Short-Deck-Library#obligation-calendar-roles-and-dated-views) show internal dates and evidence with separate role, filter and cutoff views. The calendar does not calculate legal deadlines or submit filings.
 
+## Does an internal invoice number prove customer issuance?
+
+No. The [invoice-state decks](Short-Deck-Library#posted-documents-and-internal-invoice-states) distinguish an unissued draft, cancelled numbering and a saved internal accounting copy. Confirm statutory issuance requirements with a lawyer or the Data Protection Officer.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →

@@ -8,6 +8,7 @@
 - [Supporting Screenshot Index](Short-Deck-Library#supporting-screenshots)
 - [Protocol Reference Decks](Short-Deck-Library#protocol-reference-decisions)
 - [Obligation Calendar Decks](Short-Deck-Library#obligation-calendar-roles-and-dated-views)
+- [Posted Documents and Invoice States](Short-Deck-Library#posted-documents-and-internal-invoice-states)
 - [Professional Note Decks](Short-Deck-Library#assigned-appointment-notes)
 - [Specialty Prerequisite Decks](Short-Deck-Library#specialty-prerequisites)
 - [Nutrition Chart Draft Decks](Short-Deck-Library#nutrition-chart-drafts)
