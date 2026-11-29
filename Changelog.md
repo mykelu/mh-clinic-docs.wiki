@@ -8,6 +8,7 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 30 November 2026
 
+- Added fourteen separate owner and Finance administrator settings, validation, branch, numbering, dimension and filing-profile guides.
 - Added nine current outreach-status, pending-read, simulated read-recovery, setup-required and closed-appointment guides.
 - Added seven appointment-outreach context, preparation, record, same-request recovery and unavailable-scope guides.
 - Added twelve current collection, refund and referral status guides with separate validation and simulated retry examples.

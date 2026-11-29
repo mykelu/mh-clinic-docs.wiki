@@ -273,6 +273,10 @@ No. The [request guides](Short-Deck-Library#appointment-outreach-request-records
 
 No. The [current-status and closed-appointment guides](Short-Deck-Library#current-outreach-status-and-closed-appointments) read existing fictional evidence. They separate recorded contact outcomes and CRM task closure from care or appointment closure, and keep a simulated browser-read retry distinct from an uncertain-save retry.
 
+## Do saved Accounting setup values verify registration or issue documents?
+
+No. The [configuration guides](Short-Deck-Library#accounting-book-configuration) retain fictional settings, branch rows, numbering examples, dimensions and declared filing fields for two separate access scopes. Preparing fields and correcting a rejected time zone remain separate from saving, and the examples do not issue invoices, post journals or verify official registration or filing acceptance.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →

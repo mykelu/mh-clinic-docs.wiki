@@ -170,6 +170,10 @@ Seven guides distinguish missing appointment context, empty history, unsaved pre
 
 Nine guides distinguish unconfirmed delivery, receipt, fictional contact outcomes, a held current read, simulated browser-read recovery, setup-required status and a separately cancelled appointment’s retained history. The account has administrator, coordinator and professional grants. CRM task closure is distinct from appointment closure or clinical care, and reading the closed appointment’s existing request does not reopen it or deliver the request.
 
+## Accounting book configuration
+
+Fourteen guides separate unsaved preparation, rejected time-zone feedback and reopened settings from branch, numbering, reporting-dimension and declared filing-profile saves. The owner-only and Finance administrator-only scopes are checked separately on successive revisions of the same training book. Numbering examples, reporting categories and declared filing values do not create journals, issue invoices or independently verify compliance. Existing owner creation and Bookkeeper-only grant guides are reused for their matching source controls.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →
