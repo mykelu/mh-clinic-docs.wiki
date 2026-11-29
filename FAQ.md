@@ -225,6 +225,10 @@ The [isolated-access guides](Short-Deck-Library#isolated-finance-intake-access) 
 
 No. The [settlement-stage guides](Short-Deck-Library#hmo-settlement-stages) separate preparation, independent evidence review and posting. The example’s matching file and evidence references are fictional.
 
+## What changes when the reviewed HMO settlement records zero withholding?
+
+The [separate no-withholding example](Short-Deck-Library#separate-no-withholding-hmo-example) has no selected withholding account, a reason-only independent review and one posted payment allocation. Its fictional matching file does not determine legal withholding treatment or authenticate a real deposit.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →

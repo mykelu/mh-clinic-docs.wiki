@@ -8,6 +8,7 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 30 November 2026
 
+- Added three separate no-withholding HMO guides with a blank withholding-account choice, reason-only independent review and one posted payment allocation.
 - Added six synthetic HMO settlement prerequisite, file-recovery, draft, review-boundary and posting guides.
 - Added three isolated owner, Finance administrator and Auditor Finance Intake access guides.
 - Added seven receipt-period, review-state, distinct-amount, range-recovery and grant-scoped export guides.

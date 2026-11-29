@@ -124,6 +124,10 @@ Three guides distinguish owner-only, Finance administrator-only and Auditor-only
 
 Six guides separate a missing receivable, a mismatched file, a retained draft, the preparer’s unavailable review control, independent evidence review and separate posting with retained allocations. The file is a matching synthetic fixture, not a demonstrated Clinic export or authentic real-world evidence. **Review recorded** and **Posted** remain distinct states.
 
+## Separate no-withholding HMO example
+
+Three guides follow a separate fictional receivable through preparation with no selected withholding account, independent review without certificate fields and posting with one payment allocation. The posted journal has cash debit and receivable credit only. The matching file is synthetic; these controls do not determine real-world withholding treatment or authenticate a deposit.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →
