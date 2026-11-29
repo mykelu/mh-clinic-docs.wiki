@@ -8,6 +8,7 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 29 November 2026: task and outcome examples
 
+- Added 28 obligation-calendar operator, read-only, overdue-filter, history and dated-view guides across seven grant combinations.
 - Added seven protocol-reference preparation, workspace-boundary, publication, retirement and current-choice guides.
 - Added a searchable screenshot gallery and Markdown index for original captures and supporting close-ups.
 - Added six neurology and acupuncture chart-entry, fictional-draft and incomplete-signing guides; later acupuncture screening edits are labeled unsaved.

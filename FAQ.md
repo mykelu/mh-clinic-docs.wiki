@@ -189,6 +189,10 @@ No. The [neurology and acupuncture examples](Short-Deck-Library#neurology-and-ac
 
 No. The [protocol-reference decks](Short-Deck-Library#protocol-reference-decisions) separate administrator preparation from clinical publication and retirement. A selected reference does not record consent, counts or a performed procedure.
 
+## Does a calendar completion entry prove an agency accepted a filing?
+
+No. The [obligation calendar decks](Short-Deck-Library#obligation-calendar-roles-and-dated-views) show internal dates and evidence with separate role, filter and cutoff views. The calendar does not calculate legal deadlines or submit filings.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →

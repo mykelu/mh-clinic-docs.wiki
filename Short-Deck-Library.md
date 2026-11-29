@@ -88,6 +88,10 @@ The [reviewed screenshot index](https://github.com/mykelu/mh-clinic-docs/blob/do
 
 Separate decks show administrator draft preparation, clinical publication and retirement, and the controls available in each workspace. Published-reference selection leaves procedure counts and consent recording separate. The retired example is removed from new chart choices in its fictional brand; historical signed-chart behavior is outside that example.
 
+## Obligation calendar roles and dated views
+
+Separate owner and finance administrator decks show saved schedules, sourced date changes and internal completion evidence. Bookkeeper, finance approver, auditor, payroll operator and combined payroll-reviewer grants each have their own read-only calendar, empty-overdue, completed-history and past-cutoff examples. An earlier cutoff is a view of evidence at that date; an empty filtered view is not a global completeness check. The calendar does not calculate legal deadlines, submit filings or verify agency acceptance.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →
