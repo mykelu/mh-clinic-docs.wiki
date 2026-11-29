@@ -158,6 +158,10 @@ Six guides distinguish coordinator readiness from explicitly assigned case episo
 
 Nine guides separate unsaved preparation, explicit plan save with retained data, the selected psychologist’s read-only view, dated Completed/Voided milestones, dependent task unassignment and saved membership withdrawal. The empty recipient views before membership and after withdrawal have separate guides. Case assignment, plan membership, task assignment, milestone evidence and clinical-history access remain distinct; all examples and qualification records are fictional.
 
+## Current integration-status lookup
+
+Twelve guides separate exact collection, refund and referral outcomes from local-reference validation and retrying a simulated temporary destination failure. **No receipt**, **Received**, **Posted**, **Reconciled**, **Reversed**, **Delivery unconfirmed** and **Follow-up recorded** keep their specific meanings. The account has combined administrator, coordinator and professional staff grants. Checking a source reads current evidence; it does not perform delivery, financial posting, bank reconciliation or referral follow-up.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →

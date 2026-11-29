@@ -8,6 +8,7 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 30 November 2026
 
+- Added twelve current collection, refund and referral status guides with separate validation and simulated retry examples.
 - Added nine shared-plan preparation, saved-readback, recipient-view, milestone-history and sharing-withdrawal guides.
 - Added six case-readiness, episode, filter-recovery, privacy-withheld-summary and revoked-access guides.
 - Added eight separate HMO rate and document-terms validation, proposal, author-boundary and independent-review guides.

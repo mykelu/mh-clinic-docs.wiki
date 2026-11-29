@@ -261,6 +261,10 @@ No. The [case guides](Short-Deck-Library#case-episodes-and-care-gap-review) use 
 
 The [shared-plan guides](Short-Deck-Library#shared-care-plans-and-milestone-history) show the selected treating psychologist reading the goal, stages and assigned task without those controls. Clearing membership also unassigns that person’s task in the draft; after save, the recipient has no plan readback, while the manager retains the changed plan and milestone history.
 
+## Does checking integration status post or deliver a source?
+
+No. The [current-status guides](Short-Deck-Library#current-integration-status-lookup) read the selected brand’s exact fictional collection, refund or referral evidence. Separate validation and simulated retry examples do not execute financial actions, authenticate a real transfer or establish a clinical outcome.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →
