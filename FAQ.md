@@ -289,6 +289,10 @@ No. The [CRM control mappings](Short-Deck-Library#crm-control-coverage) reuse th
 
 No. The [directory guides](Short-Deck-Library#crm-directory-records-and-search) separate organization/contact creation, matching and empty searches, and retained contact ownership from workspace membership. Clearing an unmatched query restores saved records. The current Read-only example retains search without creation or assignment controls; public IDs must not be copied as real identifiers.
 
+## Does creating a CRM workspace change my existing workspace role?
+
+No. The [standalone workspace guides](Short-Deck-Library#separate-crm-workspace-creation) show the creator as Administrator in a separately created workspace while retaining the original Administrator, Manager or Member role. Check the selected workspace before using its controls; Clinic-connected creation and adding members remain separate.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →

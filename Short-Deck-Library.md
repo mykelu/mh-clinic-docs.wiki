@@ -186,6 +186,10 @@ Three Administrator controls reuse existing Manager-grant, reviewed contact-pair
 
 Seventeen guides separate fictional organization/contact creation, matching searches, empty-result recovery, retained directory-owner changes and Read-only boundaries. Exact role states are checked, with one peer account changing sequentially through Manager, Member and Read-only. Directory organizations are business records rather than workspaces, and directory ownership does not grant team access or assign lead ownership. Public IDs are minimized; check actual records in the workspace before assigning them.
 
+## Separate CRM workspace creation
+
+Three standalone creation guides distinguish Administrator, Manager and Member membership in an original workspace from Administrator access in a new workspace. The native creation receipt, reopened new workspace and unchanged original role are checked separately. Creating a workspace does not add other members, stages or leads, and these guides do not illustrate Clinic-connected creation.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →
