@@ -173,6 +173,14 @@ Preview, draft saving, independent approval and posting are separate actions. Ch
 The input rows use **minor units**: salary `1000` plus allowance `250`, less deduction `100`, gives net `1150`, or PHP 11.50 in the example. Independent review checks the employee and journal details, while linkage requires an already posted matching journal. Use your team’s reviewed figures for the selected period.
 
 
+## Does a pending specialty profile activate bookable hours?
+
+No. The [specialty prerequisite decks](Short-Deck-Library#specialty-prerequisites) distinguish preparation, reviewed credential evidence and revocation; access, scheduling and signing remain separate. The recent-verification example stops at the identity challenge.
+
+## Does saving a nutrition draft sign it or share it with the client?
+
+No. The [nutrition chart decks](Short-Deck-Library#nutrition-chart-drafts) show an unsigned draft and its retained entries after reload. Signing, consultation completion and client sharing are separate.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →

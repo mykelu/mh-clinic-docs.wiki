@@ -68,6 +68,14 @@ Psychotherapist, counselor, coach, psychologist, psychometrician and psychiatris
 
 For broader context, use [Role Guides](Role-Guides), [Training and Labs](Training-and-Labs), or the [repository visual guide](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/VISUAL_GUIDE.md).
 
+## Specialty prerequisites
+
+Separate administrator decks show planned specialty types, reviewed neurologist credential evidence, a recent-verification stop and a retained revocation. Pending profiles do not activate clinic permissions, qualifications or bookable hours. The identity-challenge example stops before completion; credential reviews do not themselves demonstrate access, scheduling or signing.
+
+## Nutrition chart drafts
+
+Dietitian decks show opening the dedicated chart for an assigned nutrition visit, saving an unsigned draft and checking the incomplete-signing boundary. Fictional recall and weight persist after reload. Generic session notes are unavailable for the shown visit; these examples do not demonstrate signing, consultation completion or client summary sharing.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →
