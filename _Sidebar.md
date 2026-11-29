@@ -5,6 +5,7 @@
 - [Getting Started](Getting-Started)
 - [FAQ](FAQ)
 - [Short Visual Decks](Short-Deck-Library)
+- [Appointment Note Decks](Short-Deck-Library#assigned-appointment-notes)
 
 **Role Guides**
 
