@@ -241,6 +241,10 @@ No. The [request guides](Short-Deck-Library#hmo-referral-preparation-and-request
 
 Clear the nonmatching search and refresh to check the existing request. For a statement review, use the exact link supplied by the clinic; the missing-link example does not load or confirm a statement.
 
+## Does reviewing or downloading an HMO statement confirm it?
+
+No. The [statement guides](Short-Deck-Library#hmo-statement-preparation-and-payer-confirmation) separate clinic preview, explicit save and submission from the assigned payer’s review, download and **Confirm statement** action. The fictional confirmation remains after reload but does not issue an invoice or record payment.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →

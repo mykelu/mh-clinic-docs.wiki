@@ -136,6 +136,10 @@ Five guides distinguish public corporate-care information, published branch navi
 
 Five guides separate paste preview and explicit field application, incomplete-preference validation, one saved **Requested** record, recovery from an empty search and returning from a missing statement link. The recorded request remains unscheduled after reload. These examples do not send invitations, reserve an appointment, establish **Confirmed** status or review a statement.
 
+## HMO statement preparation and payer confirmation
+
+Nine guides separate an empty completed-visit period, fictional previews and printable downloads, no-write review, recovery of the same save, submission and the assigned payer’s review, native statement download and retained confirmation. The clinic grants are combined; the payer is a separate account with an assigned contract and no active staff grants. Rates are fictional. Confirmation does not issue an invoice or record payment; the missing-link guide remains a separate boundary case.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →
