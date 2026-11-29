@@ -8,6 +8,7 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 29 November 2026: task and outcome examples
 
+- Added service review, confirmation, validation, changed-draft review and duplicate-code conflict examples.
 - Expanded the [short deck library](Short-Deck-Library) with responder closeouts, empty-queue interpretation, privacy-withheld headache reporting and telehealth pilot boundaries. Each exported task has Markdown, HTML, PDF and editable PowerPoint.
 
 ## 29 November 2026

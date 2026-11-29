@@ -115,6 +115,11 @@ After closing an `L1` (imminent life safety) session you have a mandatory 15-min
 
 Not answered here? See the repository [FAQ](https://github.com/mykelu/mh-clinic-docs/blob/main/FAQ.md) or ask your administrator.
 
+## Does a service comparison save the change?
+
+No. **Review service change** prepares the comparison; **Confirm reviewed service change** submits it. Check the success notice and catalog card. Editing requires fresh review, and a duplicate brand-and-code conflict keeps the draft rather than creating another service. See the [Short Deck Library](Short-Deck-Library) for separate paths.
+
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →

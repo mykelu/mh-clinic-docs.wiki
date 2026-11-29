@@ -24,6 +24,8 @@ Screenshots use fictional records. Contact details are anonymized and setup valu
 
 The checked library includes staff sign-in choices, current pilot availability notices, closed-month headache reporting with a privacy-withheld result, and separate authorized L1–L4 responder closeouts. A withheld value is not zero; an empty queue describes only the selected scope. These examples do not enable a public helpline or replace clinical protocols.
 
+Service catalog guides separately illustrate reviewing without saving, confirmed creation, duration validation, fresh review after an edit and retained duplicate-code conflicts. A comparison is not a save receipt.
+
 ## Continue reading
 
 For broader context, use [Role Guides](Role-Guides), [Training and Labs](Training-and-Labs), or the [repository visual guide](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/VISUAL_GUIDE.md).
