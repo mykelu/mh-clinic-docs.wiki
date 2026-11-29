@@ -182,6 +182,10 @@ Twenty guides distinguish unsaved proposals, retained Draft versions, below/at-t
 
 Three Administrator controls reuse existing Manager-grant, reviewed contact-pair merge and declined-retention guides. The coverage map records the exact checked examples, preserving separate work for other grants, roles, merge outcomes and completed disposition. The deck and screenshot totals are unchanged by these mappings.
 
+## CRM directory records and search
+
+Seventeen guides separate fictional organization/contact creation, matching searches, empty-result recovery, retained directory-owner changes and Read-only boundaries. Exact role states are checked, with one peer account changing sequentially through Manager, Member and Read-only. Directory organizations are business records rather than workspaces, and directory ownership does not grant team access or assign lead ownership. Public IDs are minimized; check actual records in the workspace before assigning them.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →

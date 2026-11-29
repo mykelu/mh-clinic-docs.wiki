@@ -8,6 +8,7 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 30 November 2026
 
+- Added seventeen CRM directory creation, search, empty-recovery, record-ownership and Read-only guides.
 - Linked three CRM Administrator controls to their existing checked task guides, with role and outcome limits.
 - Added twenty posting-rule authorship, comparison, withdrawal, independent-publication, queue and dated-read guides.
 - Added fourteen separate owner and Finance administrator settings, validation, branch, numbering, dimension and filing-profile guides.

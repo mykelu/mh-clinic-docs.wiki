@@ -30,6 +30,7 @@
 - [Accounting Book Configuration](Short-Deck-Library#accounting-book-configuration)
 - [Posting-Rule Authors and Reviewers](Short-Deck-Library#posting-rule-authors-and-reviewers)
 - [CRM Control Coverage](Short-Deck-Library#crm-control-coverage)
+- [CRM Directory Records and Search](Short-Deck-Library#crm-directory-records-and-search)
 - [Professional Note Decks](Short-Deck-Library#assigned-appointment-notes)
 - [Specialty Prerequisite Decks](Short-Deck-Library#specialty-prerequisites)
 - [Nutrition Chart Draft Decks](Short-Deck-Library#nutrition-chart-drafts)

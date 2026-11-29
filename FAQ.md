@@ -285,6 +285,10 @@ No. The [posting-rule guides](Short-Deck-Library#posting-rule-authors-and-review
 
 No. The [CRM control mappings](Short-Deck-Library#crm-control-coverage) reuse three exact Administrator examples: granting Manager access, merging a reviewed contact pair and recording a declined retention outcome. Other role combinations and disposition choices remain separate work.
 
+## Does CRM directory search or ownership change workspace access?
+
+No. The [directory guides](Short-Deck-Library#crm-directory-records-and-search) separate organization/contact creation, matching and empty searches, and retained contact ownership from workspace membership. Clearing an unmatched query restores saved records. The current Read-only example retains search without creation or assignment controls; public IDs must not be copied as real identifiers.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →
