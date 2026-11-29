@@ -293,6 +293,10 @@ No. The [directory guides](Short-Deck-Library#crm-directory-records-and-search) 
 
 No. The [standalone workspace guides](Short-Deck-Library#separate-crm-workspace-creation) show the creator as Administrator in a separately created workspace while retaining the original Administrator, Manager or Member role. Check the selected workspace before using its controls; Clinic-connected creation and adding members remain separate.
 
+## Do CRM queue filters or new workspaces change my original access?
+
+The [pipeline guides](Short-Deck-Library#crm-pipeline-scopes-and-queues) keep team and owned-lead scopes explicit; filtering changes only the displayed UTC queue. A Read-only user can create a separate standalone workspace as its Administrator while remaining Read-only in the original workspace. Lead recording does not establish contact or a completed follow-up.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →

@@ -32,6 +32,7 @@
 - [CRM Control Coverage](Short-Deck-Library#crm-control-coverage)
 - [CRM Directory Records and Search](Short-Deck-Library#crm-directory-records-and-search)
 - [Separate CRM Workspace Creation](Short-Deck-Library#separate-crm-workspace-creation)
+- [CRM Pipeline Scopes and Queues](Short-Deck-Library#crm-pipeline-scopes-and-queues)
 - [Professional Note Decks](Short-Deck-Library#assigned-appointment-notes)
 - [Specialty Prerequisite Decks](Short-Deck-Library#specialty-prerequisites)
 - [Nutrition Chart Draft Decks](Short-Deck-Library#nutrition-chart-drafts)
