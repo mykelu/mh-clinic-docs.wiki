@@ -116,6 +116,10 @@ Ten guides separate unsaved row checks, header and formula recovery, changed-inp
 
 Seven guides distinguish current-state groups, separate collection/refund amounts, empty and reversed date ranges, preparation/review boundaries and a checked download under combined grants. The same event-date range can change after separate source reviews. The file’s status is current at export; staged amounts do not prove cash settlement.
 
+## Isolated Finance Intake access
+
+Three guides distinguish owner-only, Finance administrator-only and Auditor-only access. Their current access cards, configured mapping, retained Pending receipt and offered actions are checked separately. Earlier fixture setup does not establish current staging or independent source-review authority.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →

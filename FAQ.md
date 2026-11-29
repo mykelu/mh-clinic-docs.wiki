@@ -217,6 +217,10 @@ No. The [opening-import guides](Short-Deck-Library#opening-imports-and-independe
 
 No. The [receipt-period guides](Short-Deck-Library#receipt-periods-and-export-scope) show event-date groups with current review states and separate collection/refund amounts. Read access and export access remain distinct, and staged events do not prove completed cash settlement.
 
+## Does owning a book give independent Finance Intake review access?
+
+The [isolated-access guides](Short-Deck-Library#isolated-finance-intake-access) show source configuration without preparation or independent source review under owner-only access. The Finance administrator and Auditor examples each show their own exact grants and offered controls.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →

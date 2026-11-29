@@ -8,6 +8,7 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 30 November 2026
 
+- Added three isolated owner, Finance administrator and Auditor Finance Intake access guides.
 - Added seven receipt-period, review-state, distinct-amount, range-recovery and grant-scoped export guides.
 - Added ten opening-import, validation-recovery, exact-source comparison, export and independent-signoff guides.
 - Added four source pause, resumption, staging-availability and retained-history guides.
