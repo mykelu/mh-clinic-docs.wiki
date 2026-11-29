@@ -28,6 +28,7 @@
 - [Appointment-Outreach Request Records](Short-Deck-Library#appointment-outreach-request-records)
 - [Current Outreach Status and Closed Appointments](Short-Deck-Library#current-outreach-status-and-closed-appointments)
 - [Accounting Book Configuration](Short-Deck-Library#accounting-book-configuration)
+- [Posting-Rule Authors and Reviewers](Short-Deck-Library#posting-rule-authors-and-reviewers)
 - [Professional Note Decks](Short-Deck-Library#assigned-appointment-notes)
 - [Specialty Prerequisite Decks](Short-Deck-Library#specialty-prerequisites)
 - [Nutrition Chart Draft Decks](Short-Deck-Library#nutrition-chart-drafts)

@@ -174,6 +174,10 @@ Nine guides distinguish unconfirmed delivery, receipt, fictional contact outcome
 
 Fourteen guides separate unsaved preparation, rejected time-zone feedback and reopened settings from branch, numbering, reporting-dimension and declared filing-profile saves. The owner-only and Finance administrator-only scopes are checked separately on successive revisions of the same training book. Numbering examples, reporting categories and declared filing values do not create journals, issue invoices or independently verify compliance. Existing owner creation and Bookkeeper-only grant guides are reused for their matching source controls.
 
+## Posting-rule authors and reviewers
+
+Twenty guides distinguish unsaved proposals, retained Draft versions, below/at-threshold comparison, author publication boundaries, reasoned withdrawal and a separate replacement’s independent publication. Exact owner-only and Finance administrator-only author scopes use separate books; an isolated Finance approver inspects history, compares and publishes the owner-book replacement. Empty current review queues remain distinct from retained version history and dated published-rule reads. Policy values and provenance are fictional; the examples do not post journals or certify real policies.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →

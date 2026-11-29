@@ -277,6 +277,10 @@ No. The [current-status and closed-appointment guides](Short-Deck-Library#curren
 
 No. The [configuration guides](Short-Deck-Library#accounting-book-configuration) retain fictional settings, branch rows, numbering examples, dimensions and declared filing fields for two separate access scopes. Preparing fields and correcting a rejected time zone remain separate from saving, and the examples do not issue invoices, post journals or verify official registration or filing acceptance.
 
+## Does an Accounting rule draft or sample comparison publish a policy?
+
+No. The [posting-rule guides](Short-Deck-Library#posting-rule-authors-and-reviewers) separate retained Draft, below/at-threshold samples, author withdrawal and a different Finance approver’s explicit publication of a separate replacement. Empty current review queues preserve version history. Fictional thresholds and source references are not real policy advice or journal posting.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →
