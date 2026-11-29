@@ -128,6 +128,10 @@ Six guides separate a missing receivable, a mismatched file, a retained draft, t
 
 Three guides follow a separate fictional receivable through preparation with no selected withholding account, independent review without certificate fields and posting with one payment allocation. The posted journal has cash debit and receivable credit only. The matching file is synthetic; these controls do not determine real-world withholding treatment or authenticate a deposit.
 
+## HMO entrances and program selection
+
+Five guides distinguish public corporate-care information, published branch navigation, alternative coordinator sign-in options, the assigned program and recovery from an unmatched branch. The unmatched-branch example leaves the program empty; the clinic-provided authorized branch link restores its exact selection. These entry examples do not submit or confirm a consultation request.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →

@@ -229,6 +229,10 @@ No. The [settlement-stage guides](Short-Deck-Library#hmo-settlement-stages) sepa
 
 The [separate no-withholding example](Short-Deck-Library#separate-no-withholding-hmo-example) has no selected withholding account, a reason-only independent review and one posted payment allocation. Its fictional matching file does not determine legal withholding treatment or authenticate a real deposit.
 
+## Does HMO sign-in select any available contract?
+
+No. The [entry guides](Short-Deck-Library#hmo-entrances-and-program-selection) distinguish the intended assigned program from an unmatched branch that leaves the program empty. Check the clinic-provided branch and program before entering patient details; signing in does not itself grant a contract or confirm a consultation.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →
