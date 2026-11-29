@@ -213,6 +213,10 @@ No. The [source-control guides](Short-Deck-Library#source-pause-and-resumption) 
 
 No. The [opening-import guides](Short-Deck-Library#opening-imports-and-independent-reconciliation) separate row checking, draft saving, independent approval, posting and retained reconciliation evidence. Equal totals do not prove that changed source rows match the imported batch.
 
+## Is a receipt-period reconciliation a historical cash snapshot?
+
+No. The [receipt-period guides](Short-Deck-Library#receipt-periods-and-export-scope) show event-date groups with current review states and separate collection/refund amounts. Read access and export access remain distinct, and staged events do not prove completed cash settlement.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →

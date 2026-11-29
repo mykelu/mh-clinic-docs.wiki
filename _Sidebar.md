@@ -13,6 +13,7 @@
 - [Finance Intake and Evidence Corrections](Short-Deck-Library#finance-intake-and-evidence-corrections)
 - [Source Pause and Resumption](Short-Deck-Library#source-pause-and-resumption)
 - [Opening Imports and Reconciliation](Short-Deck-Library#opening-imports-and-independent-reconciliation)
+- [Receipt Periods and Export Scope](Short-Deck-Library#receipt-periods-and-export-scope)
 - [Professional Note Decks](Short-Deck-Library#assigned-appointment-notes)
 - [Specialty Prerequisite Decks](Short-Deck-Library#specialty-prerequisites)
 - [Nutrition Chart Draft Decks](Short-Deck-Library#nutrition-chart-drafts)

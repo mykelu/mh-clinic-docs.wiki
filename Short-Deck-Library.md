@@ -112,6 +112,10 @@ Four source-control guides show a reasoned pause, the resulting source-specific 
 
 Ten guides separate unsaved row checks, header and formula recovery, changed-input invalidation and saved drafts from exact posted-batch reconciliation. A changed source line can leave totals equal while preventing signoff. The download and independent-evidence guides check the exact comparison scope and the retained signoff; they do not demonstrate external filing or audit certification.
 
+## Receipt periods and export scope
+
+Seven guides distinguish current-state groups, separate collection/refund amounts, empty and reversed date ranges, preparation/review boundaries and a checked download under combined grants. The same event-date range can change after separate source reviews. The file’s status is current at export; staged amounts do not prove cash settlement.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →
