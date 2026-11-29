@@ -84,6 +84,10 @@ Each specialty has separate chart-entry, draft-save and incomplete-signing guide
 
 The [reviewed screenshot index](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/decks/persona-features/screenshots.md) links every original capture, including supporting close-ups, to related task guides. Its searchable HTML gallery works offline after extracting the repository; captured persona, dates, shared examples and separate fictional replays stay labeled.
 
+## Protocol reference decisions
+
+Separate decks show administrator draft preparation, clinical publication and retirement, and the controls available in each workspace. Published-reference selection leaves procedure counts and consent recording separate. The retired example is removed from new chart choices in its fictional brand; historical signed-chart behavior is outside that example.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →

@@ -185,6 +185,10 @@ No. The [nutrition chart decks](Short-Deck-Library#nutrition-chart-drafts) show 
 
 No. The [neurology and acupuncture examples](Short-Deck-Library#neurology-and-acupuncture-drafts) show retained fictional drafts with incomplete-signing limits. Matching count values alone do not establish a reviewed screening decision; the examples do not demonstrate chart signing or consultation completion.
 
+## Does saving a protocol draft publish a chart reference?
+
+No. The [protocol-reference decks](Short-Deck-Library#protocol-reference-decisions) separate administrator preparation from clinical publication and retirement. A selected reference does not record consent, counts or a performed procedure.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →
