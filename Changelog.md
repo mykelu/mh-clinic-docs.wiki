@@ -8,6 +8,7 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 29 November 2026: task and outcome examples
 
+- Added separate psychologist, psychometrician and psychiatrist draft, revision, finalization and correction guides, with explicit record-entry scope and report-release boundaries.
 - Added 12 assigned-appointment note guides for psychotherapist, counselor and coach, separating drafts, revisions, finalization and retained reasoned corrections, with a direct sidebar entry.
 - Added eight statutory role-access and prerequisite guides, including payroll-only unavailable access and current designation with missing signoff prerequisites.
 - Added seven statutory-preparation guides with separate access combinations and an explicit acceptance-awaiting-release outcome; sources, qualifications and contribution inputs are fictional.

@@ -62,7 +62,7 @@ Separate role-access guides show the actual isolated book grants, a payroll-only
 
 ## Assigned appointment notes
 
-Psychotherapist, counselor and coach each have separate draft-save, saved-change, finalization and reasoned-correction guides using their own fictional appointment. A draft is not a finalized note; a later addendum preserves earlier versions. Basic note examples do not demonstrate institutional chart reviews, prescription or certificate signing, or consultation attestation.
+Psychotherapist, counselor, coach, psychologist, psychometrician and psychiatrist each have separate draft-save, saved-change, finalization and reasoned-correction guides using their own fictional appointment. A draft is not a finalized note; a later addendum preserves earlier versions. Basic note examples do not demonstrate institutional chart reviews, prescription or certificate signing, or consultation attestation. Psychometrician examples show authorized record entry; they do not establish psychotherapy, diagnostic interpretation or evaluation-report release authority.
 
 ## Continue reading
 
