@@ -6,6 +6,10 @@
 
 Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](https://github.com/mykelu/mh-clinic-docs/blob/main/CHANGELOG.md).
 
+## 29 November 2026: task and outcome examples
+
+- Expanded the [short deck library](Short-Deck-Library) with responder closeouts, empty-queue interpretation, privacy-withheld headache reporting and telehealth pilot boundaries. Each exported task has Markdown, HTML, PDF and editable PowerPoint.
+
 ## 29 November 2026
 
 - Added the [Short Deck Library](Short-Deck-Library) front door, four-format guidance and links to screenshot coverage.
