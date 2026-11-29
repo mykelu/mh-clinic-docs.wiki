@@ -269,6 +269,10 @@ No. The [current-status guides](Short-Deck-Library#current-integration-status-lo
 
 No. The [request guides](Short-Deck-Library#appointment-outreach-request-records) distinguish **Recorded in Clinic** from downstream delivery, attempted contact and client contact. The simulated lost-response example uses **Retry same request** and retains one entry; the illustrated appointment fields remain unchanged.
 
+## Does a current outreach status read contact the client or reopen an appointment?
+
+No. The [current-status and closed-appointment guides](Short-Deck-Library#current-outreach-status-and-closed-appointments) read existing fictional evidence. They separate recorded contact outcomes and CRM task closure from care or appointment closure, and keep a simulated browser-read retry distinct from an uncertain-save retry.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →

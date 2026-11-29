@@ -166,6 +166,10 @@ Twelve guides separate exact collection, refund and referral outcomes from local
 
 Seven guides distinguish missing appointment context, empty history, unsaved preparation, retained follow-up and other-contact requests, same-request recovery after a simulated lost response and unavailable scope rechecking. **Recorded in Clinic** remains distinct from CRM delivery and contact outcomes. The captured account has coordinator and professional grants; appointment fields remain unchanged, training references are minimized, and unavailable access is not illustrated as restored.
 
+## Current outreach status and closed appointments
+
+Nine guides distinguish unconfirmed delivery, receipt, fictional contact outcomes, a held current read, simulated browser-read recovery, setup-required status and a separately cancelled appointment’s retained history. The account has administrator, coordinator and professional grants. CRM task closure is distinct from appointment closure or clinical care, and reading the closed appointment’s existing request does not reopen it or deliver the request.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →
