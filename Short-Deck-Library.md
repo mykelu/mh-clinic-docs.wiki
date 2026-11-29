@@ -132,6 +132,10 @@ Three guides follow a separate fictional receivable through preparation with no 
 
 Five guides distinguish public corporate-care information, published branch navigation, alternative coordinator sign-in options, the assigned program and recovery from an unmatched branch. The unmatched-branch example leaves the program empty; the clinic-provided authorized branch link restores its exact selection. These entry examples do not submit or confirm a consultation request.
 
+## HMO referral preparation and request review
+
+Five guides separate paste preview and explicit field application, incomplete-preference validation, one saved **Requested** record, recovery from an empty search and returning from a missing statement link. The recorded request remains unscheduled after reload. These examples do not send invitations, reserve an appointment, establish **Confirmed** status or review a statement.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →

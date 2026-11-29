@@ -233,6 +233,14 @@ The [separate no-withholding example](Short-Deck-Library#separate-no-withholding
 
 No. The [entry guides](Short-Deck-Library#hmo-entrances-and-program-selection) distinguish the intended assigned program from an unmatched branch that leaves the program empty. Check the clinic-provided branch and program before entering patient details; signing in does not itself grant a contract or confirm a consultation.
 
+## Does applying pasted referral text submit an HMO request?
+
+No. The [request guides](Short-Deck-Library#hmo-referral-preparation-and-request-review) separate preview, field application, validation and the explicit submit action. The saved example remains **Requested**, without a scheduled appointment or invitation.
+
+## What should I do with an empty request search or missing statement link?
+
+Clear the nonmatching search and refresh to check the existing request. For a statement review, use the exact link supplied by the clinic; the missing-link example does not load or confirm a statement.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →

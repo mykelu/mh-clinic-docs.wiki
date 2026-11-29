@@ -18,6 +18,7 @@
 - [HMO Settlement Stages](Short-Deck-Library#hmo-settlement-stages)
 - [Separate No-Withholding HMO Example](Short-Deck-Library#separate-no-withholding-hmo-example)
 - [HMO Entrances and Program Selection](Short-Deck-Library#hmo-entrances-and-program-selection)
+- [HMO Referral Preparation and Request Review](Short-Deck-Library#hmo-referral-preparation-and-request-review)
 - [Professional Note Decks](Short-Deck-Library#assigned-appointment-notes)
 - [Specialty Prerequisite Decks](Short-Deck-Library#specialty-prerequisites)
 - [Nutrition Chart Draft Decks](Short-Deck-Library#nutrition-chart-drafts)
