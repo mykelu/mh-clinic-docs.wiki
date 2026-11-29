@@ -197,6 +197,10 @@ No. The [obligation calendar decks](Short-Deck-Library#obligation-calendar-roles
 
 No. The [invoice-state decks](Short-Deck-Library#posted-documents-and-internal-invoice-states) distinguish an unissued draft, cancelled numbering and a saved internal accounting copy. Confirm statutory issuance requirements with a lawyer or the Data Protection Officer.
 
+## Why did a refund increase the open receivable?
+
+A refund allocation adds its amount back after a recorded cash settlement. The [settlement decks](Short-Deck-Library#settlement-allocations-and-remaining-balances) distinguish credits, receipts, refunds and rejected attempts while preserving the original internal invoice total. They allocate posted evidence rather than initiating transfers.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →

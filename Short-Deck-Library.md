@@ -96,6 +96,10 @@ Separate owner and finance administrator decks show saved schedules, sourced dat
 
 Separate decks show posted payable/receivable registration, an unissued invoice draft, cancelled numbering and the retained internal accounting copy. Dated aging, an earlier empty cutoff and the review-grant recording boundary have separate paths. Credit/refund guidance leaves required evidence blank and makes no allocation; internal numbering does not demonstrate customer issuance or statutory filing.
 
+## Settlement allocations and remaining balances
+
+Separate decks show saved credits, offered receipts, supplier payments and refunds against posted evidence. Two rejection paths keep journal availability distinct from refundable cash, while an exhausted receipt list does not imply that the document is settled. Current history and original internal invoice totals remain distinct from the changing open balance; these examples do not initiate external transfers or establish customer issuance.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →
