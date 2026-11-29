@@ -8,6 +8,9 @@ Questions real users ask, grouped by role. Each answer is short and links to the
 
 ## Everyone
 
+**Does statutory page access or a reviewer designation make an edition ready?**
+No. The [Short Deck Library](Short-Deck-Library) separates actual book grants, owner-only designation and missing setup or review prerequisites. A payroll-only bookmark can show **Accounting record not found.**; check the selected book and session before asking about appropriate access.
+
 **Can I choose a short guide for my role and task?**
 Yes. Open the [Short Deck Library](Short-Deck-Library). Exported guides have HTML, PDF, editable PowerPoint and Markdown versions.
 

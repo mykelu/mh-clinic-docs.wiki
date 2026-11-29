@@ -58,6 +58,8 @@ Period guides separate configuration, current readiness blockers, closing, reope
 
 Statutory guides separate drafting, contribution-schedule attachment, independent configuration review, owner designation, accountant signoff, module acceptance and designation revocation. The signatory example requires Finance approver access plus a current owner-recorded statutory designation. All sources, qualification references and contribution amounts are fictional; acceptance remains awaiting release and does not demonstrate a completed filing. See the [repository glossary](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md) for terminology.
 
+Separate role-access guides show the actual isolated book grants, a payroll-only unavailable workspace and a currently designated signatory whose edition still lacks book setup and current configuration review. A role that can view the page may lack drafting or review authority, and visible configuration-review controls do not establish edition readiness. Other statutory and withholding tasks remain separate.
+
 ## Continue reading
 
 For broader context, use [Role Guides](Role-Guides), [Training and Labs](Training-and-Labs), or the [repository visual guide](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/VISUAL_GUIDE.md).
