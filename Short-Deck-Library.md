@@ -302,6 +302,12 @@ Three specialist routing guides show the known assigned appointment in My schedu
 
 The pure Professional plus reviewed-specialty booking configuration has no additional general clinical qualification or broad care access. The generic notes destination shows a general unavailable page; the known appointment remains visible. Other grant combinations and chart actions remain unverified. See the canonical specialty persona guide for the entry scope.
 
+## Own-note reading in Clinical history
+
+Two Clinical history guides independently show a Counselor and a Coach opening the assigned client record, selecting its Session notes section and reading their own retained versions after reload. The reading task creates no clinical submission; the earlier basic-note saves are separate prerequisites.
+
+Each exact Professional account has a matching fictional qualification and explicit active client care. The read task does not establish another-author access, document-signing authority or real professional/legal eligibility.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →

@@ -389,6 +389,10 @@ No. The [received-certificate guides](Short-Deck-Library#received-certificates-a
 
 The [specialist routing guides](Short-Deck-Library#specialist-schedule-and-chart-routing) show a known confirmed appointment with a dedicated chart link in **My schedule**, while generic **Session notes** is absent. Return to the schedule and select the actual **Neurological exam**, **Nutrition chart** or **Acupuncture chart** link. The captured Professional plus reviewed-specialty booking setup has no additional general clinical qualification or broad care access. Other grants and clinical chart actions remain unverified.
 
+## Does the Clinical history Session notes link save or sign anything?
+
+No. The [own-note reading guides](Short-Deck-Library#own-note-reading-in-clinical-history) use the section link to read already saved versions for the assigned client. The original wording and reasoned addendum remain unchanged after reload. The four earlier basic-note saves are separate prerequisites, and another author’s record requires its own approved access.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →

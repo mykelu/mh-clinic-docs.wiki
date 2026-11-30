@@ -8,6 +8,7 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 30 November 2026
 
+- Added two own-note Clinical history reading guides, independently checking the section link and retained original/addendum versions without a clinical submission.
 - Added three specialist schedule/chart routing guides; the generic notes page is unavailable in the captured configuration and no clinical write is claimed.
 - Added four received-certificate and posted-usage guides, separating retained evidence from duplicate and excessive refusals.
 - Added six supplier-withholding guides covering independent evidence links, inconsistent-batch rejection, Payables allocations and a repeat without duplicates.
