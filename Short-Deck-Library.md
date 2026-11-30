@@ -308,6 +308,12 @@ Two Clinical history guides independently show a Counselor and a Coach opening t
 
 Each exact Professional account has a matching fictional qualification and explicit active client care. The read task does not establish another-author access, document-signing authority or real professional/legal eligibility.
 
+## Specialist Clinical history availability
+
+Three specialist Clinical history guides separately show its unavailable page, the still-visible assigned appointment in My schedule and the actual offered Neurological exam, Nutrition chart or Acupuncture chart. The captured Professional plus reviewed-specialty booking setup has no additional general clinical qualification or broad client care access.
+
+The general unavailable message does not prove that the known client or appointment is missing. No clinical write occurs. Other qualification/care-grant combinations and chart actions remain unverified; unavailable history form actions are not successful submissions.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →

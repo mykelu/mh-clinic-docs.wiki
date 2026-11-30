@@ -57,6 +57,7 @@
 - [Received Certificates and Credit Usage](Short-Deck-Library#received-certificates-and-credit-usage)
 - [Specialist Schedule and Chart Routing](Short-Deck-Library#specialist-schedule-and-chart-routing)
 - [Own-note Reading in Clinical History](Short-Deck-Library#own-note-reading-in-clinical-history)
+- [Specialist Clinical History Availability](Short-Deck-Library#specialist-clinical-history-availability)
 - [Professional Note Decks](Short-Deck-Library#assigned-appointment-notes)
 - [Specialty Prerequisite Decks](Short-Deck-Library#specialty-prerequisites)
 - [Nutrition Chart Draft Decks](Short-Deck-Library#nutrition-chart-drafts)

@@ -393,6 +393,10 @@ The [specialist routing guides](Short-Deck-Library#specialist-schedule-and-chart
 
 No. The [own-note reading guides](Short-Deck-Library#own-note-reading-in-clinical-history) use the section link to read already saved versions for the assigned client. The original wording and reasoned addendum remain unchanged after reload. The four earlier basic-note saves are separate prerequisites, and another author’s record requires its own approved access.
 
+## Why is a specialist’s Clinical history unavailable while the appointment remains visible?
+
+The [specialist history-access guides](Short-Deck-Library#specialist-clinical-history-availability) capture Professional access plus a matching reviewed specialty booking, without additional general qualification or broad client care access. The existing history link retains a general unavailable page. Return to **My schedule** and use the actual offered chart for the known appointment. Other qualification/care grants and chart editing/signing remain unverified.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →
