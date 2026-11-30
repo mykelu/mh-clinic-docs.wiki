@@ -47,6 +47,7 @@
 - [Published-Rule Readers and Separate Organization Scope](Short-Deck-Library#published-rule-readers-and-separate-organization-scope)
 - [Standalone Accounting Password Recovery](Short-Deck-Library#standalone-accounting-password-recovery)
 - [Book Invitations and Explicit Member-Role Grants](Short-Deck-Library#book-invitations-and-explicit-member-role-grants)
+- [Clinic Connected Entry and Standalone Continuity](Short-Deck-Library#clinic-connected-entry-and-standalone-continuity)
 - [Professional Note Decks](Short-Deck-Library#assigned-appointment-notes)
 - [Specialty Prerequisite Decks](Short-Deck-Library#specialty-prerequisites)
 - [Nutrition Chart Draft Decks](Short-Deck-Library#nutrition-chart-drafts)

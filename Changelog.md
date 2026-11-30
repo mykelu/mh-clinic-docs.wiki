@@ -8,6 +8,7 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 30 November 2026
 
+- Added fourteen synthetic destination-entry, missing-handoff and owner opt-in/disconnect guides with explicit source-side evidence limits.
 - Added seven exact-grant Accounting invitation, duplicate-request, revocation and explicit Bookkeeper-grant guides, with synthetic-relay limitations.
 - Added eighteen separate-persona Accounting link-request, mismatch-correction and explicit password-reset guides, with conditional acknowledgements and synthetic-relay limitations.
 - Added eight exact-reader posting-rule, date-recovery and separate-organization-scope guides.

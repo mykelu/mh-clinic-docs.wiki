@@ -250,6 +250,12 @@ Eighteen guides distinguish requesting a link, correcting locally mismatched pas
 
 Seven guides distinguish an isolated Finance administrator’s explicit Bookkeeper grant from separate owner and Finance administrator invitation issuance, repeated-send feedback and revocation. The recipient’s member-ID read does not grant a book; an explicit confirmed grant does. Synthetic-relay acceptance is separate from real inbox delivery, account setup and role assignment. Revoking a selected pending invitation preserves existing book grants.
 
+## Clinic connected entry and standalone continuity
+
+Fourteen Clinic connected-entry guides distinguish five successful explicit-role mappings, an owner-only Bookkeeper-mapping mismatch, six missing-handoff returns to standalone Accounting, and owner opt-in/disconnect. The synthetic evidence starts at the Accounting destination link; Clinic source launch, mapping approval and identity challenges are not pictured.
+
+Connected role management is excluded; Finance administrator book configuration remains offered. The owner-only mismatch lacks an explicit Bookkeeper grant. Returning without a handoff retains the existing standalone account; disconnect rejects the checked separate Payroll viewer while preserving all original standalone grants.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →

@@ -353,6 +353,10 @@ The [standalone recovery guides](Short-Deck-Library#standalone-accounting-passwo
 
 The [invitation and explicit-grant guides](Short-Deck-Library#book-invitations-and-explicit-member-role-grants) keep those actions separate from a confirmed Bookkeeper grant. Owner and Finance administrator each have distinct send, duplicate-request and pending-invitation revocation guides. Synthetic-relay acknowledgement does not establish real inbox delivery, and revoking an invitation does not revoke an existing role.
 
+## How are Clinic connected entry and standalone Accounting different?
+
+The [Clinic entry guides](Short-Deck-Library#clinic-connected-entry-and-standalone-continuity) separate five exact-role destination mappings, an explicit-role mismatch, six missing-handoff returns, and owner opt-in/disconnect. Returning to Accounting retains an existing standalone grant and does not create connected access. Clinic source launch, mapping approval and identity challenges are not pictured.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →
