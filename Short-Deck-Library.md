@@ -448,6 +448,12 @@ Five Company administrator room guides check an empty catalog, unsent Cancel/reo
 
 Use [Company Administrator Location Rooms](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/29-company-rooms.md) for the five tasks and exact limits.
 
+## Company administrator location equipment
+
+Six Company administrator equipment guides check an empty catalog, unsent Cancel/reopen, creation with a fictional tag, rename, separate tag removal and deactivation with retained history. The selected site is pictured; configuration remains separate from real inventory and appointment reservations.
+
+Use [Company Administrator Location Equipment](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/30-company-equipment.md) for the six tasks and exact limits.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →
