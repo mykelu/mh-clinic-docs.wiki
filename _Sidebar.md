@@ -73,6 +73,7 @@
 - [Branch Consent Drafts](Short-Deck-Library#branch-consent-drafts-and-publication)
 - [Branch Intake Questions](Short-Deck-Library#branch-intake-and-optional-questions)
 - [Branch Consult-Reason Catalog](Short-Deck-Library#branch-consult-reason-catalog)
+- [Branch Formulary Preparation](Short-Deck-Library#branch-formulary-preparation)
 - [Professional Note Decks](Short-Deck-Library#assigned-appointment-notes)
 - [Specialty Prerequisite Decks](Short-Deck-Library#specialty-prerequisites)
 - [Nutrition Chart Draft Decks](Short-Deck-Library#nutrition-chart-drafts)

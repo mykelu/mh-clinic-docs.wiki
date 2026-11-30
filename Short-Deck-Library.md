@@ -400,6 +400,12 @@ Five Branch administrator consult-reason guides check inherited catalog read/rel
 
 Use [Branch Consult-Reason Catalog](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/21-branch-consult-reasons.md) for the five tasks and limits.
 
+## Branch formulary preparation
+
+Seven Branch administrator formulary guides check preparation read/filter, unsent reload, single-item revisions, local worksheet preview, a two-row preparation batch and the separate clinical-publication boundary. Saved entries remain Awaiting review. All product names, references and classifications are fictional; no regulatory verification, clinical publication or prescription is demonstrated.
+
+Use [Branch Formulary Preparation](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/22-branch-formulary-preparation.md) for the seven tasks and exact limits.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →

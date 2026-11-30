@@ -457,6 +457,10 @@ The [checked Intake definition](https://github.com/mykelu/mh-clinic-docs/blob/do
 
 The [checked Branch catalog retirement](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/21-branch-consult-reasons.md) keeps the definition listed as Retired while its note/version tables remain empty; populated historical notes are not exercised. Save reason submits directly; actual clinician selection and uncertain outcomes require separate checked examples.
 
+## Does branch formulary preparation publish a product?
+
+The [checked branch tasks](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/22-branch-formulary-preparation.md) retain Awaiting review entries, not published versions. Reselect the saved entry after a full reload; worksheet preview is local and its separate preparation action still requires clinical review. All product examples are fictional and do not verify regulatory evidence.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →
