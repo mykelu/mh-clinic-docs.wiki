@@ -481,6 +481,10 @@ The [checked theme workflows](https://github.com/mykelu/mh-clinic-docs/blob/docs
 
 The [checked private-header workflows](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/27-company-document-headers.md) save defaults separately from payer proposal approval and invoice issuance. Brand inheritance creates no local override, and the company-clear example affects an already-cleared brand’s fallback without writing a new brand revision.
 
+## Does the Company administrator location editor use a separate review screen?
+
+The [checked company location tasks](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/28-company-locations.md) save directly with a fixed reason. Selecting a brand targets a location definition while the account remains company-wide; deactivation retains the row/history, but the empty appointment fixture does not establish populated historical preservation or actual booking-choice behavior.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →
