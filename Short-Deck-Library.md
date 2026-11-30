@@ -198,6 +198,10 @@ Fourteen guides separate open-stage configuration, explicit-date lead recording,
 
 Eight guides separate Manager CSV preview/import and exact-pair merge preview/confirmation from unavailable Member import and Manager/Member retention recording. A native initially empty directory remains unchanged after CSV preview; explicit import and merge have separate receipts and reopened results. The same peer’s later Member and Read-only states retain contact ownership without restoring absent controls. The boundary guides inspect the visible CSV-download control without downloading a file or claiming its contents.
 
+## CRM scoped pipeline reports
+
+Eighteen guides separate Administrator/Manager team reports from Member/Read-only assigned-lead reports. Each role has current-date, empty earlier-period, selected empty Closed-stage and native CSV-download guides; the two team-reading roles also have selected-owner guides. Actual files retain exact stage summaries, scope, workspace and dates. Current totals remain present snapshots even when an earlier activity period is empty; report reads change no records.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →

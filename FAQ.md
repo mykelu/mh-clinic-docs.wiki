@@ -301,6 +301,10 @@ The [pipeline guides](Short-Deck-Library#crm-pipeline-scopes-and-queues) keep te
 
 The [contact-data guides](Short-Deck-Library#crm-contact-data-and-role-boundaries) show Manager import preview and commit, with Member and Read-only examples lacking import controls. Retention recording is absent in the checked Manager and Member views; ask an Administrator through your organization’s process if a separate request is needed. Manager pair preview and explicit merge are documented as separate tasks.
 
+## Do CRM activity dates change current lead totals?
+
+The [scoped reporting guides](Short-Deck-Library#crm-scoped-pipeline-reports) distinguish present totals from selected-period activity. An empty earlier activity period can retain current lead and overdue totals; native CSV downloads preserve those separate measures. Exact role and selected-owner scope remain explicit.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →

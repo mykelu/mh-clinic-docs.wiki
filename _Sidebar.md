@@ -34,6 +34,7 @@
 - [Separate CRM Workspace Creation](Short-Deck-Library#separate-crm-workspace-creation)
 - [CRM Pipeline Scopes and Queues](Short-Deck-Library#crm-pipeline-scopes-and-queues)
 - [CRM Contact Data and Role Boundaries](Short-Deck-Library#crm-contact-data-and-role-boundaries)
+- [CRM Scoped Pipeline Reports](Short-Deck-Library#crm-scoped-pipeline-reports)
 - [Professional Note Decks](Short-Deck-Library#assigned-appointment-notes)
 - [Specialty Prerequisite Decks](Short-Deck-Library#specialty-prerequisites)
 - [Nutrition Chart Draft Decks](Short-Deck-Library#nutrition-chart-drafts)
