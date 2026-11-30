@@ -377,6 +377,10 @@ The [exact-role reference guides](Short-Deck-Library#crm-party-references-on-sel
 
 The [exact-grant guides](Short-Deck-Library#statement-review-and-closed-period-access) show Owner-only and Finance administrator-only unavailable views for a known closed period, while an isolated Auditor completes the separate download. Check the actual grant combination; these examples do not describe accounts with additional roles. The Bookkeeper’s selected-statement timing boundary is also documented separately.
 
+## Does a supplier withholding link settle Payables or remit tax?
+
+The [supplier-withholding guides](Short-Deck-Library#supplier-withholding-and-payables-application) separate the reviewer’s evidence link from Bookkeeper’s Payables application. Applying an existing reviewed journal allocates cash and withholding credit to the registered bills; it does not remit withholding to a tax authority or file a return. The already-applied example creates no duplicate allocation.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →

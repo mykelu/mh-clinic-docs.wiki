@@ -284,6 +284,12 @@ Five statement-review and closed-period guides distinguish Bookkeeper preparatio
 
 The unavailable views use a known closed period independently verified by an authorized reader. They are not empty-list or missing-period examples. The successful Auditor export leaves the period closed and records a pack release; restoring or importing the pack is outside the walkthrough.
 
+## Supplier withholding and Payables application
+
+Six supplier-withholding guides separate single-bill and corrected multi-bill evidence links, an inconsistent-batch rejection, Bookkeeper Payables application, and an already-applied result that creates no duplicate allocation.
+
+Evidence links retain reviewed groups without closing bills. Application uses existing posted journals; the fully applied repeat creates no new allocations. These examples do not constitute tax filing, remittance or legal eligibility. See the canonical Accounting manual for the prerequisites and exact minor-unit rows.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →
