@@ -406,6 +406,12 @@ Seven Branch administrator formulary guides check preparation read/filter, unsen
 
 Use [Branch Formulary Preparation](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/22-branch-formulary-preparation.md) for the seven tasks and exact limits.
 
+## Branch professional rates and hours
+
+Seven Branch administrator professional-configuration guides check an already-assigned fictional counselor: unconfigured read, unsent review/back/discard, explicit rates and regular online hours, explicit zero payout, by-appointment hours and separate keep/replace copying. Copying stays local until review and confirmation; no appointment or actual payment is created.
+
+Use [Branch Professional Rates and Hours](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/23-branch-professional-configuration.md) for the seven tasks and limits.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →

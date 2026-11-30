@@ -8,6 +8,8 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 1 December 2026
 
+- Added seven exact-branch professional-configuration tasks with native explicit rates, regular/by-appointment online hours and separate keep/replace copying. Assignment, credentials and global settings remain setup prerequisites; no booking or payment is created.
+
 - Added seven exact-branch formulary preparation tasks with native retained revisions, local worksheet preview and a two-row preparation batch. Branch-only preparation remains distinct from clinical publication; all product evidence is fictional and unverified.
 
 - Added five exact-branch consult-reason tasks: inherited read, unsent Cancel and direct create/edit/retire. The same definition remains listed as Retired; other scopes stay unchanged and the note/version tables remain empty.

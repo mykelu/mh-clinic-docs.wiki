@@ -461,6 +461,10 @@ The [checked Branch catalog retirement](https://github.com/mykelu/mh-clinic-docs
 
 The [checked branch tasks](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/22-branch-formulary-preparation.md) retain Awaiting review entries, not published versions. Reselect the saved entry after a full reload; worksheet preview is local and its separate preparation action still requires clinical review. All product examples are fictional and do not verify regulatory evidence.
 
+## Does copying professional hours save or reserve them?
+
+The [checked branch tasks](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/23-branch-professional-configuration.md) copy local draft hours; review and explicit confirmation are still required. Keep skips occupied target days and Replace changes matching target-day intervals. No appointment, reservation or actual payment is created.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →
