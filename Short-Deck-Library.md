@@ -394,6 +394,12 @@ Four Branch administrator Intake guides check explicit document selection/read, 
 
 Use [Branch Intake](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/20-branch-intake.md) for the four tasks and exact limits.
 
+## Branch consult-reason catalog
+
+Five Branch administrator consult-reason guides check inherited catalog read/reload, cancelling an unsent draft, and three direct saves: create, edit and retire. Native receipts and reload retain the same reason and availability; other scopes and grant stay unchanged; note/version/appointment tables stay empty. Actual clinician selection and clinical record writes are separate.
+
+Use [Branch Consult-Reason Catalog](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/21-branch-consult-reasons.md) for the five tasks and limits.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →

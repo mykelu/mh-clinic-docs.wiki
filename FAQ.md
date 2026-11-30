@@ -453,6 +453,10 @@ The [checked consent tasks](https://github.com/mykelu/mh-clinic-docs/blob/docs/p
 
 The [checked Intake definition](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/20-branch-intake.md) selects one optional question and retains it through draft save and publication. Its administrative preview answer stays empty and disabled, while existing client answers stay unchanged. After a full page reload, reselect Intake before checking its definition.
 
+## Does retiring a consult reason remove its existing notes?
+
+The [checked Branch catalog retirement](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/21-branch-consult-reasons.md) keeps the definition listed as Retired while its note/version tables remain empty; populated historical notes are not exercised. Save reason submits directly; actual clinician selection and uncertain outcomes require separate checked examples.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →

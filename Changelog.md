@@ -8,6 +8,8 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 1 December 2026
 
+- Added five exact-branch consult-reason tasks: inherited read, unsent Cancel and direct create/edit/retire. The same definition remains listed as Retired; other scopes stay unchanged and the note/version tables remain empty.
+
 - Added four exact-branch Intake tasks with native draft/publication checks and one optional question. Preview answers stay empty/disabled; separate Consent and existing client answers/decisions remain unchanged.
 
 - Added four exact-branch consent tasks: unpublished read/reload, unsent draft/discard, confirmed draft save and explicit publication with native previews, matched receipts and retained content. Intake and existing client answers/decisions remain unchanged.
