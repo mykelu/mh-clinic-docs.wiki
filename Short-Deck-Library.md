@@ -206,6 +206,10 @@ Eighteen guides separate Administrator/Manager team reports from Member/Read-onl
 
 Eleven guides distinguish Administrator connection/link/unlink/default/disconnect outcomes from Manager and Member control boundaries. Administrator, Manager and Member each have a native short-lived Accounting party-reference guide; the later Read-only view retains its directory record without those writer panels. Fictional received status, real scope approval, sender credential setup, operational delivery and Accounting redemption remain separate. Generated public values are minimized placeholders.
 
+## Accounting chart and access
+
+Nine guides use separate exact owner, Finance administrator, Bookkeeper, Finance approver and Auditor actors. Native fictional account and period saves retain their receipts and reopened states. Reader guides distinguish chart inspection and empty journals from unavailable configuration or preparation controls. The Bookkeeper form’s currency prerequisite is explicit; journal preview, approval, posting and posted-register tasks remain separate.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →

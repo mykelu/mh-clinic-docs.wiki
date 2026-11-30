@@ -309,6 +309,10 @@ The [scoped reporting guides](Short-Deck-Library#crm-scoped-pipeline-reports) di
 
 The [connection and handoff guides](Short-Deck-Library#crm-connections-and-party-handoff) separate retained configuration, record associations and current reference issuance from actual source delivery or Accounting redemption. Native handoff guidance requires use within 15 minutes and separate Accounting book access. Public identifiers and generated values are minimized placeholders.
 
+## Does Accounting chart access include configuration or journal posting?
+
+The [chart and access guides](Short-Deck-Library#accounting-chart-and-access) separate owner/Finance administrator setup from three reader roles and their control boundaries. The blank Bookkeeper preparation form still requires book currency before guided amounts. Fictional account and period saves do not create or post journals.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →

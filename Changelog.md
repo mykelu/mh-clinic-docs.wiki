@@ -8,6 +8,7 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 30 November 2026
 
+- Added nine exact-role Accounting chart, fictional period, reader and control-boundary guides.
 - Added eleven exact-role CRM connection, association, default-assignee, disconnect, handoff and unavailable-control guides.
 - Added eighteen exact-role CRM current/activity/stage/owner reporting and native CSV-download guides.
 - Added eight exact-role CRM import, reviewed-merge, unavailable retention and Read-only contact-data guides.

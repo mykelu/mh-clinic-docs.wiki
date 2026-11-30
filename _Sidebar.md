@@ -36,6 +36,7 @@
 - [CRM Contact Data and Role Boundaries](Short-Deck-Library#crm-contact-data-and-role-boundaries)
 - [CRM Scoped Pipeline Reports](Short-Deck-Library#crm-scoped-pipeline-reports)
 - [CRM Connections and Party Handoff](Short-Deck-Library#crm-connections-and-party-handoff)
+- [Accounting Chart and Access](Short-Deck-Library#accounting-chart-and-access)
 - [Professional Note Decks](Short-Deck-Library#assigned-appointment-notes)
 - [Specialty Prerequisite Decks](Short-Deck-Library#specialty-prerequisites)
 - [Nutrition Chart Draft Decks](Short-Deck-Library#nutrition-chart-drafts)
