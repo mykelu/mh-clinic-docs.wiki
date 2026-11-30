@@ -333,6 +333,10 @@ The [payroll-core guides](Short-Deck-Library#exact-grant-payroll-core) separate 
 
 The [contribution and remittance guides](Short-Deck-Library#contribution-previews-and-remittance-evidence) use fictional supplied schedules, amounts and receipt references. Comparisons do not record receipts; allocations do not pay agencies; saved receipts and corrections do not execute or correct bank transactions. The correction retains the original amount and a reason. The successful saved-receipt reconciliation explicitly uses both reviewer grants. Confirm applicable legal or regulatory requirements with a lawyer or the DPO.
 
+## Can a reviewed contribution preview be available without an active module?
+
+The [reviewed-schedule guides](Short-Deck-Library#reviewed-schedules-and-current-designation) show a synthetic preview after independent configuration review and current designated signoff, while SSS still has **No active edition**. Acceptance is separately retained as **awaiting release**. Revocation removes preview eligibility; redesignation alone does not restore it, while fresh signoff does. All inputs and qualification references are fictional. Confirm legal or regulatory requirements with a lawyer or the DPO.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →

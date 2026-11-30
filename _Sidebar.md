@@ -42,6 +42,7 @@
 - [Exact-reader Subledgers and Invoices](Short-Deck-Library#exact-reader-subledgers-and-invoices)
 - [Exact-grant Payroll Core](Short-Deck-Library#exact-grant-payroll-core)
 - [Contribution Previews and Remittance Evidence](Short-Deck-Library#contribution-previews-and-remittance-evidence)
+- [Reviewed Schedules and Current Designation](Short-Deck-Library#reviewed-schedules-and-current-designation)
 - [Professional Note Decks](Short-Deck-Library#assigned-appointment-notes)
 - [Specialty Prerequisite Decks](Short-Deck-Library#specialty-prerequisites)
 - [Nutrition Chart Draft Decks](Short-Deck-Library#nutrition-chart-drafts)

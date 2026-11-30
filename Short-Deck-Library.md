@@ -230,6 +230,10 @@ Sixteen guides distinguish an isolated Payroll operator, a combined Finance appr
 
 Twelve guides separate supplied fictional schedule previews and JSON recovery, empty and posted comparisons, missing agency allocations, retained 40/30/20/10 deduction allocation, SSS and Combined receipts, correction history and saved-receipt reconciliation. Finance approver alone has unavailable Payroll access; successful reconciliation explicitly uses both Finance approver and Payroll operator. None of the synthetic evidence actions sends a payment or agency submission. Reviewed statutory schedules remain separate. Seven focused field close-ups use a separately verified fictional replay; original full forms remain supporting context and original result images remain unchanged.
 
+## Reviewed schedules and current designation
+
+Twelve guides distinguish isolated administrator preparation, independent Finance approver configuration review, current owner-recorded statutory reviewer designation and signoff, Payroll operator preview eligibility, earlier-cutoff recovery, acceptance without activation, revocation and fresh-signoff renewal. The reviewed preview can be available while the separately observed module still has No active edition. Redesignation alone does not renew old signoff. Thirteen wider saved-rate/readiness close-ups are explicitly labeled as a separate verified fictional replay. Schedules, sources and qualification references are fictional; no real qualification, statutory determination or payment is established.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →
