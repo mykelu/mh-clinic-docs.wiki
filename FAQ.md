@@ -357,6 +357,10 @@ The [invitation and explicit-grant guides](Short-Deck-Library#book-invitations-a
 
 The [Clinic entry guides](Short-Deck-Library#clinic-connected-entry-and-standalone-continuity) separate five exact-role destination mappings, an explicit-role mismatch, six missing-handoff returns, and owner opt-in/disconnect. Returning to Accounting retains an existing standalone grant and does not create connected access. Clinic source launch, mapping approval and identity challenges are not pictured.
 
+## Can a standalone Finance administrator enable or disconnect Clinic book access?
+
+The [two setting guides](Short-Deck-Library#standalone-finance-administrator-clinic-book-settings) independently check the nonowner Finance administrator’s explicit actions and retained reload states. Original grants remain unchanged. Connected viewer entry and source-side approval are separate tasks.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →

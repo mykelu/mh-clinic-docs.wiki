@@ -256,6 +256,10 @@ Fourteen Clinic connected-entry guides distinguish five successful explicit-role
 
 Connected role management is excluded; Finance administrator book configuration remains offered. The owner-only mismatch lacks an explicit Bookkeeper grant. Returning without a handoff retains the existing standalone account; disconnect rejects the checked separate Payroll viewer while preserving all original standalone grants.
 
+## Standalone Finance administrator Clinic book settings
+
+Two standalone Finance administrator setting guides independently enable approved Clinic mappings and disconnect Clinic access, with exact nonowner access and retained reload states. Original administrator and owner grants remain unchanged; these two setting walkthroughs do not open a connected viewer.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →
