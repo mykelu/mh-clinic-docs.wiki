@@ -433,6 +433,10 @@ The [checked HMO-only identity](https://github.com/mykelu/mh-clinic-docs/blob/do
 
 The [checked account](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/15-branch-administrator-authentication.md) retains its one explicit branch grant through its six authentication tasks. It has no company-wide administrator or clinical role; configuration saves and delegation remain separate workflows.
 
+## Is a reviewed branch draft already saved?
+
+The [checked branch tasks](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/16-branch-configuration.md) show that **Back to draft** retains unsent fields without a save request; confirmed discard/reload keeps the original profile. The separate profile/policy save guides use **Confirm reviewed save**, the verified-receipt notice and reopened retained values after reload. Booking/cancellation outcomes and uncertain-save recovery remain separate tasks.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →

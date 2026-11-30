@@ -364,6 +364,12 @@ Six Branch administrator guides separate authenticator enrollment, the inline pa
 
 Use the [Branch Administrator Authentication guide](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/15-branch-administrator-authentication.md) for the six tasks and evidence limits.
 
+## Branch configuration and unsaved drafts
+
+Four Branch administrator configuration guides check current read/reload, returning a review to an unsaved draft and confirmed discard, and actual separately confirmed public-profile and booking-rule saves. Matched native receipts, retained reopened values and unchanged other branches, appointments and grant are checked for one explicitly assigned fictional branch.
+
+Use [Branch Configuration](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/16-branch-configuration.md) for the four tasks and exact evidence limits.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →

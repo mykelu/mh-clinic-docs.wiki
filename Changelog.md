@@ -8,6 +8,8 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 1 December 2026
 
+- Added four exact-branch configuration tasks: unchanged read/reload, unsaved review/back-to-draft/discard and native separately confirmed profile/booking-rule saves with matched receipts and reopened retained values.
+
 - Added six Branch administrator authentication/passkey tasks with one explicit branch grant, retained native verified sessions and unchanged configuration; configuration saves and delegation remain separate.
 
 - Added five HMO-only authentication/passkey tasks: actual password destination and setup boundary, offered sign-out/password recheck, and virtual passkey registration, sign-in and removal. No authenticator enrollment or MFA receipt is inferred; contract assignment stays unchanged and no request is created.
