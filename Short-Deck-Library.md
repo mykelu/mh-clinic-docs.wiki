@@ -358,6 +358,12 @@ Five HMO scheduler guides check password access to one assigned program, the aut
 
 See the [authentication manual](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/01-getting-started-and-mfa.md#checked-hmo-only-password-and-passkey-access) for the five short guides and exact evidence limits.
 
+## Branch administrator authentication
+
+Six Branch administrator guides separate authenticator enrollment, the inline password challenge, the offered passkeys-purpose identity recheck, and virtual passkey registration, sign-in and removal. This exact account has one explicit branch grant; native verified sessions retain the same assigned branch and leave its grant and configuration unchanged.
+
+Use the [Branch Administrator Authentication guide](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/15-branch-administrator-authentication.md) for the six tasks and evidence limits.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →

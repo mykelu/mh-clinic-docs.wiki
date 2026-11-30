@@ -429,6 +429,10 @@ The [checked company-access tasks](https://github.com/mykelu/mh-clinic-docs/blob
 
 The [checked HMO-only identity](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/01-getting-started-and-mfa.md#checked-hmo-only-password-and-passkey-access) uses its actual **Sign out and verify again** action and a fresh password session. It has no required authenticator enrollment or MFA receipt. Accounts with additional roles can differ. Virtual passkey registration, sign-in and removal are checked separately; real-device prompts and recovery are not pictured.
 
+## Does signing in as Branch administrator grant company-wide or clinical access?
+
+The [checked account](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/15-branch-administrator-authentication.md) retains its one explicit branch grant through its six authentication tasks. It has no company-wide administrator or clinical role; configuration saves and delegation remain separate workflows.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →
