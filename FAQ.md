@@ -405,6 +405,10 @@ Yes. The [four authenticator guides](Short-Deck-Library#authenticator-setup-and-
 
 No. The [two identity-recheck guides](Short-Deck-Library#identity-recheck-for-staff-passkeys) follow **Verify MFA again** through **Verify your identity** and back to **Staff passkeys**; the empty passkey list remains after reload. They cover only the authenticator path for Company administrator and Coordinator, with existing staff scope unchanged.
 
+## Are passkey registration, sign-in and removal separate tasks?
+
+Yes. The [six passkey guides](Short-Deck-Library#staff-passkey-lifecycle) independently check these three tasks for Company administrator and Coordinator, including retained native credentials/sessions and removal followed by password plus authenticator access. They use a virtual training device; real device, chooser, biometric and browser confirmation-dialog screens are not pictured.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →

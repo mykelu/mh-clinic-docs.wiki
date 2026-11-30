@@ -324,6 +324,10 @@ First-time enrollment uses **Set up staff MFA** and **Verify and continue**. Lat
 
 Two separate identity-recheck guides show Company administrator and Coordinator following **Verify MFA again** from **Staff passkeys** through **Verify your identity** and back. The accepted authenticator code retains the destination after reload; existing staff scope and the empty passkey list stay unchanged. Passkey registration and other identity-check purposes remain separate tasks.
 
+## Staff passkey lifecycle
+
+Six passkey guides separate registration, sign-in and confirmed removal for Company administrator and Coordinator. Each uses a virtual training device and checks native saved credentials, verified sessions and retained outcomes. Real device, chooser, biometric and browser confirmation-dialog screens are not pictured; existing staff scope and authenticator enrollment stay unchanged.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →

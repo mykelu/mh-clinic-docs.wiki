@@ -8,6 +8,7 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 30 November 2026
 
+- Added six independently captured staff passkey registration/sign-in/removal guides with labeled virtual-device limits, retained outcomes and unchanged staff scope/authenticator enrollment.
 - Added two purpose-specific authenticator identity-recheck guides with retained return to Staff passkeys, unchanged staff scope and no passkey creation.
 - Added four safe authenticator enrollment/inline password-challenge guides with independently retained verified sessions and unchanged staff roles.
 - Added three specialist Clinical history availability/chart-routing guides, preserving the known appointment and verifying the actual offered destination without a clinical write.
