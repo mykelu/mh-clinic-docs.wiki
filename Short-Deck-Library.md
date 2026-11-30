@@ -382,6 +382,12 @@ Five Branch administrator location guides check the default Online read/reload, 
 
 Use [Branch Locations](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/18-branch-locations.md) for the five tasks and exact limits.
 
+## Branch consent drafts and publication
+
+Four Branch administrator consent guides distinguish initially unpublished read/reload, an unsent review/back-to-draft/discard, confirmed unpublished draft save and explicit publication of the same version. Native previews, matched receipts and retained content/reasons are checked for one assigned fictional branch; intake, existing client answers/decisions, appointments and grant remain unchanged.
+
+Use [Branch Consent](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/19-branch-consent.md) for the four tasks and exact limits.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →

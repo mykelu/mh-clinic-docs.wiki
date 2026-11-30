@@ -70,6 +70,7 @@
 - [Branch Configuration and Drafts](Short-Deck-Library#branch-configuration-and-unsaved-drafts)
 - [Branch Service Definitions](Short-Deck-Library#branch-service-definitions-and-activation)
 - [Branch Location Definitions](Short-Deck-Library#branch-location-definitions-and-activation)
+- [Branch Consent Drafts](Short-Deck-Library#branch-consent-drafts-and-publication)
 - [Professional Note Decks](Short-Deck-Library#assigned-appointment-notes)
 - [Specialty Prerequisite Decks](Short-Deck-Library#specialty-prerequisites)
 - [Nutrition Chart Draft Decks](Short-Deck-Library#nutrition-chart-drafts)

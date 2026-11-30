@@ -8,6 +8,8 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 1 December 2026
 
+- Added four exact-branch consent tasks: unpublished read/reload, unsent draft/discard, confirmed draft save and explicit publication with native previews, matched receipts and retained content. Intake and existing client answers/decisions remain unchanged.
+
 - Added five exact-branch location tasks: default Online read/reload, unsaved draft/discard and native confirmed physical-location create/edit/archive with matched receipts and retained values; existing appointments, availability rules, calendar blocks and grant stay unchanged.
 
 - Added five exact-branch service tasks: empty read/reload, unsaved draft/discard and native confirmed create/edit/archive with matched receipts and retained values. Existing appointments, professional rates, other branches and grant stay unchanged.
