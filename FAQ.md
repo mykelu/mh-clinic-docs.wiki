@@ -369,6 +369,10 @@ The [invitation-recipient guides](Short-Deck-Library#standalone-invitation-recip
 
 The [three exact-role fresh-book entry guides](Short-Deck-Library#exact-role-reconciliation-entry-in-a-fresh-book) show no imported statements, configured bank accounts or periods. Empty selections are not reconciliation, close readiness or export authority. The Bookkeeper’s missing bank-account prerequisite is separate from preparation permission.
 
+## Can an Auditor link a CRM party to a receivable here?
+
+The [exact-role reference guides](Short-Deck-Library#crm-party-references-on-selected-receivables) show an Auditor reading known selected unlinked and linked records without an entry form or link control. The Bookkeeper performs the separate link action. Those examples preserve balances and use synthetic inputs that begin at Accounting.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →

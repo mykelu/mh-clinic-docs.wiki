@@ -8,6 +8,7 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 30 November 2026
 
+- Added five selected-receivable CRM party-reference guides with exact Bookkeeper actions, Auditor reads and explicit destination-only evidence limits.
 - Added three exact-role Accounting reconciliation-entry guides, with empty-book prerequisites distinguished from readiness and permission outcomes.
 - Added five unassigned Accounting invitation-recipient guides with separate identity, sign-in, member-ID and book-role boundaries.
 - Added two exact nonowner Finance administrator Clinic book-setting guides with explicit action receipts and reload retention.

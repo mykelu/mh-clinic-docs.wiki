@@ -272,6 +272,12 @@ Three exact-role reconciliation-entry guides independently show Bookkeeper, Fina
 
 The Bookkeeper has preparation permission but no configured bank account, so the native import form is hidden. A missing selected period must not be treated as a general close or export permission test.
 
+## CRM party references on selected receivables
+
+Five CRM party-reference guides distinguish an exact Bookkeeper’s selected-receivable link, cleared input after changing documents and rejected invalid input from an Auditor’s unlinked and retained-link reads. Synthetic references enter at Accounting; no CRM source launch is illustrated.
+
+Focused close-ups use a separately labeled native replay; the initial full-card originals remain supporting evidence. The linked result survives reload without changing posted financial evidence or balances. The Auditor has no link-entry form for the selected receivable. A link is separate from invoice issuance, settlement and customer notification.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →
