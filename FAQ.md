@@ -329,6 +329,10 @@ The [exact-reader guides](Short-Deck-Library#exact-reader-subledgers-and-invoice
 
 The [payroll-core guides](Short-Deck-Library#exact-grant-payroll-core) separate operator preparation, combined-grant independent review, a separate Bookkeeper’s matching posting and explicit journal linking. The retained **linked** state and selected annual accounting totals are distinct from wage payment, bank movement or agency remittance. All amounts and employee details are fictional.
 
+## Do the remittance guides send money or determine contributions?
+
+The [contribution and remittance guides](Short-Deck-Library#contribution-previews-and-remittance-evidence) use fictional supplied schedules, amounts and receipt references. Comparisons do not record receipts; allocations do not pay agencies; saved receipts and corrections do not execute or correct bank transactions. The correction retains the original amount and a reason. The successful saved-receipt reconciliation explicitly uses both reviewer grants. Confirm applicable legal or regulatory requirements with a lawyer or the DPO.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →
