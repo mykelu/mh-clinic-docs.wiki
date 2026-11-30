@@ -325,6 +325,10 @@ The [five-type report guides](Short-Deck-Library#financial-reports-and-unsaved-p
 
 The [exact-reader guides](Short-Deck-Library#exact-reader-subledgers-and-invoices) separate Finance approver and Auditor draft reads from a later retained internal copy. The readers do not record the internal number or change the open receivable. Printing and customer issuance remain separate tasks; confirm statutory issuance requirements with a lawyer or the Data Protection Officer.
 
+## Does a linked payroll run mean wages were paid?
+
+The [payroll-core guides](Short-Deck-Library#exact-grant-payroll-core) separate operator preparation, combined-grant independent review, a separate Bookkeeper’s matching posting and explicit journal linking. The retained **linked** state and selected annual accounting totals are distinct from wage payment, bank movement or agency remittance. All amounts and employee details are fictional.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →

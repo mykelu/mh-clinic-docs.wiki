@@ -8,6 +8,7 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 30 November 2026
 
+- Added sixteen exact-grant payroll-core, draft-lifecycle, journal-evidence and cutoff-recovery guides.
 - Added eight exact-reader subledger, cutoff-recovery, recording-boundary and internal-invoice guides.
 - Added twenty-two exact-role financial report, earlier-period recovery, preparation-boundary and unsaved-preview guides.
 - Added thirteen isolated-role Accounting journal, independent-approval, posting and scoped-register guides.

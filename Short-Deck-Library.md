@@ -222,6 +222,10 @@ Twenty-two guides distinguish five financial report types across three isolated 
 
 Eight guides distinguish isolated Auditor balance reads, earlier-cutoff recovery and unavailable document-registration or settlement-allocation controls. Finance approvers and Auditors each have an unrecorded-draft guide and a retained-internal-invoice guide. The internal number is recorded separately by a Bookkeeper; reader flows preserve the original open amounts, send no recording commands and do not print or issue a customer invoice.
 
+## Exact-grant payroll core
+
+Sixteen guides distinguish an isolated Payroll operator, a combined Finance approver/Payroll operator reviewer and unavailable Bookkeeper payroll access. Employee entry, inclusive end-date readback, draft overlap, discard and replacement, independent review, missing posted evidence, exact linking and cutoff recovery remain separate. Wider audit/pay close-ups are explicitly labeled as a separate fictional replay. The linked journal and annual accounting totals do not establish payment or remittance; statement controls are not used.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →
