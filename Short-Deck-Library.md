@@ -290,6 +290,12 @@ Six supplier-withholding guides separate single-bill and corrected multi-bill ev
 
 Evidence links retain reviewed groups without closing bills. Application uses existing posted journals; the fully applied repeat creates no new allocations. These examples do not constitute tax filing, remittance or legal eligibility. See the canonical Accounting manual for the prerequisites and exact minor-unit rows.
 
+## Received certificates and credit usage
+
+Four received-withholding guides distinguish Bookkeeper certificate recording, a duplicate refusal, an excessive credit-usage refusal and a separate independent reviewer’s valid link to an existing posted credit line.
+
+The four tasks use existing posted journals and customer-payment evidence. Duplicate and excessive submissions are refusals; the separate valid link retains posted history and zero remaining credit. See the canonical Accounting manual for prerequisites and limits. These examples do not constitute tax filing, remittance or legal eligibility.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →

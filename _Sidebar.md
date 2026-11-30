@@ -54,6 +54,7 @@
 - [CRM Party References](Short-Deck-Library#crm-party-references-on-selected-receivables)
 - [Statement and Closed-Period Access](Short-Deck-Library#statement-review-and-closed-period-access)
 - [Supplier Withholding and Payables](Short-Deck-Library#supplier-withholding-and-payables-application)
+- [Received Certificates and Credit Usage](Short-Deck-Library#received-certificates-and-credit-usage)
 - [Professional Note Decks](Short-Deck-Library#assigned-appointment-notes)
 - [Specialty Prerequisite Decks](Short-Deck-Library#specialty-prerequisites)
 - [Nutrition Chart Draft Decks](Short-Deck-Library#nutrition-chart-drafts)

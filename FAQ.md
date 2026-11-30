@@ -381,6 +381,10 @@ The [exact-grant guides](Short-Deck-Library#statement-review-and-closed-period-a
 
 The [supplier-withholding guides](Short-Deck-Library#supplier-withholding-and-payables-application) separate the reviewer’s evidence link from Bookkeeper’s Payables application. Applying an existing reviewed journal allocates cash and withholding credit to the registered bills; it does not remit withholding to a tax authority or file a return. The already-applied example creates no duplicate allocation.
 
+## Does recording a withholding certificate post or apply credit automatically?
+
+No. The [received-certificate guides](Short-Deck-Library#received-certificates-and-credit-usage) separate Bookkeeper evidence recording from a different reviewer’s link to an existing posted credit line. Duplicate references and excessive usage are refused in separate guides; neither recording nor linking creates another journal, payment allocation, return filing or tax remittance.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →
