@@ -2,7 +2,7 @@
 
 > **Navigation:** [Home](Home) · [Getting Started](Getting-Started) · [Role Guides](Role-Guides) · [FAQ](FAQ)
 >
-> **Doc ID:** `MHD-WIK-20` · **Type:** Reference · **Audience:** Everyone · **Revised:** 30 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-WIK-20` · **Type:** Reference · **Audience:** Everyone · **Revised:** 1 December 2026 · All examples use synthetic data.
 
 Use the [short deck library](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/decks/04-persona-feature-library.md) when you want one persona, one task and one outcome. Exported guides have Markdown, a browser presentation, a printable PDF and an editable PowerPoint file.
 
@@ -345,6 +345,12 @@ See the [dedicated Company oversight viewer guide](https://github.com/mykelu/mh-
 Three Platform administrator guides separate a saved plain training note and retained versions, native Reload notes and a known empty client history. The exact platform-only account has no additional clinical role. The original fictional wording and correction remain unchanged; the reader offers no editing or Request access workflow, and other note formats remain separate.
 
 Use the [Platform Administrator Clinical Review guide](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/13-platform-administrator-clinical-review.md) for the three distinct tasks and their evidence limits.
+
+## Platform company administrator access
+
+Four Platform administrator guides separate an unavailable initial grant, the actual reasoned revocation of a prepared fictional company grant, unavailable reactivation, and the native recent revocation-history record. The empty account picker prevents a pictured grant or reactivation; other grants stay unchanged. The company picker does not filter recent history.
+
+Use the [Platform Company Administrator Access guide](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/14-platform-company-administrator-access.md) for the four distinct tasks, recipient prerequisites and evidence limits.
 
 ---
 

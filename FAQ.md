@@ -2,7 +2,7 @@
 
 > **Navigation:** [Home](Home) · [Getting Started](Getting-Started) · [Role Guides](Role-Guides) · [FAQ](FAQ) · [Glossary](Glossary)
 >
-> **Doc ID:** `MHD-WIK-14` · **Type:** Reference · **Audience:** Everyone, grouped by role · **Revised:** 30 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-WIK-14` · **Type:** Reference · **Audience:** Everyone, grouped by role · **Revised:** 1 December 2026 · All examples use synthetic data.
 
 Questions real users ask, grouped by role. Each answer is short and links to the full procedure. Jump to: [Everyone](#everyone) · [Patient and guardian](#patient-and-guardian) · [Front desk](#front-desk) · [Clinician](#clinician) · [Administrator](#administrator) · [Case manager](#case-manager) · [Corporate sponsor](#corporate-sponsor) · [Helpline](#helpline)
 
@@ -420,6 +420,10 @@ Use the [Company oversight viewer guide](https://github.com/mykelu/mh-clinic-doc
 ## Can the platform reader edit a saved note by refreshing?
 
 The [checked platform-only examples](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/13-platform-administrator-clinical-review.md) retain the plain training note and its saved versions, with no editing or Request access workflow. **Reload notes** refreshes that saved view; a known empty client retains its no-notes message without creating a record or changing permissions.
+
+## Why are grant and reactivation unavailable in the checked company-access example?
+
+The [checked company-access tasks](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/14-platform-company-administrator-access.md) show an empty recipient picker, so **Grant access** stays disabled even with a reason filled. Only the reasoned native revocation of a prepared fictional company grant and its actual recent **revoked** event are demonstrated. No grant/reactivation success or onboarding remedy is claimed; the company picker does not filter recent history.
 
 ---
 

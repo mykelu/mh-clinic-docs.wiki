@@ -2,9 +2,13 @@
 
 > **Navigation:** [Home](Home) · [Getting Started](Getting-Started) · [Role Guides](Role-Guides) · [FAQ](FAQ) · [Glossary](Glossary)
 >
-> **Doc ID:** `MHD-WIK-19` · **Type:** Reference · **Audience:** Everyone · **Revised:** 30 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-WIK-19` · **Type:** Reference · **Audience:** Everyone · **Revised:** 1 December 2026 · All examples use synthetic data.
 
 Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](https://github.com/mykelu/mh-clinic-docs/blob/main/CHANGELOG.md).
+
+## 1 December 2026
+
+- Added four company-scoped Platform administrator access guides: unavailable grant, native revocation of a prepared fictional grant, unavailable reactivation and real revocation-history reading, with a dedicated persona guide and explicit limits.
 
 ## 30 November 2026
 
