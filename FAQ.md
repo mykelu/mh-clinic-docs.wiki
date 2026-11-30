@@ -425,6 +425,10 @@ The [checked platform-only examples](https://github.com/mykelu/mh-clinic-docs/bl
 
 The [checked company-access tasks](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/14-platform-company-administrator-access.md) show an empty recipient picker, so **Grant access** stays disabled even with a reason filled. Only the reasoned native revocation of a prepared fictional company grant and its actual recent **revoked** event are demonstrated. No grant/reactivation success or onboarding remedy is claimed; the company picker does not filter recent history.
 
+## Does every HMO account have the staff authenticator check?
+
+The [checked HMO-only identity](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/01-getting-started-and-mfa.md#checked-hmo-only-password-and-passkey-access) uses its actual **Sign out and verify again** action and a fresh password session. It has no required authenticator enrollment or MFA receipt. Accounts with additional roles can differ. Virtual passkey registration, sign-in and removal are checked separately; real-device prompts and recovery are not pictured.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →

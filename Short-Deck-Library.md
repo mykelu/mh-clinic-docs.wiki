@@ -352,6 +352,12 @@ Four Platform administrator guides separate an unavailable initial grant, the ac
 
 Use the [Platform Company Administrator Access guide](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/14-platform-company-administrator-access.md) for the four distinct tasks, recipient prerequisites and evidence limits.
 
+## HMO-only password and passkeys
+
+Five HMO scheduler guides check password access to one assigned program, the authenticator-setup boundary, the actual offered sign-out/password recheck, and virtual passkey registration, sign-in and removal. This HMO-only account has no required authenticator enrollment or MFA verification receipt; its contract grant stays unchanged and no consultation request is created.
+
+See the [authentication manual](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/01-getting-started-and-mfa.md#checked-hmo-only-password-and-passkey-access) for the five short guides and exact evidence limits.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →

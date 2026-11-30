@@ -65,6 +65,7 @@
 - [Read-only Company Oversight Records](Short-Deck-Library#read-only-company-oversight-records)
 - [Platform Note-History Review](Short-Deck-Library#platform-note-history-review)
 - [Platform Company Administrator Access](Short-Deck-Library#platform-company-administrator-access)
+- [HMO Password and Passkeys](Short-Deck-Library#hmo-only-password-and-passkeys)
 - [Professional Note Decks](Short-Deck-Library#assigned-appointment-notes)
 - [Specialty Prerequisite Decks](Short-Deck-Library#specialty-prerequisites)
 - [Nutrition Chart Draft Decks](Short-Deck-Library#nutrition-chart-drafts)
