@@ -401,6 +401,10 @@ The [specialist history-access guides](Short-Deck-Library#specialist-clinical-hi
 
 Yes. The [four authenticator guides](Short-Deck-Library#authenticator-setup-and-inline-sign-in) independently show Company administrator and Coordinator setup, then a fresh password sign-in’s inline **Verify your sign-in** challenge. Accepted codes return to the retained workspace with unchanged roles; private authentication values and external device screens are absent from the public images.
 
+## Does Verify MFA again create a passkey?
+
+No. The [two identity-recheck guides](Short-Deck-Library#identity-recheck-for-staff-passkeys) follow **Verify MFA again** through **Verify your identity** and back to **Staff passkeys**; the empty passkey list remains after reload. They cover only the authenticator path for Company administrator and Coordinator, with existing staff scope unchanged.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →

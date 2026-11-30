@@ -59,6 +59,7 @@
 - [Own-note Reading in Clinical History](Short-Deck-Library#own-note-reading-in-clinical-history)
 - [Specialist Clinical History Availability](Short-Deck-Library#specialist-clinical-history-availability)
 - [Authenticator Setup and Inline Sign-in](Short-Deck-Library#authenticator-setup-and-inline-sign-in)
+- [Identity Recheck for Staff Passkeys](Short-Deck-Library#identity-recheck-for-staff-passkeys)
 - [Professional Note Decks](Short-Deck-Library#assigned-appointment-notes)
 - [Specialty Prerequisite Decks](Short-Deck-Library#specialty-prerequisites)
 - [Nutrition Chart Draft Decks](Short-Deck-Library#nutrition-chart-drafts)
