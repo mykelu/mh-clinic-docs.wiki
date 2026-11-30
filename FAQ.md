@@ -373,6 +373,10 @@ The [three exact-role fresh-book entry guides](Short-Deck-Library#exact-role-rec
 
 The [exact-role reference guides](Short-Deck-Library#crm-party-references-on-selected-receivables) show an Auditor reading known selected unlinked and linked records without an entry form or link control. The Bookkeeper performs the separate link action. Those examples preserve balances and use synthetic inputs that begin at Accounting.
 
+## Can any book owner or Finance administrator download an encrypted close pack?
+
+The [exact-grant guides](Short-Deck-Library#statement-review-and-closed-period-access) show Owner-only and Finance administrator-only unavailable views for a known closed period, while an isolated Auditor completes the separate download. Check the actual grant combination; these examples do not describe accounts with additional roles. The Bookkeeper’s selected-statement timing boundary is also documented separately.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →

@@ -278,6 +278,12 @@ Five CRM party-reference guides distinguish an exact Bookkeeper’s selected-rec
 
 Focused close-ups use a separately labeled native replay; the initial full-card originals remain supporting evidence. The linked result survives reload without changing posted financial evidence or balances. The Auditor has no link-entry form for the selected receivable. A link is separate from invoice issuance, settlement and customer notification.
 
+## Statement review and closed-period access
+
+Five statement-review and closed-period guides distinguish Bookkeeper preparation from timing-review authority, known-record Owner/Finance administrator access limits, and an isolated Auditor’s successful encrypted close-pack download.
+
+The unavailable views use a known closed period independently verified by an authorized reader. They are not empty-list or missing-period examples. The successful Auditor export leaves the period closed and records a pack release; restoring or importing the pack is outside the walkthrough.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →

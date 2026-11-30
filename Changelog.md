@@ -8,6 +8,7 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 30 November 2026
 
+- Added five exact-grant statement/closed-period guides, including known-record unavailable views and the distinct Auditor encrypted download.
 - Added five selected-receivable CRM party-reference guides with exact Bookkeeper actions, Auditor reads and explicit destination-only evidence limits.
 - Added three exact-role Accounting reconciliation-entry guides, with empty-book prerequisites distinguished from readiness and permission outcomes.
 - Added five unassigned Accounting invitation-recipient guides with separate identity, sign-in, member-ID and book-role boundaries.

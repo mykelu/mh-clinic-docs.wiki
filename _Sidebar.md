@@ -52,6 +52,7 @@
 - [Invitation Recipient Identity Setup](Short-Deck-Library#standalone-invitation-recipient-identity-setup)
 - [Exact-Role Reconciliation Entry](Short-Deck-Library#exact-role-reconciliation-entry-in-a-fresh-book)
 - [CRM Party References](Short-Deck-Library#crm-party-references-on-selected-receivables)
+- [Statement and Closed-Period Access](Short-Deck-Library#statement-review-and-closed-period-access)
 - [Professional Note Decks](Short-Deck-Library#assigned-appointment-notes)
 - [Specialty Prerequisite Decks](Short-Deck-Library#specialty-prerequisites)
 - [Nutrition Chart Draft Decks](Short-Deck-Library#nutrition-chart-drafts)
