@@ -8,6 +8,7 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 30 November 2026
 
+- Added eight exact-role CRM import, reviewed-merge, unavailable retention and Read-only contact-data guides.
 - Added fourteen CRM stage, lead, role-scoped queue, Read-only boundary and separate workspace-creation guides.
 - Added three standalone CRM workspace-creation guides that distinguish new Administrator access from unchanged original membership.
 - Added seventeen CRM directory creation, search, empty-recovery, record-ownership and Read-only guides.

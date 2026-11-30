@@ -297,6 +297,10 @@ No. The [standalone workspace guides](Short-Deck-Library#separate-crm-workspace-
 
 The [pipeline guides](Short-Deck-Library#crm-pipeline-scopes-and-queues) keep team and owned-lead scopes explicit; filtering changes only the displayed UTC queue. A Read-only user can create a separate standalone workspace as its Administrator while remaining Read-only in the original workspace. Lead recording does not establish contact or a completed follow-up.
 
+## Which CRM roles have import or retention-recording controls?
+
+The [contact-data guides](Short-Deck-Library#crm-contact-data-and-role-boundaries) show Manager import preview and commit, with Member and Read-only examples lacking import controls. Retention recording is absent in the checked Manager and Member views; ask an Administrator through your organization’s process if a separate request is needed. Manager pair preview and explicit merge are documented as separate tasks.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →

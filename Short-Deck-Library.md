@@ -194,6 +194,10 @@ Three standalone creation guides distinguish Administrator, Manager and Member m
 
 Fourteen guides separate open-stage configuration, explicit-date lead recording, four roles’ Due today/Overdue queues, Read-only writer boundaries and global workspace creation from a Read-only starting state. Administrator and Manager examples read team leads; Member and Read-only examples read owned leads. Queue filters use UTC and do not save record changes. A separately created workspace gives its creator Administrator access there while the original membership stays Read-only.
 
+## CRM contact data and role boundaries
+
+Eight guides separate Manager CSV preview/import and exact-pair merge preview/confirmation from unavailable Member import and Manager/Member retention recording. A native initially empty directory remains unchanged after CSV preview; explicit import and merge have separate receipts and reopened results. The same peer’s later Member and Read-only states retain contact ownership without restoring absent controls. The boundary guides inspect the visible CSV-download control without downloading a file or claiming its contents.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →
