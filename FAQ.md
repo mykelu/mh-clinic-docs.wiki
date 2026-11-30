@@ -397,6 +397,10 @@ No. The [own-note reading guides](Short-Deck-Library#own-note-reading-in-clinica
 
 The [specialist history-access guides](Short-Deck-Library#specialist-clinical-history-availability) capture Professional access plus a matching reviewed specialty booking, without additional general qualification or broad client care access. The existing history link retains a general unavailable page. Return to **My schedule** and use the actual offered chart for the known appointment. Other qualification/care grants and chart editing/signing remain unverified.
 
+## Are authenticator enrollment and later password verification separate tasks?
+
+Yes. The [four authenticator guides](Short-Deck-Library#authenticator-setup-and-inline-sign-in) independently show Company administrator and Coordinator setup, then a fresh password sign-in’s inline **Verify your sign-in** challenge. Accepted codes return to the retained workspace with unchanged roles; private authentication values and external device screens are absent from the public images.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →

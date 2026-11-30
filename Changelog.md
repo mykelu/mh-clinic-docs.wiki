@@ -8,6 +8,7 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 30 November 2026
 
+- Added four safe authenticator enrollment/inline password-challenge guides with independently retained verified sessions and unchanged staff roles.
 - Added three specialist Clinical history availability/chart-routing guides, preserving the known appointment and verifying the actual offered destination without a clinical write.
 - Added two own-note Clinical history reading guides, independently checking the section link and retained original/addendum versions without a clinical submission.
 - Added three specialist schedule/chart routing guides; the generic notes page is unavailable in the captured configuration and no clinical write is claimed.

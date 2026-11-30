@@ -314,6 +314,12 @@ Three specialist Clinical history guides separately show its unavailable page, t
 
 The general unavailable message does not prove that the known client or appointment is missing. No clinical write occurs. Other qualification/care-grant combinations and chart actions remain unverified; unavailable history form actions are not successful submissions.
 
+## Authenticator setup and inline sign-in
+
+Four authenticator guides separately show Company administrator and Coordinator enrollment and the inline challenge during later password sign-in. Each account’s existing company or brand scope remains unchanged. Safe web-control images conceal private authentication values; external app screens and other verification methods remain separate.
+
+First-time enrollment uses **Set up staff MFA** and **Verify and continue**. Later password sign-in uses inline **Verify your sign-in** and **Verify code**. See canonical Manual 01 for the checked steps and scope; the separate identity-verification page remains a separate task.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →
