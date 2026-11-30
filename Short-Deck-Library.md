@@ -210,6 +210,10 @@ Eleven guides distinguish Administrator connection/link/unlink/default/disconnec
 
 Nine guides use separate exact owner, Finance administrator, Bookkeeper, Finance approver and Auditor actors. Native fictional account and period saves retain their receipts and reopened states. Reader guides distinguish chart inspection and empty journals from unavailable configuration or preparation controls. The Bookkeeper form’s currency prerequisite is explicit; journal preview, approval, posting and posted-register tasks remain separate.
 
+## Isolated journal and register paths
+
+Thirteen guides distinguish Bookkeeper local validation and previews, changed-input review, draft saving and posting from a different Finance approver’s recorded independent approval. Three isolated reader roles each have a posted-register guide. Empty-range recovery, reversed-date validation and account filtering keep current scope explicit; journal totals are not account balances. Fictional book configuration and policy are prerequisites. Register close-ups use an explicitly labelled separate exact-role fictional replay; the original full-context captures remain available.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →

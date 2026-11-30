@@ -313,6 +313,10 @@ The [connection and handoff guides](Short-Deck-Library#crm-connections-and-party
 
 The [chart and access guides](Short-Deck-Library#accounting-chart-and-access) separate owner/Finance administrator setup from three reader roles and their control boundaries. The blank Bookkeeper preparation form still requires book currency before guided amounts. Fictional account and period saves do not create or post journals.
 
+## Does an Accounting preview, approval or register read post a journal?
+
+The [isolated-role guides](Short-Deck-Library#isolated-journal-and-register-paths) separate preview and draft saving from another actor’s approval and a later explicit posting. Register reads leave the posted journal unchanged. Empty results describe the selected date/account scope, and a register journal total is not an account balance.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →
