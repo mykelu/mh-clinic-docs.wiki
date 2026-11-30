@@ -340,6 +340,12 @@ Five Company oversight viewer record guides check matching filters, empty-search
 
 See the [dedicated Company oversight viewer guide](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/12-company-oversight-viewer.md) for the five distinct tasks, exact scope, canonical/legacy reader addresses and evidence limits. The existing sign-in-method deck now points to this role guide.
 
+## Platform note-history review
+
+Three Platform administrator guides separate a saved plain training note and retained versions, native Reload notes and a known empty client history. The exact platform-only account has no additional clinical role. The original fictional wording and correction remain unchanged; the reader offers no editing or Request access workflow, and other note formats remain separate.
+
+Use the [Platform Administrator Clinical Review guide](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/13-platform-administrator-clinical-review.md) for the three distinct tasks and their evidence limits.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →

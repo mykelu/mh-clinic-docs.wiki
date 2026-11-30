@@ -417,6 +417,10 @@ The [six oversight authentication guides](Short-Deck-Library#company-oversight-v
 
 Use the [Company oversight viewer guide](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/12-company-oversight-viewer.md) for the checked read-only client reader, matching/empty filters, exact evidence and Next/Previous record pages. Overview filters reset on reload, the exact-evidence disclosure collapses, and the selected record-page offset remains; the fictional client/history stay unchanged.
 
+## Can the platform reader edit a saved note by refreshing?
+
+The [checked platform-only examples](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/13-platform-administrator-clinical-review.md) retain the plain training note and its saved versions, with no editing or Request access workflow. **Reload notes** refreshes that saved view; a known empty client retains its no-notes message without creating a record or changing permissions.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →
