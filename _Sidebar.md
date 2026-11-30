@@ -68,6 +68,7 @@
 - [HMO Password and Passkeys](Short-Deck-Library#hmo-only-password-and-passkeys)
 - [Branch Administrator Authentication](Short-Deck-Library#branch-administrator-authentication)
 - [Branch Configuration and Drafts](Short-Deck-Library#branch-configuration-and-unsaved-drafts)
+- [Branch Service Definitions](Short-Deck-Library#branch-service-definitions-and-activation)
 - [Professional Note Decks](Short-Deck-Library#assigned-appointment-notes)
 - [Specialty Prerequisite Decks](Short-Deck-Library#specialty-prerequisites)
 - [Nutrition Chart Draft Decks](Short-Deck-Library#nutrition-chart-drafts)

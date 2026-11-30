@@ -437,6 +437,10 @@ The [checked account](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona
 
 The [checked branch tasks](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/16-branch-configuration.md) show that **Back to draft** retains unsent fields without a save request; confirmed discard/reload keeps the original profile. The separate profile/policy save guides use **Confirm reviewed save**, the verified-receipt notice and reopened retained values after reload. Booking/cancellation outcomes and uncertain-save recovery remain separate tasks.
 
+## Does a zero service override inherit the branch rule?
+
+The [checked service edit](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/17-branch-services.md) retains an explicit zero-hour override; blank inherits the branch rule. Its separate archived-service example stays listed after reload, while existing appointments remain unchanged. No new booking, cancellation outcome or reactivation is demonstrated.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →

@@ -8,6 +8,8 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 1 December 2026
 
+- Added five exact-branch service tasks: empty read/reload, unsaved draft/discard and native confirmed create/edit/archive with matched receipts and retained values. Existing appointments, professional rates, other branches and grant stay unchanged.
+
 - Added four exact-branch configuration tasks: unchanged read/reload, unsaved review/back-to-draft/discard and native separately confirmed profile/booking-rule saves with matched receipts and reopened retained values.
 
 - Added six Branch administrator authentication/passkey tasks with one explicit branch grant, retained native verified sessions and unchanged configuration; configuration saves and delegation remain separate.

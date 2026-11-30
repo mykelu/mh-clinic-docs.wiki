@@ -370,6 +370,12 @@ Four Branch administrator configuration guides check current read/reload, return
 
 Use [Branch Configuration](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/16-branch-configuration.md) for the four tasks and exact evidence limits.
 
+## Branch service definitions and activation
+
+Five Branch administrator service guides check an empty catalog read/reload, an unsaved review/back-to-draft/discard and actual separately confirmed create, edit and archive commands. Matched receipts and retained reload/reopened values are checked for one assigned fictional branch; existing appointments, professional rates, other branches’ services and the grant remain unchanged.
+
+Use [Branch Services](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/17-branch-services.md) for the five tasks and exact limits.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →
