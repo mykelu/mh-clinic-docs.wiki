@@ -8,6 +8,8 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 1 December 2026
 
+- Added five Company administrator room tasks: empty catalog, unsent Cancel/reopen, direct create/rename and deactivation retaining history. Parent-location setup, actual bookings and overlap checks remain separate.
+
 - Added five Company administrator location tasks: default Online read, unsent Cancel/reopen, direct physical-location create/edit and deactivation retaining history. Location definitions remain separate from actual bookings and rooms.
 
 - Added seven Company administrator private-header tasks: empty read, unsent discard, company save, brand inheritance/override and separate clear actions. Issuer labels remain fictional; payer approval and issuance are separate.

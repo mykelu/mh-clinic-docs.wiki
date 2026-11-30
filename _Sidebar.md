@@ -80,6 +80,7 @@
 - [Company and Brand Color Themes](Short-Deck-Library#company-and-brand-color-themes)
 - [Private Company and Brand Document Headers](Short-Deck-Library#private-company-and-brand-document-headers)
 - [Company Administrator Brand Locations](Short-Deck-Library#company-administrator-brand-locations)
+- [Company Administrator Location Rooms](Short-Deck-Library#company-administrator-location-rooms)
 - [Professional Note Decks](Short-Deck-Library#assigned-appointment-notes)
 - [Specialty Prerequisite Decks](Short-Deck-Library#specialty-prerequisites)
 - [Nutrition Chart Draft Decks](Short-Deck-Library#nutrition-chart-drafts)

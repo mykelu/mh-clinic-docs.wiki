@@ -442,6 +442,12 @@ Five Company administrator location guides check the default Online definition, 
 
 Use [Company Administrator Brand Locations](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/28-company-locations.md) for the five tasks and exact limits.
 
+## Company administrator location rooms
+
+Five Company administrator room guides check an empty catalog, unsent Cancel/reopen, direct creation, rename and deactivation with retained history. The selected brand and preconfigured physical site are pictured; room configuration remains separate from appointment booking and overlap checks.
+
+Use [Company Administrator Location Rooms](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/29-company-rooms.md) for the five tasks and exact limits.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →

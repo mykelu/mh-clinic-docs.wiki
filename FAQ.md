@@ -485,6 +485,10 @@ The [checked private-header workflows](https://github.com/mykelu/mh-clinic-docs/
 
 The [checked company location tasks](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/28-company-locations.md) save directly with a fixed reason. Selecting a brand targets a location definition while the account remains company-wide; deactivation retains the row/history, but the empty appointment fixture does not establish populated historical preservation or actual booking-choice behavior.
 
+## Does saving a room demonstrate appointment booking or overlap enforcement?
+
+The [checked room guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/29-company-rooms.md) verify configuration under one selected fictional brand and preconfigured physical location. Actual bookings, room assignment, buffers, overlap enforcement, populated historical preservation and active-appointment rejection require separate checked workflows.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →
