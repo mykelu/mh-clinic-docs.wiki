@@ -376,6 +376,12 @@ Five Branch administrator service guides check an empty catalog read/reload, an 
 
 Use [Branch Services](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/17-branch-services.md) for the five tasks and exact limits.
 
+## Branch location definitions and activation
+
+Five Branch administrator location guides check the default Online read/reload, an unsaved review/back-to-draft/discard and actual separately confirmed physical-location create, name/time-zone edit and archive. Matched receipts and retained reload/reopened values are checked for one assigned fictional branch; its default Online definition, other branches, existing appointments, availability rules, calendar blocks and grant stay unchanged.
+
+Use [Branch Locations](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/18-branch-locations.md) for the five tasks and exact limits.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →

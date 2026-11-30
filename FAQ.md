@@ -441,6 +441,10 @@ The [checked branch tasks](https://github.com/mykelu/mh-clinic-docs/blob/docs/pe
 
 The [checked service edit](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/17-branch-services.md) retains an explicit zero-hour override; blank inherits the branch rule. Its separate archived-service example stays listed after reload, while existing appointments remain unchanged. No new booking, cancellation outcome or reactivation is demonstrated.
 
+## Does the location time-zone example reschedule appointments?
+
+The [checked location edit](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/18-branch-locations.md) retains its revised name and UTC after reload, while existing appointment rows, availability rules and calendar blocks stay unchanged. Its synthetic location has no linked appointments, and the existing Online definition stays separate. Linked-record behavior and actual bookings need separate checks.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →
