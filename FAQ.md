@@ -341,6 +341,10 @@ The [reviewed-schedule guides](Short-Deck-Library#reviewed-schedules-and-current
 
 The [new-book tax-review guides](Short-Deck-Library#book-income-and-tax-review-prerequisites) show available activity only, with before-opening coverage warnings and missing current filing setup. The local worksheet’s fictional adjustments save no journal and calculate no tax rate. Reviewer older-certificate lookup and Bookkeeper receipt lookup are separate prerequisites; no certificate or credit use is recorded. Confirm legal or regulatory requirements with a lawyer or the DPO.
 
+## Do published-rule reads or new organization ownership expand the original grant?
+
+The [reader and organization-scope guides](Short-Deck-Library#published-rule-readers-and-separate-organization-scope) show that exact Bookkeeper and Auditor accounts can read a dated published rule but have no sample-comparison, drafting or publication controls. A standalone Finance administrator creates a separate organization and becomes its Organization owner; its original book grant stays unchanged. Missing-name feedback sends no creation request, and settings for the new book remain separate.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →

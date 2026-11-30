@@ -238,6 +238,10 @@ Twelve guides distinguish isolated administrator preparation, independent Financ
 
 Twelve guides distinguish empty fiscal-year coverage warnings, current quarterly filing setup, temporary local worksheet feedback, recalculation/removal, cutoff recovery and empty supplier/received-withholding summaries. Separate exact-grant Finance approver and Bookkeeper examples distinguish older-certificate usage lookup from receipt lookup and disabled certificate recording. Empty reports do not establish complete historical records or tax due; worksheets save no journal, and missing lookup results link no credit. Populated evidence workflows remain separate. Three focused remaining-row and certificate-period field close-ups use separate verified native replays; the original full worksheet and period form remain supporting context.
 
+## Published-rule readers and separate organization scope
+
+Eight guides distinguish exact Bookkeeper and Auditor published-rule reads, unavailable sample comparison and earlier-date recovery. A standalone Finance administrator’s missing-name attempt sends no creation request; successful separate organization creation makes the same account Organization owner in its new scope while retaining only Finance administrator in the original book. Rule reading sends no rule or journal command. New-book configuration is separate work.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →
