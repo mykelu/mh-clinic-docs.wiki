@@ -45,6 +45,7 @@
 - [Reviewed Schedules and Current Designation](Short-Deck-Library#reviewed-schedules-and-current-designation)
 - [Book-Income and Tax-Review Prerequisites](Short-Deck-Library#book-income-and-tax-review-prerequisites)
 - [Published-Rule Readers and Separate Organization Scope](Short-Deck-Library#published-rule-readers-and-separate-organization-scope)
+- [Standalone Accounting Password Recovery](Short-Deck-Library#standalone-accounting-password-recovery)
 - [Professional Note Decks](Short-Deck-Library#assigned-appointment-notes)
 - [Specialty Prerequisite Decks](Short-Deck-Library#specialty-prerequisites)
 - [Nutrition Chart Draft Decks](Short-Deck-Library#nutrition-chart-drafts)

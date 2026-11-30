@@ -345,6 +345,10 @@ The [new-book tax-review guides](Short-Deck-Library#book-income-and-tax-review-p
 
 The [reader and organization-scope guides](Short-Deck-Library#published-rule-readers-and-separate-organization-scope) show that exact Bookkeeper and Auditor accounts can read a dated published rule but have no sample-comparison, drafting or publication controls. A standalone Finance administrator creates a separate organization and becomes its Organization owner; its original book grant stays unchanged. Missing-name feedback sends no creation request, and settings for the new book remain separate.
 
+## Does Accounting password recovery prove delivery or change my book role?
+
+The [standalone recovery guides](Short-Deck-Library#standalone-accounting-password-recovery) use a synthetic email relay; the conditional acknowledgement does not confirm account existence or real inbox delivery. Correcting a mismatch sends no reset request until an explicit save. After saving, the earlier session ends and a new sign-in retains the original book grant; this is separate from Clinic sign-in.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →

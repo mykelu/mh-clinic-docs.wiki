@@ -242,6 +242,10 @@ Twelve guides distinguish empty fiscal-year coverage warnings, current quarterly
 
 Eight guides distinguish exact Bookkeeper and Auditor published-rule reads, unavailable sample comparison and earlier-date recovery. A standalone Finance administrator’s missing-name attempt sends no creation request; successful separate organization creation makes the same account Organization owner in its new scope while retaining only Finance administrator in the original book. Rule reading sends no rule or journal command. New-book configuration is separate work.
 
+## Standalone Accounting password recovery
+
+Eighteen guides distinguish requesting a link, correcting locally mismatched passwords and explicitly saving a new password for six separate Accounting personas. The earlier session ends; a new sign-in retains the original fictional book grant. Password values are concealed, and no usable reset link or token is published. Conditional acknowledgements do not confirm account existence or real inbox delivery; these captures use a synthetic email relay.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →

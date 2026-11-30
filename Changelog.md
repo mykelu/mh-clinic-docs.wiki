@@ -8,6 +8,7 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 30 November 2026
 
+- Added eighteen separate-persona Accounting link-request, mismatch-correction and explicit password-reset guides, with conditional acknowledgements and synthetic-relay limitations.
 - Added eight exact-reader posting-rule, date-recovery and separate-organization-scope guides.
 - Added twelve new-book income, tax-review, temporary worksheet and certificate-prerequisite guides.
 - Added twelve reviewed-schedule preparation, current-designation, preview, acceptance, revocation and fresh-signoff recovery guides.
