@@ -337,6 +337,10 @@ The [contribution and remittance guides](Short-Deck-Library#contribution-preview
 
 The [reviewed-schedule guides](Short-Deck-Library#reviewed-schedules-and-current-designation) show a synthetic preview after independent configuration review and current designated signoff, while SSS still has **No active edition**. Acceptance is separately retained as **awaiting release**. Revocation removes preview eligibility; redesignation alone does not restore it, while fresh signoff does. All inputs and qualification references are fictional. Confirm legal or regulatory requirements with a lawyer or the DPO.
 
+## Do empty tax reports and worksheet previews establish tax due?
+
+The [new-book tax-review guides](Short-Deck-Library#book-income-and-tax-review-prerequisites) show available activity only, with before-opening coverage warnings and missing current filing setup. The local worksheet’s fictional adjustments save no journal and calculate no tax rate. Reviewer older-certificate lookup and Bookkeeper receipt lookup are separate prerequisites; no certificate or credit use is recorded. Confirm legal or regulatory requirements with a lawyer or the DPO.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →

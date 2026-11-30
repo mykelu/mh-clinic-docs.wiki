@@ -8,6 +8,7 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 30 November 2026
 
+- Added twelve new-book income, tax-review, temporary worksheet and certificate-prerequisite guides.
 - Added twelve reviewed-schedule preparation, current-designation, preview, acceptance, revocation and fresh-signoff recovery guides.
 - Added twelve exact-grant contribution-preview, remittance-comparison, allocation, receipt, correction and reconciliation guides, with seven separately verified focused replay close-ups for slide readability.
 - Added sixteen exact-grant payroll-core, draft-lifecycle, journal-evidence and cutoff-recovery guides.

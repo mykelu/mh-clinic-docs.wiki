@@ -234,6 +234,10 @@ Twelve guides separate supplied fictional schedule previews and JSON recovery, e
 
 Twelve guides distinguish isolated administrator preparation, independent Finance approver configuration review, current owner-recorded statutory reviewer designation and signoff, Payroll operator preview eligibility, earlier-cutoff recovery, acceptance without activation, revocation and fresh-signoff renewal. The reviewed preview can be available while the separately observed module still has No active edition. Redesignation alone does not renew old signoff. Thirteen wider saved-rate/readiness close-ups are explicitly labeled as a separate verified fictional replay. Schedules, sources and qualification references are fictional; no real qualification, statutory determination or payment is established.
 
+## Book-income and tax-review prerequisites
+
+Twelve guides distinguish empty fiscal-year coverage warnings, current quarterly filing setup, temporary local worksheet feedback, recalculation/removal, cutoff recovery and empty supplier/received-withholding summaries. Separate exact-grant Finance approver and Bookkeeper examples distinguish older-certificate usage lookup from receipt lookup and disabled certificate recording. Empty reports do not establish complete historical records or tax due; worksheets save no journal, and missing lookup results link no credit. Populated evidence workflows remain separate. Three focused remaining-row and certificate-period field close-ups use separate verified native replays; the original full worksheet and period form remain supporting context.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →
