@@ -260,6 +260,12 @@ Connected role management is excluded; Finance administrator book configuration 
 
 Two standalone Finance administrator setting guides independently enable approved Clinic mappings and disconnect Clinic access, with exact nonowner access and retained reload states. Original administrator and owner grants remain unchanged; these two setting walkthroughs do not open a connected viewer.
 
+## Standalone invitation recipient identity setup
+
+Five standalone invitation-recipient guides separate missing-link recovery, local password mismatch, successful identity setup, separate sign-in and member-ID reading, and rejection of an already-used link. The recipient has no book role or ownership. Six role-labeled setup candidates map to this shared identity step without implying future access.
+
+Synthetic-relay acceptance does not establish real inbox delivery. Account setup and reading a member ID grant no book access; the explicit role grant is a separate administrator task.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →

@@ -361,6 +361,10 @@ The [Clinic entry guides](Short-Deck-Library#clinic-connected-entry-and-standalo
 
 The [two setting guides](Short-Deck-Library#standalone-finance-administrator-clinic-book-settings) independently check the nonowner Finance administrator’s explicit actions and retained reload states. Original grants remain unchanged. Connected viewer entry and source-side approval are separate tasks.
 
+## Does an Accounting invitation create book access?
+
+The [invitation-recipient guides](Short-Deck-Library#standalone-invitation-recipient-identity-setup) create an identity, then show separate sign-in with no assigned books. Reading the member ID grants nothing; an authorized administrator must separately assign the intended book role. Missing links, password mismatches and a known used-link rejection have separate guides.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →

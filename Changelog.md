@@ -8,6 +8,7 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 30 November 2026
 
+- Added five unassigned Accounting invitation-recipient guides with separate identity, sign-in, member-ID and book-role boundaries.
 - Added two exact nonowner Finance administrator Clinic book-setting guides with explicit action receipts and reload retention.
 - Added fourteen synthetic destination-entry, missing-handoff and owner opt-in/disconnect guides with explicit source-side evidence limits.
 - Added seven exact-grant Accounting invitation, duplicate-request, revocation and explicit Bookkeeper-grant guides, with synthetic-relay limitations.

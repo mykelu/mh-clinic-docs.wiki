@@ -49,6 +49,7 @@
 - [Book Invitations and Explicit Member-Role Grants](Short-Deck-Library#book-invitations-and-explicit-member-role-grants)
 - [Clinic Connected Entry and Standalone Continuity](Short-Deck-Library#clinic-connected-entry-and-standalone-continuity)
 - [Finance Administrator Clinic Settings](Short-Deck-Library#standalone-finance-administrator-clinic-book-settings)
+- [Invitation Recipient Identity Setup](Short-Deck-Library#standalone-invitation-recipient-identity-setup)
 - [Professional Note Decks](Short-Deck-Library#assigned-appointment-notes)
 - [Specialty Prerequisite Decks](Short-Deck-Library#specialty-prerequisites)
 - [Nutrition Chart Draft Decks](Short-Deck-Library#nutrition-chart-drafts)
