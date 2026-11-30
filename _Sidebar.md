@@ -71,6 +71,7 @@
 - [Branch Service Definitions](Short-Deck-Library#branch-service-definitions-and-activation)
 - [Branch Location Definitions](Short-Deck-Library#branch-location-definitions-and-activation)
 - [Branch Consent Drafts](Short-Deck-Library#branch-consent-drafts-and-publication)
+- [Branch Intake Questions](Short-Deck-Library#branch-intake-and-optional-questions)
 - [Professional Note Decks](Short-Deck-Library#assigned-appointment-notes)
 - [Specialty Prerequisite Decks](Short-Deck-Library#specialty-prerequisites)
 - [Nutrition Chart Draft Decks](Short-Deck-Library#nutrition-chart-drafts)

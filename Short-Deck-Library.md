@@ -388,6 +388,12 @@ Four Branch administrator consent guides distinguish initially unpublished read/
 
 Use [Branch Consent](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/19-branch-consent.md) for the four tasks and exact limits.
 
+## Branch Intake and optional questions
+
+Four Branch administrator Intake guides check explicit document selection/read, unsent review/back-to-draft/discard, a confirmed unpublished draft save and explicit publication with one optional preferred-name question. Native previews keep its answer empty and disabled; reload plus Intake reselection retains the definition. Separate Consent, existing client answers/decisions, appointments and grant remain unchanged.
+
+Use [Branch Intake](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/20-branch-intake.md) for the four tasks and exact limits.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →

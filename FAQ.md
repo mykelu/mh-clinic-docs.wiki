@@ -449,6 +449,10 @@ The [checked location edit](https://github.com/mykelu/mh-clinic-docs/blob/docs/p
 
 The [checked consent tasks](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/19-branch-consent.md) keep a saved draft unpublished until a separate explicit publication. Publication retains the fictional version/content but does not prove client delivery or acceptance; existing decisions stay unchanged. Real wording needs the clinic’s responsible review, including a lawyer or Data Protection Officer (DPO) for legal/privacy requirements.
 
+## Does selecting an Intake question create a client answer?
+
+The [checked Intake definition](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/20-branch-intake.md) selects one optional question and retains it through draft save and publication. Its administrative preview answer stays empty and disabled, while existing client answers stay unchanged. After a full page reload, reselect Intake before checking its definition.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →
