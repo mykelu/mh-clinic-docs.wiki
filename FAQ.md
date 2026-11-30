@@ -317,6 +317,10 @@ The [chart and access guides](Short-Deck-Library#accounting-chart-and-access) se
 
 The [isolated-role guides](Short-Deck-Library#isolated-journal-and-register-paths) separate preview and draft saving from another actor’s approval and a later explicit posting. Register reads leave the posted journal unchanged. Empty results describe the selected date/account scope, and a register journal total is not an account balance.
 
+## Can Accounting reports show opening balances without income activity?
+
+The [five-type report guides](Short-Deck-Library#financial-reports-and-unsaved-previews) separate the ledger, trial balance, income statement, balance sheet and cash-flow purposes under exact Bookkeeper, Finance approver and Auditor access. Their opening-only fixture retains PHP 100.00 cash/equity balances with zero income and expense activity. A separate PHP 25.00 guided preview creates no journal.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →

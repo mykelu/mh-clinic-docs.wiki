@@ -38,6 +38,7 @@
 - [CRM Connections and Party Handoff](Short-Deck-Library#crm-connections-and-party-handoff)
 - [Accounting Chart and Access](Short-Deck-Library#accounting-chart-and-access)
 - [Isolated Journal and Register Paths](Short-Deck-Library#isolated-journal-and-register-paths)
+- [Financial Reports and Unsaved Previews](Short-Deck-Library#financial-reports-and-unsaved-previews)
 - [Professional Note Decks](Short-Deck-Library#assigned-appointment-notes)
 - [Specialty Prerequisite Decks](Short-Deck-Library#specialty-prerequisites)
 - [Nutrition Chart Draft Decks](Short-Deck-Library#nutrition-chart-drafts)

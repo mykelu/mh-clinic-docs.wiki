@@ -8,6 +8,7 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 30 November 2026
 
+- Added twenty-two exact-role financial report, earlier-period recovery, preparation-boundary and unsaved-preview guides.
 - Added thirteen isolated-role Accounting journal, independent-approval, posting and scoped-register guides.
 - Added nine exact-role Accounting chart, fictional period, reader and control-boundary guides.
 - Added eleven exact-role CRM connection, association, default-assignee, disconnect, handoff and unavailable-control guides.

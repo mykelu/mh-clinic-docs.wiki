@@ -214,6 +214,10 @@ Nine guides use separate exact owner, Finance administrator, Bookkeeper, Finance
 
 Thirteen guides distinguish Bookkeeper local validation and previews, changed-input review, draft saving and posting from a different Finance approver’s recorded independent approval. Three isolated reader roles each have a posted-register guide. Empty-range recovery, reversed-date validation and account filtering keep current scope explicit; journal totals are not account balances. Fictional book configuration and policy are prerequisites. Register close-ups use an explicitly labelled separate exact-role fictional replay; the original full-context captures remain available.
 
+## Financial reports and unsaved previews
+
+Twenty-two guides distinguish five financial report types across three isolated reader roles. One existing fictional opening journal produces cash/equity balances and opening cash adjustments without income or expense activity. Earlier-period recovery, unavailable reader preparation controls, a Bookkeeper capital preview and changed-memo refresh have separate guides. Reports and previews leave the original journal unchanged; downloads and additional transaction recipes remain separate.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →
