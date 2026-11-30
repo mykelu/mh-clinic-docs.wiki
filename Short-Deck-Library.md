@@ -202,6 +202,10 @@ Eight guides separate Manager CSV preview/import and exact-pair merge preview/co
 
 Eighteen guides separate Administrator/Manager team reports from Member/Read-only assigned-lead reports. Each role has current-date, empty earlier-period, selected empty Closed-stage and native CSV-download guides; the two team-reading roles also have selected-owner guides. Actual files retain exact stage summaries, scope, workspace and dates. Current totals remain present snapshots even when an earlier activity period is empty; report reads change no records.
 
+## CRM connections and party handoff
+
+Eleven guides distinguish Administrator connection/link/unlink/default/disconnect outcomes from Manager and Member control boundaries. Administrator, Manager and Member each have a native short-lived Accounting party-reference guide; the later Read-only view retains its directory record without those writer panels. Fictional received status, real scope approval, sender credential setup, operational delivery and Accounting redemption remain separate. Generated public values are minimized placeholders.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →

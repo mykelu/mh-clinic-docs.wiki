@@ -305,6 +305,10 @@ The [contact-data guides](Short-Deck-Library#crm-contact-data-and-role-boundarie
 
 The [scoped reporting guides](Short-Deck-Library#crm-scoped-pipeline-reports) distinguish present totals from selected-period activity. An empty earlier activity period can retain current lead and overdue totals; native CSV downloads preserve those separate measures. Exact role and selected-owner scope remain explicit.
 
+## Does a CRM connection or party reference complete an integration?
+
+The [connection and handoff guides](Short-Deck-Library#crm-connections-and-party-handoff) separate retained configuration, record associations and current reference issuance from actual source delivery or Accounting redemption. Native handoff guidance requires use within 15 minutes and separate Accounting book access. Public identifiers and generated values are minimized placeholders.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →
