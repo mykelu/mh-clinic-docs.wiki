@@ -413,6 +413,10 @@ Yes. The [six passkey guides](Short-Deck-Library#staff-passkey-lifecycle) indepe
 
 The [six oversight authentication guides](Short-Deck-Library#company-oversight-viewer-authentication) retain **Cross-brand oversight** with **COMPANY OVERSIGHT / READ ONLY** and the account’s existing company-wide grant. They distinguish authenticator and virtual training passkey tasks; full oversight/client workflows and real device or confirmation-dialog images remain separate.
 
+## Which guide covers company oversight client records?
+
+Use the [Company oversight viewer guide](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/12-company-oversight-viewer.md) for the checked read-only client reader, matching/empty filters, exact evidence and Next/Previous record pages. Overview filters reset on reload, the exact-evidence disclosure collapses, and the selected record-page offset remains; the fictional client/history stay unchanged.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →

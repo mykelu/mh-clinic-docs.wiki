@@ -334,6 +334,12 @@ Six Company oversight viewer guides independently check authenticator setup, inl
 
 The passkey examples use a virtual training device; real device, chooser, biometric and browser confirmation-dialog screens are not pictured. Private authentication values remain hidden.
 
+## Read-only company oversight records
+
+Five Company oversight viewer record guides check matching filters, empty-search recovery, structured client identity history, the exact-evidence disclosure and Next/Previous pagination. Brand and Search reset on reload; record-page offsets persist. The captured client has 27 fixture-generated identity-history records, which remain unchanged throughout the read-only tasks.
+
+See the [dedicated Company oversight viewer guide](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/12-company-oversight-viewer.md) for the five distinct tasks, exact scope, canonical/legacy reader addresses and evidence limits. The existing sign-in-method deck now points to this role guide.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →

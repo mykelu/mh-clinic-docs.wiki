@@ -62,6 +62,7 @@
 - [Identity Recheck for Staff Passkeys](Short-Deck-Library#identity-recheck-for-staff-passkeys)
 - [Staff Passkey Lifecycle](Short-Deck-Library#staff-passkey-lifecycle)
 - [Company Oversight Viewer Authentication](Short-Deck-Library#company-oversight-viewer-authentication)
+- [Read-only Company Oversight Records](Short-Deck-Library#read-only-company-oversight-records)
 - [Professional Note Decks](Short-Deck-Library#assigned-appointment-notes)
 - [Specialty Prerequisite Decks](Short-Deck-Library#specialty-prerequisites)
 - [Nutrition Chart Draft Decks](Short-Deck-Library#nutrition-chart-drafts)

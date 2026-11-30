@@ -8,6 +8,7 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 30 November 2026
 
+- Added five read-only company oversight record guides and a dedicated persona guide, including explicit reload behavior, actual native pagination/evidence controls and the corrected sign-in-method role-guide link.
 - Added six exact-role Company oversight viewer authentication guides, with the retained read-only destination, actual verified sessions and explicit virtual-device/image limits.
 - Added six independently captured staff passkey registration/sign-in/removal guides with labeled virtual-device limits, retained outcomes and unchanged staff scope/authenticator enrollment.
 - Added two purpose-specific authenticator identity-recheck guides with retained return to Staff passkeys, unchanged staff scope and no passkey creation.
