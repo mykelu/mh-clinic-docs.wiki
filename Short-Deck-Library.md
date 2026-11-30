@@ -266,6 +266,12 @@ Five standalone invitation-recipient guides separate missing-link recovery, loca
 
 Synthetic-relay acceptance does not establish real inbox delivery. Account setup and reading a member ID grant no book access; the explicit role grant is a separate administrator task.
 
+## Exact-role reconciliation entry in a fresh book
+
+Three exact-role reconciliation-entry guides independently show Bookkeeper, Finance approver and Auditor accounts in a fresh fictional book. Empty bank-statement and account lists, an unconfigured period selector and retained grants remain distinct from reconciliation, close readiness or export authority.
+
+The Bookkeeper has preparation permission but no configured bank account, so the native import form is hidden. A missing selected period must not be treated as a general close or export permission test.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →

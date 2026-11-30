@@ -365,6 +365,10 @@ The [two setting guides](Short-Deck-Library#standalone-finance-administrator-cli
 
 The [invitation-recipient guides](Short-Deck-Library#standalone-invitation-recipient-identity-setup) create an identity, then show separate sign-in with no assigned books. Reading the member ID grants nothing; an authorized administrator must separately assign the intended book role. Missing links, password mismatches and a known used-link rejection have separate guides.
 
+## Does the empty Accounting controls page establish readiness to close?
+
+The [three exact-role fresh-book entry guides](Short-Deck-Library#exact-role-reconciliation-entry-in-a-fresh-book) show no imported statements, configured bank accounts or periods. Empty selections are not reconciliation, close readiness or export authority. The Bookkeeper’s missing bank-account prerequisite is separate from preparation permission.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →
