@@ -77,6 +77,7 @@
 - [Branch Professional Rates and Hours](Short-Deck-Library#branch-professional-rates-and-hours)
 - [Branch Coordinator Access](Short-Deck-Library#branch-coordinator-access)
 - [Company Administrator Brand Profiles](Short-Deck-Library#company-administrator-brand-profiles)
+- [Company and Brand Color Themes](Short-Deck-Library#company-and-brand-color-themes)
 - [Professional Note Decks](Short-Deck-Library#assigned-appointment-notes)
 - [Specialty Prerequisite Decks](Short-Deck-Library#specialty-prerequisites)
 - [Nutrition Chart Draft Decks](Short-Deck-Library#nutrition-chart-drafts)

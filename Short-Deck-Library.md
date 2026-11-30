@@ -424,6 +424,12 @@ Five Company administrator brand-profile guides check saved identity, unsent edi
 
 Use [Company Administrator Brand Profiles](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/25-company-brand-profiles.md) for the five tasks and exact limits.
 
+## Company and brand color themes
+
+Six Company administrator theme guides check defaults, unsent low-contrast correction/discard and separate brand/company palette saves and resets. Editor contrast feedback does not establish visitor-page appearance, publication, inheritance or whole-page accessibility.
+
+Use [Company and Brand Color Themes](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/26-company-brand-themes.md) for the six tasks and exact limits.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →

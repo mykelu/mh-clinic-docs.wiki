@@ -473,6 +473,10 @@ The [checked branch workflow](https://github.com/mykelu/mh-clinic-docs/blob/docs
 
 The [administrator-only preview](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/25-company-brand-profiles.md) explicitly does not publish a visitor page or change access. Brand profile saves are direct; the preview shows saved address/phone but omits configured email, while closing an unsent editor and reopening restores saved values.
 
+## Do color suggestions save automatically or change every brand?
+
+The [checked theme workflows](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/26-company-brand-themes.md) keep accessible-color suggestions unsent until **Save theme**. Company and brand saves/resets target separate records, and editor swatches do not establish visitor appearance, publication or inheritance.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →

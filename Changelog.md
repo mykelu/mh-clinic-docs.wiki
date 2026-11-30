@@ -8,6 +8,8 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 1 December 2026
 
+- Added six Company administrator theme tasks: defaults, unsent contrast correction/discard and separate company/brand saves and resets. Editor feedback is distinct from visitor delivery, publication, inheritance and whole-page accessibility.
+
 - Added five Company administrator brand-profile tasks: read, unsent close/reopen, direct save, administrator-only preview and optional-contact removal. The preview does not publish a visitor page; company and other-brand identities remain unchanged.
 
 - Added five exact-branch coordinator-access tasks: read, unsent cancellation/discard, grant, revoke and same-assignment reactivation. Target setup and MFA non-enrollment are explicit; other roles and brands stay unchanged.
