@@ -218,6 +218,10 @@ Thirteen guides distinguish Bookkeeper local validation and previews, changed-in
 
 Twenty-two guides distinguish five financial report types across three isolated reader roles. One existing fictional opening journal produces cash/equity balances and opening cash adjustments without income or expense activity. Earlier-period recovery, unavailable reader preparation controls, a Bookkeeper capital preview and changed-memo refresh have separate guides. Reports and previews leave the original journal unchanged; downloads and additional transaction recipes remain separate.
 
+## Exact-reader subledgers and invoices
+
+Eight guides distinguish isolated Auditor balance reads, earlier-cutoff recovery and unavailable document-registration or settlement-allocation controls. Finance approvers and Auditors each have an unrecorded-draft guide and a retained-internal-invoice guide. The internal number is recorded separately by a Bookkeeper; reader flows preserve the original open amounts, send no recording commands and do not print or issue a customer invoice.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →

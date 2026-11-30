@@ -321,6 +321,10 @@ The [isolated-role guides](Short-Deck-Library#isolated-journal-and-register-path
 
 The [five-type report guides](Short-Deck-Library#financial-reports-and-unsaved-previews) separate the ledger, trial balance, income statement, balance sheet and cash-flow purposes under exact Bookkeeper, Finance approver and Auditor access. Their opening-only fixture retains PHP 100.00 cash/equity balances with zero income and expense activity. A separate PHP 25.00 guided preview creates no journal.
 
+## Can invoice readers record or issue an invoice from the illustrated view?
+
+The [exact-reader guides](Short-Deck-Library#exact-reader-subledgers-and-invoices) separate Finance approver and Auditor draft reads from a later retained internal copy. The readers do not record the internal number or change the open receivable. Printing and customer issuance remain separate tasks; confirm statutory issuance requirements with a lawyer or the Data Protection Officer.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →
