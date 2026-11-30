@@ -61,6 +61,7 @@
 - [Authenticator Setup and Inline Sign-in](Short-Deck-Library#authenticator-setup-and-inline-sign-in)
 - [Identity Recheck for Staff Passkeys](Short-Deck-Library#identity-recheck-for-staff-passkeys)
 - [Staff Passkey Lifecycle](Short-Deck-Library#staff-passkey-lifecycle)
+- [Company Oversight Viewer Authentication](Short-Deck-Library#company-oversight-viewer-authentication)
 - [Professional Note Decks](Short-Deck-Library#assigned-appointment-notes)
 - [Specialty Prerequisite Decks](Short-Deck-Library#specialty-prerequisites)
 - [Nutrition Chart Draft Decks](Short-Deck-Library#nutrition-chart-drafts)

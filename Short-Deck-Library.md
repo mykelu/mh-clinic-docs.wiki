@@ -328,6 +328,12 @@ Two separate identity-recheck guides show Company administrator and Coordinator 
 
 Six passkey guides separate registration, sign-in and confirmed removal for Company administrator and Coordinator. Each uses a virtual training device and checks native saved credentials, verified sessions and retained outcomes. Real device, chooser, biometric and browser confirmation-dialog screens are not pictured; existing staff scope and authenticator enrollment stay unchanged.
 
+## Company oversight viewer authentication
+
+Six Company oversight viewer guides independently check authenticator setup, inline password verification, a separate identity recheck, and virtual training passkey registration, sign-in and removal. Native sign-in returns to **Cross-brand oversight** with **COMPANY OVERSIGHT / READ ONLY**, retaining the existing company-wide grant. These authentication guides do not cover the full oversight workspace or client-record tasks.
+
+The passkey examples use a virtual training device; real device, chooser, biometric and browser confirmation-dialog screens are not pictured. Private authentication values remain hidden.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →

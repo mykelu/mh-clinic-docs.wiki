@@ -409,6 +409,10 @@ No. The [two identity-recheck guides](Short-Deck-Library#identity-recheck-for-st
 
 Yes. The [six passkey guides](Short-Deck-Library#staff-passkey-lifecycle) independently check these three tasks for Company administrator and Coordinator, including retained native credentials/sessions and removal followed by password plus authenticator access. They use a virtual training device; real device, chooser, biometric and browser confirmation-dialog screens are not pictured.
 
+## Where does a Company oversight viewer go after authentication?
+
+The [six oversight authentication guides](Short-Deck-Library#company-oversight-viewer-authentication) retain **Cross-brand oversight** with **COMPANY OVERSIGHT / READ ONLY** and the account’s existing company-wide grant. They distinguish authenticator and virtual training passkey tasks; full oversight/client workflows and real device or confirmation-dialog images remain separate.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →
