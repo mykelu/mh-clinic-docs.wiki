@@ -349,6 +349,10 @@ The [reader and organization-scope guides](Short-Deck-Library#published-rule-rea
 
 The [standalone recovery guides](Short-Deck-Library#standalone-accounting-password-recovery) use a synthetic email relay; the conditional acknowledgement does not confirm account existence or real inbox delivery. Correcting a mismatch sends no reset request until an explicit save. After saving, the earlier session ends and a new sign-in retains the original book grant; this is separate from Clinic sign-in.
 
+## Does an invitation or a member-ID read grant Accounting book access?
+
+The [invitation and explicit-grant guides](Short-Deck-Library#book-invitations-and-explicit-member-role-grants) keep those actions separate from a confirmed Bookkeeper grant. Owner and Finance administrator each have distinct send, duplicate-request and pending-invitation revocation guides. Synthetic-relay acknowledgement does not establish real inbox delivery, and revoking an invitation does not revoke an existing role.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →

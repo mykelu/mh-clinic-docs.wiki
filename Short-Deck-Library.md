@@ -246,6 +246,10 @@ Eight guides distinguish exact Bookkeeper and Auditor published-rule reads, unav
 
 Eighteen guides distinguish requesting a link, correcting locally mismatched passwords and explicitly saving a new password for six separate Accounting personas. The earlier session ends; a new sign-in retains the original fictional book grant. Password values are concealed, and no usable reset link or token is published. Conditional acknowledgements do not confirm account existence or real inbox delivery; these captures use a synthetic email relay.
 
+## Book invitations and explicit member-role grants
+
+Seven guides distinguish an isolated Finance administrator’s explicit Bookkeeper grant from separate owner and Finance administrator invitation issuance, repeated-send feedback and revocation. The recipient’s member-ID read does not grant a book; an explicit confirmed grant does. Synthetic-relay acceptance is separate from real inbox delivery, account setup and role assignment. Revoking a selected pending invitation preserves existing book grants.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →
