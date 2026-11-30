@@ -465,6 +465,10 @@ The [checked branch tasks](https://github.com/mykelu/mh-clinic-docs/blob/docs/pe
 
 The [checked branch tasks](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/23-branch-professional-configuration.md) copy local draft hours; review and explicit confirmation are still required. Keep skips occupied target days and Replace changes matching target-day intervals. No appointment, reservation or actual payment is created.
 
+## Does cancelling a coordinator review clear its selection or change access?
+
+The [checked branch workflow](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/24-branch-coordinator-access.md) retains the local selected brand after **Cancel unsent review**; a separate reload/discard clears it without an access command. Confirmed grant, revoke and same-assignment reactivation retain history, while other roles and brands stay unchanged. The target’s MFA enrollment and actual coordinator use remain separate.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →

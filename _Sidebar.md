@@ -75,6 +75,7 @@
 - [Branch Consult-Reason Catalog](Short-Deck-Library#branch-consult-reason-catalog)
 - [Branch Formulary Preparation](Short-Deck-Library#branch-formulary-preparation)
 - [Branch Professional Rates and Hours](Short-Deck-Library#branch-professional-rates-and-hours)
+- [Branch Coordinator Access](Short-Deck-Library#branch-coordinator-access)
 - [Professional Note Decks](Short-Deck-Library#assigned-appointment-notes)
 - [Specialty Prerequisite Decks](Short-Deck-Library#specialty-prerequisites)
 - [Nutrition Chart Draft Decks](Short-Deck-Library#nutrition-chart-drafts)

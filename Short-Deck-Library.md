@@ -412,6 +412,12 @@ Seven Branch administrator professional-configuration guides check an already-as
 
 Use [Branch Professional Rates and Hours](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/23-branch-professional-configuration.md) for the seven tasks and limits.
 
+## Branch coordinator access
+
+Five Branch administrator coordinator-access guides check scoped read, unsent review cancellation and separate discard, confirmed grant/revoke and reactivation of the same assignment. Other roles and branches stay unchanged. The target remains not MFA-enrolled; granting an eligible existing staff account does not demonstrate using coordinator access.
+
+Use [Branch Coordinator Access](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/24-branch-coordinator-access.md) for the five tasks and exact limits.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →
