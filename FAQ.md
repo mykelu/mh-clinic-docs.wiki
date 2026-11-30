@@ -385,6 +385,10 @@ The [supplier-withholding guides](Short-Deck-Library#supplier-withholding-and-pa
 
 No. The [received-certificate guides](Short-Deck-Library#received-certificates-and-credit-usage) separate Bookkeeper evidence recording from a different reviewer’s link to an existing posted credit line. Duplicate references and excessive usage are refused in separate guides; neither recording nor linking creates another journal, payment allocation, return filing or tax remittance.
 
+## Why does a specialist’s saved generic notes link show an unavailable page?
+
+The [specialist routing guides](Short-Deck-Library#specialist-schedule-and-chart-routing) show a known confirmed appointment with a dedicated chart link in **My schedule**, while generic **Session notes** is absent. Return to the schedule and select the actual **Neurological exam**, **Nutrition chart** or **Acupuncture chart** link. The captured Professional plus reviewed-specialty booking setup has no additional general clinical qualification or broad care access. Other grants and clinical chart actions remain unverified.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →

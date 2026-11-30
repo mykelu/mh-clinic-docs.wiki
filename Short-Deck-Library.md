@@ -296,6 +296,12 @@ Four received-withholding guides distinguish Bookkeeper certificate recording, a
 
 The four tasks use existing posted journals and customer-payment evidence. Duplicate and excessive submissions are refusals; the separate valid link retains posted history and zero remaining credit. See the canonical Accounting manual for prerequisites and limits. These examples do not constitute tax filing, remittance or legal eligibility.
 
+## Specialist schedule and chart routing
+
+Three specialist routing guides show the known assigned appointment in My schedule, an unavailable generic Session notes link, and the actual offered Neurological exam, Nutrition chart or Acupuncture chart destination. Each uses a separate fictional specialist and stops before clinical editing or signing.
+
+The pure Professional plus reviewed-specialty booking configuration has no additional general clinical qualification or broad care access. The generic notes destination shows a general unavailable page; the known appointment remains visible. Other grant combinations and chart actions remain unverified. See the canonical specialty persona guide for the entry scope.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →

@@ -55,6 +55,7 @@
 - [Statement and Closed-Period Access](Short-Deck-Library#statement-review-and-closed-period-access)
 - [Supplier Withholding and Payables](Short-Deck-Library#supplier-withholding-and-payables-application)
 - [Received Certificates and Credit Usage](Short-Deck-Library#received-certificates-and-credit-usage)
+- [Specialist Schedule and Chart Routing](Short-Deck-Library#specialist-schedule-and-chart-routing)
 - [Professional Note Decks](Short-Deck-Library#assigned-appointment-notes)
 - [Specialty Prerequisite Decks](Short-Deck-Library#specialty-prerequisites)
 - [Nutrition Chart Draft Decks](Short-Deck-Library#nutrition-chart-drafts)

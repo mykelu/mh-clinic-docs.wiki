@@ -8,6 +8,7 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 30 November 2026
 
+- Added three specialist schedule/chart routing guides; the generic notes page is unavailable in the captured configuration and no clinical write is claimed.
 - Added four received-certificate and posted-usage guides, separating retained evidence from duplicate and excessive refusals.
 - Added six supplier-withholding guides covering independent evidence links, inconsistent-batch rejection, Payables allocations and a repeat without duplicates.
 - Added five exact-grant statement/closed-period guides, including known-record unavailable views and the distinct Auditor encrypted download.
