@@ -8,6 +8,8 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 1 December 2026
 
+- Added seven Company administrator private-header tasks: empty read, unsent discard, company save, brand inheritance/override and separate clear actions. Issuer labels remain fictional; payer approval and issuance are separate.
+
 - Added six Company administrator theme tasks: defaults, unsent contrast correction/discard and separate company/brand saves and resets. Editor feedback is distinct from visitor delivery, publication, inheritance and whole-page accessibility.
 
 - Added five Company administrator brand-profile tasks: read, unsent close/reopen, direct save, administrator-only preview and optional-contact removal. The preview does not publish a visitor page; company and other-brand identities remain unchanged.

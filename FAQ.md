@@ -477,6 +477,10 @@ The [administrator-only preview](https://github.com/mykelu/mh-clinic-docs/blob/d
 
 The [checked theme workflows](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/26-company-brand-themes.md) keep accessible-color suggestions unsent until **Save theme**. Company and brand saves/resets target separate records, and editor swatches do not establish visitor appearance, publication or inheritance.
 
+## Do private issuer defaults approve payer documents or clear every brand?
+
+The [checked private-header workflows](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/27-company-document-headers.md) save defaults separately from payer proposal approval and invoice issuance. Brand inheritance creates no local override, and the company-clear example affects an already-cleared brand’s fallback without writing a new brand revision.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →

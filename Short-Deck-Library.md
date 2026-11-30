@@ -430,6 +430,12 @@ Six Company administrator theme guides check defaults, unsent low-contrast corre
 
 Use [Company and Brand Color Themes](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/26-company-brand-themes.md) for the six tasks and exact limits.
 
+## Private company and brand document headers
+
+Seven Company administrator private-header guides check empty defaults, unsent discard, company save, brand inheritance/override and separate clear actions. Fictional issuer labels are defaults for later proposals, not legal verification, payer approval or invoice issuance.
+
+Use [Private Company and Brand Document Headers](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/27-company-document-headers.md) for the seven tasks and exact limits.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →
