@@ -418,6 +418,12 @@ Five Branch administrator coordinator-access guides check scoped read, unsent re
 
 Use [Branch Coordinator Access](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/24-branch-coordinator-access.md) for the five tasks and exact limits.
 
+## Company administrator brand profiles
+
+Five Company administrator brand-profile guides check saved identity, unsent editor close/reopen, direct save, administrator-only preview and optional-contact removal. Company authority stays company-wide; the preview does not publish a visitor page. Company and other-brand profiles stay unchanged.
+
+Use [Company Administrator Brand Profiles](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/25-company-brand-profiles.md) for the five tasks and exact limits.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →

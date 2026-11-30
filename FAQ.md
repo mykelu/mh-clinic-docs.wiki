@@ -469,6 +469,10 @@ The [checked branch tasks](https://github.com/mykelu/mh-clinic-docs/blob/docs/pe
 
 The [checked branch workflow](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/24-branch-coordinator-access.md) retains the local selected brand after **Cancel unsent review**; a separate reload/discard clears it without an access command. Confirmed grant, revoke and same-assignment reactivation retain history, while other roles and brands stay unchanged. The target’s MFA enrollment and actual coordinator use remain separate.
 
+## Does the brand profile preview publish a visitor page?
+
+The [administrator-only preview](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/25-company-brand-profiles.md) explicitly does not publish a visitor page or change access. Brand profile saves are direct; the preview shows saved address/phone but omits configured email, while closing an unsent editor and reopening restores saved values.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →

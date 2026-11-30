@@ -76,6 +76,7 @@
 - [Branch Formulary Preparation](Short-Deck-Library#branch-formulary-preparation)
 - [Branch Professional Rates and Hours](Short-Deck-Library#branch-professional-rates-and-hours)
 - [Branch Coordinator Access](Short-Deck-Library#branch-coordinator-access)
+- [Company Administrator Brand Profiles](Short-Deck-Library#company-administrator-brand-profiles)
 - [Professional Note Decks](Short-Deck-Library#assigned-appointment-notes)
 - [Specialty Prerequisite Decks](Short-Deck-Library#specialty-prerequisites)
 - [Nutrition Chart Draft Decks](Short-Deck-Library#nutrition-chart-drafts)
