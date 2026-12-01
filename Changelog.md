@@ -8,6 +8,7 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 2 December 2026
 
+- Corrected the Philippine Time dates on 61 earlier intake screenshot captions.
 - Added Institutional counselor intake follow-up walkthroughs and Lifestyle medicine availability checks.
 
 ## 1 December 2026
