@@ -574,6 +574,16 @@ Fourteen Company administrator guides distinguish unsent self-pay drafts, duplic
 
 Use [Company Administrator Self-Pay Plans](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/50-company-administrator-self-pay-plans.md) for the fourteen tasks and evidence limits.
 
+## Company administrator membership draft reviews
+
+Five additional Company administrator guides show unsent monthly limited-call, basic, unlimited-term and annual membership reviews, plus return to the retained annual draft. Complete review and learning-control close-ups distinguish chosen terms from a saved catalog plan or granted benefits.
+
+Use [Membership Draft Reviews](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/51-company-administrator-membership-draft-reviews.md) for the five paths, complete native terms and limits.
+
+## Process and capture findings
+
+Use the [findings register](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md) for observed flow concerns, missing evidence, suggested engineering/solutions follow-up and current status. Its observation ledger covers every checked deck; pending candidates remain unverified.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →

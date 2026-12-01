@@ -8,6 +8,10 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 1 December 2026
 
+- Added a continuing engineering/solutions process findings register, evidence/status/action entries and all checked decks’ process-note ledger.
+
+- Added five unsent membership review paths and complete terms/learning-control images. Corrected two existing walkthroughs to show the actual duplicate-row and policy-confirmation fixes before any save.
+
 - Added fourteen Company administrator self-pay catalog tasks, separating local review and saved terms from purchases, client credits, memberships and issued access. Signed late-credit choices identify one exact bundle revision.
 
 - Added twelve Company administrator brand-program tasks for draft guards, verification, frozen review, two publications and retained history. Editor defaults and local drafts are distinguished from published versions; browser confirmations are observed but not pictured.
