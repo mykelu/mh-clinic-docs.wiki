@@ -517,6 +517,10 @@ The [checked staff-domain tasks](https://github.com/mykelu/mh-clinic-docs/blob/d
 
 The [checked assignment tasks](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/35-company-case-management-assignments.md) grant, revoke or restore a separate operational designation while retaining the preconfigured brand staff role. Clinical note access and the colleague’s operational workspace are separate from these administrator examples.
 
+## Are Case manager episode tiers clinical recommendations?
+
+The [operational episode examples](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/36-case-manager-operational-episodes.md) use fictional clients and existing staff/case-management access. They illustrate recorded status and review windows, not clinical recommendations, performed follow-up care or notifications. Reopening starts a new window; On hold/Closed have no review scheduled.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →

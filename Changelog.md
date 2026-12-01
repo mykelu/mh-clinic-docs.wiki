@@ -8,6 +8,8 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 1 December 2026
 
+- Added twelve Case manager operational episode tasks covering scoped reads/search, unsent/invalid reasons, four tier openings, hold/reopen/close and queue filters. These are fictional operational tracking examples, not clinical recommendations or completed follow-up care.
+
 - Added seven Company administrator case-management assignment tasks covering roster reads, unsent/invalid reasons and grant/revoke/restore changes. Staff roles and clinical-note access remain separate.
 
 - Added seven Company administrator staff-domain tasks covering reads, unsent reload choices, invalid input, separate role eligibility and unused-rule disabling. Eligibility does not configure authentication or create access.

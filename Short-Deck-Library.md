@@ -484,6 +484,12 @@ Seven Company administrator case-management assignment guides check unassigned/e
 
 Use [Company Administrator Case-Management Assignments](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/35-company-case-management-assignments.md) for the seven tasks and exact limits.
 
+## Case manager operational episodes
+
+Twelve Case manager operational episode guides cover empty reads, search, unsent/invalid reasons, four tier openings, hold/reopen/close changes and queue filtering/refresh. Existing staff access and a separate case-management assignment are required; the examples are not clinical recommendations or completed follow-up care.
+
+Use [Case Manager Operational Episodes](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/36-case-manager-operational-episodes.md) for the twelve tasks and exact evidence limits.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →
