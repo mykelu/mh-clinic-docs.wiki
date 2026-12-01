@@ -690,6 +690,8 @@ The [Company administrator configuration entry guides](https://github.com/mykelu
 
 The [Company administrator settings actions](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/11-configurations-and-reference.md#checked-company-administrator-settings-actions) add verified scope recovery, policy saves, order-set opening and statutory invoice review.
 
+The [Company administrator reporting guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/06-reporting-and-analytics-guide.md#checked-company-administrator-report-workflows) cover report scope, loading results and correcting default month filters.
+
 ## Process and capture findings
 
 Use the [findings register](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md) for observed flow concerns, missing evidence, suggested engineering/solutions follow-up and current status. Its observation ledger covers every checked deck; pending candidates remain unverified.

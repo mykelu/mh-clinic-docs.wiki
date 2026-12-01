@@ -8,6 +8,7 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 2 December 2026
 
+- The [Company administrator reporting guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/06-reporting-and-analytics-guide.md#checked-company-administrator-report-workflows) cover report scope, loading results and correcting default month filters.
 - The [Company administrator settings actions](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/11-configurations-and-reference.md#checked-company-administrator-settings-actions) add verified scope recovery, policy saves, order-set opening and statutory invoice review.
 - The [Company administrator configuration entry guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/11-configurations-and-reference.md#checked-company-administrator-configuration-front-doors) cover settings, scoped selection and read-only outcomes.
 - The [company administrator guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/11-configurations-and-reference.md#checked-company-administrator-review-paths) cover operational review screens, timer scope and consultation follow-up reporting with synthetic GCP evidence.
