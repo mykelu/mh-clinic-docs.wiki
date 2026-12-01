@@ -525,6 +525,10 @@ The [operational episode examples](https://github.com/mykelu/mh-clinic-docs/blob
 
 No. The [care-gap summary examples](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/37-case-manager-care-gap-summary.md) show that empty, small and complementary cohorts can be withheld. Reported values count active episodes that passed the distinct-client privacy gate; they are not unique-client totals. These are read-only synthetic examples, with closed records excluded from the active projection.
 
+## Does cancelling a branch-administrator review clear the selected brands?
+
+No. The [branch-access examples](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/38-company-administrator-branch-access.md) show that cancelling an unsent review retains the checkbox choices without recording a grant. Accepting the separate reload-discard confirmation clears them. Explicit confirmation and fresh current-access checks are separate from unsent choices and historical receipts.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →

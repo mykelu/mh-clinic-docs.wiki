@@ -496,6 +496,12 @@ Ten Case manager care-gap summary guides cover eligible reported counts, withhel
 
 Use [Case Manager Care-Gap Summary](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/37-case-manager-care-gap-summary.md) for the ten tasks and exact limits.
 
+## Company administrator branch access
+
+Nine Company administrator branch-access guides cover unsent reviews and discard, a two-brand grant, selective revocation, reactivation, retained history and settled revalidation. Explicit confirmation, verified historical receipts and fresh current access are separate checks; other staff and clinical permissions stay separate.
+
+Use [Company Administrator Branch Access](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/38-company-administrator-branch-access.md) for the nine tasks and exact limits.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →
