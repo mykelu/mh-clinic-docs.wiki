@@ -8,6 +8,7 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 2 December 2026
 
+- The [Company administrator configuration entry guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/11-configurations-and-reference.md#checked-company-administrator-configuration-front-doors) cover settings, scoped selection and read-only outcomes.
 - The [company administrator guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/11-configurations-and-reference.md#checked-company-administrator-review-paths) cover operational review screens, timer scope and consultation follow-up reporting with synthetic GCP evidence.
 - The [professional worklist guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-professional-worklist-states) cover the empty or unavailable states seen in ten exact professional roles.
 - The [note access decision guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-note-access-request-decisions) show the requester and author paths and the separate approval, denial and expiry effects.
