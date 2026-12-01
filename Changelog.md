@@ -8,6 +8,7 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 2 December 2026
 
+- The [additional role guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-assessment-score-report-in-additional-roles) show the same report eligibility and privacy-withheld result for Counselor, Coach, and Institutional counselor.
 - The [assessment score change guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-assessment-score-change-report) show the reviewed-assignment prerequisite and a privacy-withheld report in a closed Manila month.
 - The [role-specific appointment certificate guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-certificate-availability-without-supervisor-co-sign) show the checked certificate scope for Psychologist and Psychiatrist.
 - Two [appointment certificate guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-appointment-certificate-draft) show the served prerequisite and the saved, unsigned revision for the supervised Psychotherapist.
