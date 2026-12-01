@@ -549,6 +549,10 @@ The checked [Counselor and Coach examples](https://github.com/mykelu/mh-clinic-d
 
 The register can retain an individual record while the annual total remains withheld. A released total depends on the applicable evidence and privacy conditions. [Workplan register walkthroughs](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/53-company-administrator-institutional-workplan-registers.md).
 
+## Where can a Coach add intake follow-up?
+
+Open **Session notes** for the assigned appointment from **Schedule**. **Clinical history** provides the read-only intake record. Use **Save current draft** after adding and reviewing the follow-up. [Coach walkthroughs](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/56-coach-intake-followup.md).
+
 ## Does Preview roster replace the current roster?
 
 **Preview roster** shows the proposed replacement. **Apply reviewed roster** is the separate action that saves the replacement for the selected brand. [Roster walkthroughs](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/55-company-administrator-institutional-roster-training.md).
@@ -563,7 +567,7 @@ The preview reads the saved targets for the selected brand and year. Close it to
 
 ## Where can engineering see confusing flows and missing variations?
 
-Use the [process findings register](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md) for observations, evidence, suggested actions and resolution status. Its linked ledger preserves all 964 checked decks’ process notes, while the coverage tracker keeps unverified candidates separate from confirmed defects.
+Use the [process findings register](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md) for observations, evidence, suggested actions and resolution status. Its linked ledger preserves all 971 checked decks’ process notes, while the coverage tracker keeps unverified candidates separate from confirmed defects.
 
 ## Does Review plan save a membership or grant benefits?
 
