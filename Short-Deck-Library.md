@@ -672,6 +672,8 @@ The [assessment score change guides](https://github.com/mykelu/mh-clinic-docs/bl
 
 The [additional role guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-assessment-score-report-in-additional-roles) show the same report eligibility and privacy-withheld result for Counselor, Coach, and Institutional counselor.
 
+The [specialty report availability guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-specialty-assignment-report-availability) show the open review workspace and unavailable report for four exact specialty scopes.
+
 ## Process and capture findings
 
 Use the [findings register](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md) for observed flow concerns, missing evidence, suggested engineering/solutions follow-up and current status. Its observation ledger covers every checked deck; pending candidates remain unverified.
