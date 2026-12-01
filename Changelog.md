@@ -8,6 +8,7 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 2 December 2026
 
+- Two [appointment certificate guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-appointment-certificate-draft) show the served prerequisite and the saved, unsigned revision for the supervised Psychotherapist.
 - The [Institutional and Lifestyle MSE context guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-institutional-and-lifestyle-mse-contexts) show the brand preview and the separate notes access gap.
 - The [guided MSE narrative guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-guided-mse-narrative-review) show review and clear for three eligible roles and the preview-only message for Coach and Counselor.
 - The [Lifestyle medicine schedule and encounter comparison](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-lifestyle-schedule-and-encounter-lookup) shows an upcoming confirmed visit, the empty review queue and the direct-link message.
