@@ -550,6 +550,12 @@ Two Counselor and Coach guides distinguish empty draft, progress and assigned-re
 
 Use [Counselor and Coach Assessment Workspace Checks](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/46-counselor-coach-assessment-workspaces.md) for the two tasks and exact evidence limits.
 
+## Psychologist patient-result release
+
+Nine Psychologist guides cover explicit patient-result release: visit and attestation safeguards, changing selection, unsent reload, release, current status, cancelled and confirmed revocation, and retained revoked status. Synthetic compatibility fixtures do not establish real clinical validity, actual feedback or patient downloads.
+
+Use [Psychologist Patient-Result Release](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/47-psychologist-patient-result-release.md) for the nine tasks and exact evidence limits.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →
