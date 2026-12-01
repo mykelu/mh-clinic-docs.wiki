@@ -628,6 +628,10 @@ Ten guides show field intervention recording and corrections, monthly and quarte
 
 Six guides cover annual deliverables, saving targets, saved preview, refresh choices, clearing a target and year or brand selection. [Institutional workplan walkthrough](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/52-company-administrator-institutional-workplan.md).
 
+## Coach and Counselor identity
+
+Eight [Coach and Counselor identity guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/01-getting-started-and-mfa.md#checked-coach-and-counselor-identity-paths) cover passkey review, registration and the two generic authenticator redirects for the tested brand-scoped accounts.
+
 ## Process and capture findings
 
 Use the [findings register](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md) for observed flow concerns, missing evidence, suggested engineering/solutions follow-up and current status. Its observation ledger covers every checked deck; pending candidates remain unverified.

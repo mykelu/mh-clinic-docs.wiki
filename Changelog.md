@@ -8,6 +8,7 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 2 December 2026
 
+- Eight [Coach and Counselor identity guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/01-getting-started-and-mfa.md#checked-coach-and-counselor-identity-paths) cover passkey review, registration and the two generic authenticator redirects for the tested brand-scoped accounts.
 - Added five staff invitation and password walkthroughs.
 - Corrected the Philippine Time dates on 61 earlier intake screenshot captions.
 - Added Institutional counselor intake follow-up walkthroughs and Lifestyle medicine availability checks.

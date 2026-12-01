@@ -401,6 +401,10 @@ The [specialist history-access guides](Short-Deck-Library#specialist-clinical-hi
 
 Yes. The [four authenticator guides](Short-Deck-Library#authenticator-setup-and-inline-sign-in) independently show Company administrator and Coordinator setup, then a fresh password sign-in’s inline **Verify your sign-in** challenge. Accepted codes return to the retained workspace with unchanged roles; private authentication values and external device screens are absent from the public images.
 
+## Why did a staff authenticator link return me to My schedule?
+
+In the [checked Coach and Counselor examples](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/01-getting-started-and-mfa.md#checked-coach-and-counselor-identity-paths), the signed-in accounts had no pending authenticator requirement. The generic setup and verification links returned to **My schedule**. Follow the prompts for your own account, since additional duties or a pending identity check can change the flow.
+
 ## Does Verify MFA again create a passkey?
 
 No. The [two identity-recheck guides](Short-Deck-Library#identity-recheck-for-staff-passkeys) follow **Verify MFA again** through **Verify your identity** and back to **Staff passkeys**; the empty passkey list remains after reload. They cover only the authenticator path for Company administrator and Coordinator, with existing staff scope unchanged.
