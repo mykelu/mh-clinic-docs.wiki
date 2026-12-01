@@ -580,6 +580,14 @@ Five additional Company administrator guides show unsent monthly limited-call, b
 
 Use [Membership Draft Reviews](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/51-company-administrator-membership-draft-reviews.md) for the five paths, complete native terms and limits.
 
+## Psychotherapist intake follow-up
+
+Eight guides cover four source choices, clearing, saving, reopening a saved draft and navigating from Clinical history. [Walkthroughs](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/58-psychotherapist-intake-followup.md).
+
+## Psychologist intake follow-up
+
+Eight guides cover four source choices, clearing, saving, reopening a saved draft and navigating from Clinical history. [Walkthroughs](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/59-psychologist-intake-followup.md).
+
 ## Counselor intake follow-up
 
 Eight guides cover four source choices, clearing, saving, reopening a saved draft and navigating from Clinical history. [Counselor walkthroughs](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/57-counselor-intake-followup.md).

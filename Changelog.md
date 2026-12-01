@@ -8,6 +8,7 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 1 December 2026
 
+- Added 16 Psychotherapist and Psychologist intake follow-up walkthroughs and process evidence.
 - Added eight Counselor intake follow-up walkthroughs and process findings.
 - Added seven Coach intake follow-up walkthroughs and process findings.
 - Added seven institutional roster and roster-backed workshop task guides.
