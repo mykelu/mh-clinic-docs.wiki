@@ -694,6 +694,8 @@ The [Company administrator reporting guides](https://github.com/mykelu/mh-clinic
 
 The [operations reports and Report Studio guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/06-reporting-and-analytics-guide.md#checked-operations-reports-and-report-studio) cover scoped report runs, recipe saves and preview states.
 
+The [institutional workplan report guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/06-reporting-and-analytics-guide.md#checked-institutional-workplan-reports) show authorized scope, report periods and the small-cohort privacy outcome.
+
 ## Process and capture findings
 
 Use the [findings register](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md) for observed flow concerns, missing evidence, suggested engineering/solutions follow-up and current status. Its observation ledger covers every checked deck; pending candidates remain unverified.
