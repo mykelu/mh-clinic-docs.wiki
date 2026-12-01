@@ -8,6 +8,8 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 1 December 2026
 
+- Added nine Psychometrician original draft-review tasks covering missing scoring, unsent/invalid entries and retained clinical/scoring/two safety choices. All drafts remain inactive; patient-result release, real clinical validity and response workflows remain separate.
+
 - Added nine Psychotherapist original draft-review tasks covering missing scoring, unsent/invalid entries and retained clinical/scoring/two safety choices. All drafts remain inactive; patient-result release, real clinical validity and response workflows remain separate.
 
 - Added nine Psychologist original draft-review tasks covering missing scoring, unsent/invalid entries and retained clinical/scoring/two safety choices. All drafts remain inactive; patient-result release, real clinical validity and response workflows remain separate.
