@@ -541,6 +541,10 @@ No. The [original fictional draft examples](https://github.com/mykelu/mh-clinic-
 
 The [checked original practice example](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/41-company-administrator-assessment-rights.md) keeps the original v1 and rights record while creating a separate inactive v2 with no scoring or reviews. Professional review and real instrument reuse terms remain separate.
 
+## Does an assessment draft review release a patient result?
+
+The [checked Psychiatrist practice tasks](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/42-psychiatrist-assessment-reviews.md) record exact-version clinical, scoring and safety reviews while all drafts stay inactive. They have no client answers or scores. Patient-result release/revocation and administrator rights/activation remain separate workflows.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →
