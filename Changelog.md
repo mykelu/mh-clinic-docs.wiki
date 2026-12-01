@@ -8,6 +8,7 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 2 December 2026
 
+- The [care pathway lifecycle guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/11-configurations-and-reference.md#checked-care-pathway-approval-publication-and-retirement) cover independent approval, publication, retirement and the related sample results.
 - The [Clinical history disclosure guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-disclosure-and-participation-from-clinical-history) show the embedded entry, concern and participation outcomes across six roles.
 - The [R21 reportable and suppressed results](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/06-reporting-and-analytics-guide.md#checked-r21-reportable-and-suppressed-results) show a synthetic reintegration count with four suppressed hardship milestone counts.
 - The [intake type guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/11-configurations-and-reference.md#checked-other-intake-types-and-question-recovery) cover Full intake, Returning client check-in, Teen intake and missing-question recovery.

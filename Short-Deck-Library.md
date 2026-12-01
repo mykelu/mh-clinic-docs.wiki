@@ -718,6 +718,8 @@ The [R21 reportable and suppressed results](https://github.com/mykelu/mh-clinic-
 
 The [Clinical history disclosure guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-disclosure-and-participation-from-clinical-history) show the embedded entry, concern and participation outcomes across six roles.
 
+The [care pathway lifecycle guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/11-configurations-and-reference.md#checked-care-pathway-approval-publication-and-retirement) cover independent approval, publication, retirement and the related sample results.
+
 ## Process and capture findings
 
 Use the [findings register](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md) for observed flow concerns, missing evidence, suggested engineering/solutions follow-up and current status. Its observation ledger covers every checked deck; pending candidates remain unverified.
