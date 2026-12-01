@@ -580,6 +580,10 @@ Five additional Company administrator guides show unsent monthly limited-call, b
 
 Use [Membership Draft Reviews](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/51-company-administrator-membership-draft-reviews.md) for the five paths, complete native terms and limits.
 
+## Institutional workplan targets
+
+Six guides cover annual deliverables, saving targets, saved preview, refresh choices, clearing a target and year or brand selection. [Institutional workplan walkthrough](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/52-company-administrator-institutional-workplan.md).
+
 ## Process and capture findings
 
 Use the [findings register](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md) for observed flow concerns, missing evidence, suggested engineering/solutions follow-up and current status. Its observation ledger covers every checked deck; pending candidates remain unverified.
