@@ -8,6 +8,7 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 1 December 2026
 
+- Added seven institutional roster and roster-backed workshop task guides.
 - Added two workplan print guides and wider images of the field and reporting register actions.
 - Added ten institutional workplan register walkthroughs and findings on year selection, annual totals and restore options.
 - Added six institutional workplan walkthroughs and new process findings on saved targets and confirmation wording.
