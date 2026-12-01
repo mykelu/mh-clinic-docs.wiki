@@ -8,6 +8,7 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 2 December 2026
 
+- Five [professional consultation queue guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-consultation-queue-review) show ended and upcoming appointments for independently verified synthetic accounts.
 - The [Neurologist, Lifestyle medicine, and Institutional counselor identity guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/01-getting-started-and-mfa.md#checked-neurologist-lifestyle-medicine-and-institutional-counselor-identity-paths) cover their independently checked schedule destinations and passkey controls.
 - The [Psychologist, Psychotherapist, and Psychiatrist guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/01-getting-started-and-mfa.md#checked-psychologist-psychotherapist-and-psychiatrist-identity-paths) show the verified destinations and passkey controls for three independent synthetic accounts.
 - The [Medical acupuncturist and dietitian identity guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/01-getting-started-and-mfa.md#checked-medical-acupuncturist-and-dietitian-identity-paths) show the actual prompts and outcomes for each verified specialty.
