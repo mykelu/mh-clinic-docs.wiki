@@ -8,6 +8,7 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 2 December 2026
 
+- The [sponsored encounter guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-sponsored-encounter-actions) show staff benefit review and the assigned Psychotherapist concern category on the same synthetic no-show.
 - The [specialty consultation queue guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-specialty-consultation-queue-states) show three unsigned-chart cases and a verified empty Lifestyle medicine queue.
 - Additional [professional consultation queue guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-consultation-queue-review) show the ended and upcoming visit states for each new role.
 - Five [professional consultation queue guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-consultation-queue-review) show ended and upcoming appointments for independently verified synthetic accounts.

@@ -656,6 +656,8 @@ Additional [professional consultation queue guides](https://github.com/mykelu/mh
 
 The [specialty consultation queue guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-specialty-consultation-queue-states) show three unsigned-chart cases and a verified empty Lifestyle medicine queue.
 
+The [sponsored encounter guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-sponsored-encounter-actions) show staff benefit review and the assigned Psychotherapist concern category on the same synthetic no-show.
+
 ## Process and capture findings
 
 Use the [findings register](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md) for observed flow concerns, missing evidence, suggested engineering/solutions follow-up and current status. Its observation ledger covers every checked deck; pending candidates remain unverified.
