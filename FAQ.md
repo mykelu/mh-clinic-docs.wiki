@@ -545,6 +545,10 @@ The [checked original practice example](https://github.com/mykelu/mh-clinic-docs
 
 The checked [Counselor and Coach examples](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/46-counselor-coach-assessment-workspaces.md) show empty draft, progress and assigned-response sections for two separate accounts with only their own verified qualification. A prepared original draft remains stored, so the empty text does not prove global absence; additional qualifications, assignments and account scope can change availability.
 
+## Does saving a self-pay plan issue credits or helpline access?
+
+The [checked self-pay catalog examples](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/50-company-administrator-self-pay-plans.md) save commercial terms and exact-revision late-credit choices. They create no purchase, payment, usable client credits, funded membership, learning grant or helpline token; issuer-key **Sign and save** is a separate pending workflow.
+
 ## Why does program verification retain my draft while browser Reload clears it?
 
 The [checked brand-program examples](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/49-company-administrator-brand-programs.md) show that **Verify account and reload current programs** rechecks the account and current configuration while retaining the mounted local draft. Full browser Reload, after its native leave-page confirmation, discards the unsent draft or clears the local reason while loading the published current values.

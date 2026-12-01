@@ -568,6 +568,12 @@ Twelve Company administrator guides cover brand-program draft guards, in-app ver
 
 Use [Company Administrator Brand Programs](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/49-company-administrator-brand-programs.md) for the twelve tasks and exact evidence limits.
 
+## Company administrator self-pay plans
+
+Fourteen Company administrator guides distinguish unsent self-pay drafts, duplicate-service correction, frozen review, saved bundle revisions, signed exact-revision late-credit policies, one monthly membership and retained retirement. Catalog terms remain separate from purchases, payments, client credits and issued helpline access.
+
+Use [Company Administrator Self-Pay Plans](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/50-company-administrator-self-pay-plans.md) for the fourteen tasks and evidence limits.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →

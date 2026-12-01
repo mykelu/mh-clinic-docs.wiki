@@ -8,6 +8,8 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 1 December 2026
 
+- Added fourteen Company administrator self-pay catalog tasks, separating local review and saved terms from purchases, client credits, memberships and issued access. Signed late-credit choices identify one exact bundle revision.
+
 - Added twelve Company administrator brand-program tasks for draft guards, verification, frozen review, two publications and retained history. Editor defaults and local drafts are distinguished from published versions; browser confirmations are observed but not pictured.
 
 - Added eight Company administrator original-practice assessment publication/retirement tasks, including confirmation safeguards, newer-version replacement and retained records after cards disappear. All review records are prepared fictional prerequisites; real clinical readiness is not demonstrated.
