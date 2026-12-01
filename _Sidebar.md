@@ -97,6 +97,7 @@
 - [Psychologist Assessment Draft Reviews](Short-Deck-Library#psychologist-assessment-draft-reviews)
 - [Psychotherapist Assessment Draft Reviews](Short-Deck-Library#psychotherapist-assessment-draft-reviews)
 - [Psychometrician Assessment Draft Reviews](Short-Deck-Library#psychometrician-assessment-draft-reviews)
+- [Counselor and Coach Assessment Workspace Checks](Short-Deck-Library#counselor-and-coach-assessment-workspace-checks)
 - [Professional Note Decks](Short-Deck-Library#assigned-appointment-notes)
 - [Specialty Prerequisite Decks](Short-Deck-Library#specialty-prerequisites)
 - [Nutrition Chart Draft Decks](Short-Deck-Library#nutrition-chart-drafts)

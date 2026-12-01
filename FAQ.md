@@ -541,6 +541,10 @@ No. The [original fictional draft examples](https://github.com/mykelu/mh-clinic-
 
 The [checked original practice example](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/41-company-administrator-assessment-rights.md) keeps the original v1 and rights record while creating a separate inactive v2 with no scoring or reviews. Professional review and real instrument reuse terms remain separate.
 
+## Why does my assessment workspace show no drafts or recording controls?
+
+The checked [Counselor and Coach examples](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/46-counselor-coach-assessment-workspaces.md) show empty draft, progress and assigned-response sections for two separate accounts with only their own verified qualification. A prepared original draft remains stored, so the empty text does not prove global absence; additional qualifications, assignments and account scope can change availability.
+
 ## Does an assessment draft review release a patient result?
 
 The checked Psychiatrist, Psychologist, Psychotherapist and [Psychometrician practice tasks](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/45-psychometrician-assessment-reviews.md) retain separate exact-version draft reviews while their practice forms stay inactive, without client answers or scores. Patient-result release/revocation and administrator rights/activation remain separate workflows.
