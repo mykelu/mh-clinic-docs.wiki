@@ -8,6 +8,7 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 2 December 2026
 
+- The [intake type guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/11-configurations-and-reference.md#checked-other-intake-types-and-question-recovery) cover Full intake, Returning client check-in, Teen intake and missing-question recovery.
 - Six participation recovery guides now show the full browser warning beside the required context field. [Validation finding](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md#f-119).
 - The [Short HMO intake guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/11-configurations-and-reference.md#checked-short-hmo-intake-draft-and-publication) cover draft retention, publication and missing confirmation.
 - The [participation outcomes and recovery guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-participation-variants-and-required-context) show three additional outcomes and the required context step for six roles.

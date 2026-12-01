@@ -712,6 +712,8 @@ The [participation outcomes and recovery guides](https://github.com/mykelu/mh-cl
 
 The [Short HMO intake guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/11-configurations-and-reference.md#checked-short-hmo-intake-draft-and-publication) cover draft retention, publication and missing confirmation.
 
+The [intake type guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/11-configurations-and-reference.md#checked-other-intake-types-and-question-recovery) cover Full intake, Returning client check-in, Teen intake and missing-question recovery.
+
 ## Process and capture findings
 
 Use the [findings register](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md) for observed flow concerns, missing evidence, suggested engineering/solutions follow-up and current status. Its observation ledger covers every checked deck; pending candidates remain unverified.
