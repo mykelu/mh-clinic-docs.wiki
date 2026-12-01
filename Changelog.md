@@ -8,6 +8,8 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 1 December 2026
 
+- Added five covered-read audit tasks for metadata interpretation, latest/older pages, reload/return navigation and viewer self-auditing. Page and returned-record counts are not client totals.
+
 - Added nine reviewed branch-administrator access tasks for unsent reviews, a two-brand grant, selective revocation, reactivation, history and revalidation. Historical receipts and current access remain separate checks.
 
 - Added ten read-only Case manager care-gap summary tasks covering reported/withheld cohorts, repeated-client episodes, closed exclusion, refresh and scoped navigation. Withheld cells are not numeric zeros.

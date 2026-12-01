@@ -529,6 +529,10 @@ No. The [care-gap summary examples](https://github.com/mykelu/mh-clinic-docs/blo
 
 No. The [branch-access examples](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/38-company-administrator-branch-access.md) show that cancelling an unsent review retains the checkbox choices without recording a grant. Accepting the separate reload-discard confirmation clears them. Explicit confirmation and fresh current-access checks are separate from unsent choices and historical receipts.
 
+## Does an audit-view count of 50 mean 50 clients?
+
+No. The [read-audit examples](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/39-company-administrator-read-audit.md) distinguish a current 50-entry page from an earlier viewer read’s returned metadata count. The source directory example counts 3 returned objects. Audit viewing records metadata of its own while staff, business and clinical data stay unchanged.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →

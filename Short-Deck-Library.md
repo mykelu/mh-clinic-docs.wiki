@@ -502,6 +502,12 @@ Nine Company administrator branch-access guides cover unsent reviews and discard
 
 Use [Company Administrator Branch Access](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/38-company-administrator-branch-access.md) for the nine tasks and exact limits.
 
+## Company administrator read-access audit
+
+Five Company administrator read-audit guides cover metadata interpretation, the latest company page, older entries and reload, return to latest entries and an earlier viewer self-audit. The page counts 50 and 15 metadata entries; the source directory count is 3 returned objects, not clients.
+
+Use [Company Administrator Read-Access Audit](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/39-company-administrator-read-audit.md) for the five tasks and exact limits.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →
