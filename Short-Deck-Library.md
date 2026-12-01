@@ -628,6 +628,10 @@ Ten guides show field intervention recording and corrections, monthly and quarte
 
 Six guides cover annual deliverables, saving targets, saved preview, refresh choices, clearing a target and year or brand selection. [Institutional workplan walkthrough](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/52-company-administrator-institutional-workplan.md).
 
+## Case manager identity
+
+Five [Case manager identity guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/01-getting-started-and-mfa.md#checked-case-manager-identity-paths) cover native setup, sign-in verification, passkey review, identity recheck and virtual registration.
+
 ## Coach and Counselor identity
 
 Eight [Coach and Counselor identity guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/01-getting-started-and-mfa.md#checked-coach-and-counselor-identity-paths) cover passkey review, registration and the two generic authenticator redirects for the tested brand-scoped accounts.

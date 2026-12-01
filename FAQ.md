@@ -401,6 +401,10 @@ The [specialist history-access guides](Short-Deck-Library#specialist-clinical-hi
 
 Yes. The [four authenticator guides](Short-Deck-Library#authenticator-setup-and-inline-sign-in) independently show Company administrator and Coordinator setup, then a fresh password sign-in’s inline **Verify your sign-in** challenge. Accepted codes return to the retained workspace with unchanged roles; private authentication values and external device screens are absent from the public images.
 
+## Why does my workspace show Coordinator when I am assigned as Case manager?
+
+The verified synthetic account displayed **Coordinator** in **Your workspace** and could open **Case episodes** for its assigned brand. [Case manager identity guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/01-getting-started-and-mfa.md#checked-case-manager-identity-paths) show the verification flow and where to check that access. Ask your administrator to confirm the case assignment if Case episodes is missing.
+
 ## Why did a staff authenticator link return me to My schedule?
 
 In the [checked Coach and Counselor examples](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/01-getting-started-and-mfa.md#checked-coach-and-counselor-identity-paths), the signed-in accounts had no pending authenticator requirement. The generic setup and verification links returned to **My schedule**. Follow the prompts for your own account, since additional duties or a pending identity check can change the flow.
