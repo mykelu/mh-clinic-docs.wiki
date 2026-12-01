@@ -698,6 +698,8 @@ The [institutional workplan report guides](https://github.com/mykelu/mh-clinic-d
 
 The [Report Studio download guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/06-reporting-and-analytics-guide.md#checked-report-studio-downloads) cover CSV, Excel, PDF and PowerPoint output from the saved preview.
 
+The [HMO LOA confirmation report guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/06-reporting-and-analytics-guide.md#checked-hmo-loa-confirmation-report-paths) cover contract availability, date correction and privacy-withheld results.
+
 ## Process and capture findings
 
 Use the [findings register](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md) for observed flow concerns, missing evidence, suggested engineering/solutions follow-up and current status. Its observation ledger covers every checked deck; pending candidates remain unverified.
