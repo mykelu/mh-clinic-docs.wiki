@@ -580,6 +580,14 @@ Five additional Company administrator guides show unsent monthly limited-call, b
 
 Use [Membership Draft Reviews](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/51-company-administrator-membership-draft-reviews.md) for the five paths, complete native terms and limits.
 
+## Lifestyle medicine intake availability
+
+Check entry-point availability for a physician with only the reviewed Lifestyle medicine specialty. [Walkthroughs](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/61-lifestyle-medicine-physician-intake-followup.md).
+
+## Institutional counselor intake follow-up
+
+Find confirmed and pending visits in **IHC Today**, and add intake follow-up to the assigned confirmed appointment. [Walkthroughs](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/62-ihc-professional-intake-followup.md).
+
 ## Psychiatrist intake follow-up
 
 Eight guides cover four source choices, clearing, saving, reopening a saved draft and navigating from Clinical history. [Walkthroughs](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/60-psychiatrist-intake-followup.md).

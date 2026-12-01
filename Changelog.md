@@ -8,6 +8,7 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 1 December 2026
 
+- Added Institutional counselor intake follow-up walkthroughs and Lifestyle medicine availability checks.
 - Added eight Psychiatrist walkthroughs and verified the Coach workflow after reloading a saved draft.
 - Added 16 Psychotherapist and Psychologist intake follow-up walkthroughs and process evidence.
 - Added eight Counselor intake follow-up walkthroughs and process findings.

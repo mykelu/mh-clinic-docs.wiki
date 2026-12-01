@@ -103,6 +103,8 @@
 - [Company Administrator Assessment Publication](Short-Deck-Library#company-administrator-assessment-publication)
 - [Company Administrator Brand Programs](Short-Deck-Library#company-administrator-brand-programs)
 - [Company Administrator Self-Pay Plans](Short-Deck-Library#company-administrator-self-pay-plans)
+- [Lifestyle Medicine Intake Follow-up Availability](Short-Deck-Library#lifestyle-medicine-intake-availability)
+- [Institutional Counselor Intake Follow-up](Short-Deck-Library#institutional-counselor-intake-follow-up)
 - [Psychiatrist Intake Follow-up in Session Notes](Short-Deck-Library#psychiatrist-intake-follow-up)
 - [Psychotherapist Intake Follow-up in Session Notes](Short-Deck-Library#psychotherapist-intake-follow-up)
 - [Psychologist Intake Follow-up in Session Notes](Short-Deck-Library#psychologist-intake-follow-up)
