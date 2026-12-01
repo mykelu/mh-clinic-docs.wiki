@@ -513,6 +513,10 @@ The [checked cancellation-case tasks](https://github.com/mykelu/mh-clinic-docs/b
 
 The [checked staff-domain tasks](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/34-company-staff-domain-eligibility.md) save separate company/role eligibility rules without creating accounts or grants. The same fictional domain can retain different Coordinator and Professional rules and histories.
 
+## Does a case-management assignment replace a staff role?
+
+The [checked assignment tasks](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/35-company-case-management-assignments.md) grant, revoke or restore a separate operational designation while retaining the preconfigured brand staff role. Clinical note access and the colleague’s operational workspace are separate from these administrator examples.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →

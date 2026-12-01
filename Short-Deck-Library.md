@@ -478,6 +478,12 @@ Seven Company administrator staff-domain guides check scoped reads, unsent reloa
 
 Use [Company Administrator Staff-Domain Eligibility](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/34-company-staff-domain-eligibility.md) for the seven tasks and exact limits.
 
+## Company administrator case-management assignments
+
+Seven Company administrator case-management assignment guides check unassigned/empty rosters, unsent brand switching, whitespace-only reason validation and direct grant/revoke/restore changes. The underlying staff role stays unchanged and clinical note access remains separate.
+
+Use [Company Administrator Case-Management Assignments](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/35-company-case-management-assignments.md) for the seven tasks and exact limits.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →

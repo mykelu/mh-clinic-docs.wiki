@@ -86,6 +86,7 @@
 - [Company Administrator Cancellation Policies](Short-Deck-Library#company-administrator-cancellation-policies)
 - [Company Administrator Cancellation Financial Cases](Short-Deck-Library#company-administrator-cancellation-financial-cases)
 - [Company Administrator Staff-Domain Eligibility](Short-Deck-Library#company-administrator-staff-domain-eligibility)
+- [Company Administrator Case-Management Assignments](Short-Deck-Library#company-administrator-case-management-assignments)
 - [Professional Note Decks](Short-Deck-Library#assigned-appointment-notes)
 - [Specialty Prerequisite Decks](Short-Deck-Library#specialty-prerequisites)
 - [Nutrition Chart Draft Decks](Short-Deck-Library#nutrition-chart-drafts)

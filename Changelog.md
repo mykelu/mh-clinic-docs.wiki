@@ -8,6 +8,8 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 1 December 2026
 
+- Added seven Company administrator case-management assignment tasks covering roster reads, unsent/invalid reasons and grant/revoke/restore changes. Staff roles and clinical-note access remain separate.
+
 - Added seven Company administrator staff-domain tasks covering reads, unsent reload choices, invalid input, separate role eligibility and unused-rule disabling. Eligibility does not configure authentication or create access.
 
 - Added twelve Company administrator cancellation-case tasks covering decisions, positive/explicit-zero external-total funding and retained manual tracking through failed follow-up, resume, reconciliation and closure. All evidence is synthetic; no actual money transfer is demonstrated.
