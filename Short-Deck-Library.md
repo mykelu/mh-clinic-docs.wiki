@@ -460,6 +460,12 @@ Six Company administrator booking-policy guides distinguish default reads, inval
 
 Use [Company Administrator Booking Policies](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/31-company-booking-policies.md) for the six tasks and exact limits.
 
+## Company administrator cancellation policies
+
+Seven Company administrator cancellation-policy guides check empty reads, unsent rule removal, brand recommendation saves, service inheritance, a separate override and clearing its rules while retaining the policy and history. Actual case decisions, funding and external financial actions remain separate.
+
+Use [Company Administrator Cancellation Policies](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/32-company-cancellation-policies.md) for the seven tasks and exact limits.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →

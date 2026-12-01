@@ -497,6 +497,14 @@ The [checked equipment tasks](https://github.com/mykelu/mh-clinic-docs/blob/docs
 
 The [checked review-return task](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/31-company-booking-policies.md) closes review while retaining unsent windows. Saving requires a separate explicit confirmation; appointment and financial outcomes are not demonstrated by configuration alone.
 
+## Does an empty service rule list restore brand inheritance?
+
+The [checked cancellation-policy tasks](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/32-company-cancellation-policies.md) retain a separately saved empty override and its history. Brand inheritance requires having no local override; actual case decisions and financial actions remain separate.
+
+## Do policy scope selectors narrow the financial queues?
+
+The [cancellation-policy guide](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/32-company-cancellation-policies.md) distinguishes policy-editor scope from the separate company-wide financial queues. This batch uses empty queues; populated case filtering is not demonstrated.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →
