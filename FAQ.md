@@ -521,6 +521,10 @@ The [checked assignment tasks](https://github.com/mykelu/mh-clinic-docs/blob/doc
 
 The [operational episode examples](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/36-case-manager-operational-episodes.md) use fictional clients and existing staff/case-management access. They illustrate recorded status and review windows, not clinical recommendations, performed follow-up care or notifications. Reopening starts a new window; On hold/Closed have no review scheduled.
 
+## Does a withheld care-gap cell mean zero?
+
+No. The [care-gap summary examples](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/37-case-manager-care-gap-summary.md) show that empty, small and complementary cohorts can be withheld. Reported values count active episodes that passed the distinct-client privacy gate; they are not unique-client totals. These are read-only synthetic examples, with closed records excluded from the active projection.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →

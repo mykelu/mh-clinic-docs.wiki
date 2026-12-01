@@ -490,6 +490,12 @@ Twelve Case manager operational episode guides cover empty reads, search, unsent
 
 Use [Case Manager Operational Episodes](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/36-case-manager-operational-episodes.md) for the twelve tasks and exact evidence limits.
 
+## Case manager care-gap summary
+
+Ten Case manager care-gap summary guides cover eligible reported counts, withheld small and complementary cohorts, repeated-client episodes, closed exclusion, refresh and scoped navigation. All examples are read-only synthetic fixtures. Withheld for privacy is not zero, and reported values count active episodes rather than unique clients.
+
+Use [Case Manager Care-Gap Summary](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/37-case-manager-care-gap-summary.md) for the ten tasks and exact limits.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →

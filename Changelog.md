@@ -8,6 +8,8 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 1 December 2026
 
+- Added ten read-only Case manager care-gap summary tasks covering reported/withheld cohorts, repeated-client episodes, closed exclusion, refresh and scoped navigation. Withheld cells are not numeric zeros.
+
 - Added twelve Case manager operational episode tasks covering scoped reads/search, unsent/invalid reasons, four tier openings, hold/reopen/close and queue filters. These are fictional operational tracking examples, not clinical recommendations or completed follow-up care.
 
 - Added seven Company administrator case-management assignment tasks covering roster reads, unsent/invalid reasons and grant/revoke/restore changes. Staff roles and clinical-note access remain separate.

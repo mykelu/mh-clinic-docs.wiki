@@ -88,6 +88,7 @@
 - [Company Administrator Staff-Domain Eligibility](Short-Deck-Library#company-administrator-staff-domain-eligibility)
 - [Company Administrator Case-Management Assignments](Short-Deck-Library#company-administrator-case-management-assignments)
 - [Case Manager Operational Episodes](Short-Deck-Library#case-manager-operational-episodes)
+- [Case Manager Care-Gap Summary](Short-Deck-Library#case-manager-care-gap-summary)
 - [Professional Note Decks](Short-Deck-Library#assigned-appointment-notes)
 - [Specialty Prerequisite Decks](Short-Deck-Library#specialty-prerequisites)
 - [Nutrition Chart Draft Decks](Short-Deck-Library#nutrition-chart-drafts)
