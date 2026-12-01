@@ -8,6 +8,7 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 2 December 2026
 
+- The [Psychologist, Psychotherapist, and Psychiatrist guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/01-getting-started-and-mfa.md#checked-psychologist-psychotherapist-and-psychiatrist-identity-paths) show the verified destinations and passkey controls for three independent synthetic accounts.
 - The [Medical acupuncturist and dietitian identity guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/01-getting-started-and-mfa.md#checked-medical-acupuncturist-and-dietitian-identity-paths) show the actual prompts and outcomes for each verified specialty.
 - Five [Case manager identity guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/01-getting-started-and-mfa.md#checked-case-manager-identity-paths) cover native setup, sign-in verification, passkey review, identity recheck and virtual registration.
 - Eight [Coach and Counselor identity guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/01-getting-started-and-mfa.md#checked-coach-and-counselor-identity-paths) cover passkey review, registration and the two generic authenticator redirects for the tested brand-scoped accounts.
