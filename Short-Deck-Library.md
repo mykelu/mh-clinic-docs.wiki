@@ -692,6 +692,8 @@ The [Company administrator settings actions](https://github.com/mykelu/mh-clinic
 
 The [Company administrator reporting guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/06-reporting-and-analytics-guide.md#checked-company-administrator-report-workflows) cover report scope, loading results and correcting default month filters.
 
+The [operations reports and Report Studio guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/06-reporting-and-analytics-guide.md#checked-operations-reports-and-report-studio) cover scoped report runs, recipe saves and preview states.
+
 ## Process and capture findings
 
 Use the [findings register](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md) for observed flow concerns, missing evidence, suggested engineering/solutions follow-up and current status. Its observation ledger covers every checked deck; pending candidates remain unverified.
