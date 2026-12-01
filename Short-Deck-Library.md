@@ -628,6 +628,10 @@ Ten guides show field intervention recording and corrections, monthly and quarte
 
 Six guides cover annual deliverables, saving targets, saved preview, refresh choices, clearing a target and year or brand selection. [Institutional workplan walkthrough](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/52-company-administrator-institutional-workplan.md).
 
+## Neurologist, Lifestyle medicine, and Institutional counselor identity
+
+The [Neurologist, Lifestyle medicine, and Institutional counselor identity guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/01-getting-started-and-mfa.md#checked-neurologist-lifestyle-medicine-and-institutional-counselor-identity-paths) cover their independently checked schedule destinations and passkey controls.
+
 ## Psychologist, Psychotherapist, and Psychiatrist identity
 
 The [Psychologist, Psychotherapist, and Psychiatrist guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/01-getting-started-and-mfa.md#checked-psychologist-psychotherapist-and-psychiatrist-identity-paths) show the verified destinations and passkey controls for three independent synthetic accounts.
