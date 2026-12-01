@@ -556,6 +556,12 @@ Nine Psychologist guides cover explicit patient-result release: visit and attest
 
 Use [Psychologist Patient-Result Release](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/47-psychologist-patient-result-release.md) for the nine tasks and exact evidence limits.
 
+## Company administrator assessment publication
+
+Eight Company administrator guides cover original assessment publication and retirement: exact-version controls, unsent reloads, corrected confirmation errors, first publication, newer-version replacement and explicit retirement. Prepared fictional reviews do not establish real clinical readiness; retired cards remain stored while excluded from the refreshed list.
+
+Use [Company Administrator Assessment Publication](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/48-company-administrator-assessment-publication.md) for the eight tasks and exact evidence limits.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →

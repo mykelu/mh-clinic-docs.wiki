@@ -8,6 +8,8 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 1 December 2026
 
+- Added eight Company administrator original-practice assessment publication/retirement tasks, including confirmation safeguards, newer-version replacement and retained records after cards disappear. All review records are prepared fictional prerequisites; real clinical readiness is not demonstrated.
+
 - Added nine assigned-Psychologist patient-result release tasks covering feedback selection/attestation, unsent reload, release, cancellation and retained revocation. Synthetic compatibility results do not establish real clinical validity or actual patient downloads.
 
 - Added two separately checked Counselor and Coach empty assessment workspace guides. Draft recording controls are absent; empty progress is not a zero score, and empty text does not establish global absence.

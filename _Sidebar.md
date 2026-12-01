@@ -99,6 +99,7 @@
 - [Psychometrician Assessment Draft Reviews](Short-Deck-Library#psychometrician-assessment-draft-reviews)
 - [Counselor and Coach Assessment Workspace Checks](Short-Deck-Library#counselor-and-coach-assessment-workspace-checks)
 - [Psychologist Patient-Result Release](Short-Deck-Library#psychologist-patient-result-release)
+- [Company Administrator Assessment Publication](Short-Deck-Library#company-administrator-assessment-publication)
 - [Professional Note Decks](Short-Deck-Library#assigned-appointment-notes)
 - [Specialty Prerequisite Decks](Short-Deck-Library#specialty-prerequisites)
 - [Nutrition Chart Draft Decks](Short-Deck-Library#nutrition-chart-drafts)
