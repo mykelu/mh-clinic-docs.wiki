@@ -628,6 +628,10 @@ Ten guides show field intervention recording and corrections, monthly and quarte
 
 Six guides cover annual deliverables, saving targets, saved preview, refresh choices, clearing a target and year or brand selection. [Institutional workplan walkthrough](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/52-company-administrator-institutional-workplan.md).
 
+## Medical acupuncturist and dietitian identity
+
+The [Medical acupuncturist and dietitian identity guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/01-getting-started-and-mfa.md#checked-medical-acupuncturist-and-dietitian-identity-paths) show the actual prompts and outcomes for each verified specialty.
+
 ## Case manager identity
 
 Five [Case manager identity guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/01-getting-started-and-mfa.md#checked-case-manager-identity-paths) cover native setup, sign-in verification, passkey review, identity recheck and virtual registration.
