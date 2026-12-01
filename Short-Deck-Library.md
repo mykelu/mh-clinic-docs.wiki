@@ -2,7 +2,7 @@
 
 > **Navigation:** [Home](Home) · [Getting Started](Getting-Started) · [Role Guides](Role-Guides) · [FAQ](FAQ)
 >
-> **Doc ID:** `MHD-WIK-20` · **Type:** Reference · **Audience:** Everyone · **Revised:** 1 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-WIK-20` · **Type:** Reference · **Audience:** Everyone · **Revised:** 2 December 2026 · All examples use synthetic data.
 
 Use the [short deck library](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/decks/04-persona-feature-library.md) when you want one persona, one task and one outcome. Exported guides have Markdown, a browser presentation, a printable PDF and an editable PowerPoint file.
 

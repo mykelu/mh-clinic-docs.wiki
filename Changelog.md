@@ -2,13 +2,16 @@
 
 > **Navigation:** [Home](Home) · [Getting Started](Getting-Started) · [Role Guides](Role-Guides) · [FAQ](FAQ) · [Glossary](Glossary)
 >
-> **Doc ID:** `MHD-WIK-19` · **Type:** Reference · **Audience:** Everyone · **Revised:** 1 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-WIK-19` · **Type:** Reference · **Audience:** Everyone · **Revised:** 2 December 2026 · All examples use synthetic data.
 
 Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](https://github.com/mykelu/mh-clinic-docs/blob/main/CHANGELOG.md).
 
-## 1 December 2026
+## 2 December 2026
 
 - Added Institutional counselor intake follow-up walkthroughs and Lifestyle medicine availability checks.
+
+## 1 December 2026
+
 - Added eight Psychiatrist walkthroughs and verified the Coach workflow after reloading a saved draft.
 - Added 16 Psychotherapist and Psychologist intake follow-up walkthroughs and process evidence.
 - Added eight Counselor intake follow-up walkthroughs and process findings.

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Home](Home) · [Getting Started](Getting-Started) · [Role Guides](Role-Guides) · [FAQ](FAQ) · [Glossary](Glossary)
 >
-> **Doc ID:** `MHD-WIK-14` · **Type:** Reference · **Audience:** Everyone, grouped by role · **Revised:** 1 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-WIK-14` · **Type:** Reference · **Audience:** Everyone, grouped by role · **Revised:** 2 December 2026 · All examples use synthetic data.
 
 Questions real users ask, grouped by role. Each answer is short and links to the full procedure. Jump to: [Everyone](#everyone) · [Patient and guardian](#patient-and-guardian) · [Front desk](#front-desk) · [Clinician](#clinician) · [Administrator](#administrator) · [Case manager](#case-manager) · [Corporate sponsor](#corporate-sponsor) · [Helpline](#helpline)
 
