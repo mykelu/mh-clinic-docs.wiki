@@ -8,6 +8,7 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 1 December 2026
 
+- Added ten institutional workplan register walkthroughs and findings on year selection, annual totals and restore options.
 - Added six institutional workplan walkthroughs and new process findings on saved targets and confirmation wording.
 - Added a continuing engineering/solutions process findings register, evidence/status/action entries and all checked decks’ process-note ledger.
 

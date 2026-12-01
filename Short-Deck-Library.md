@@ -580,6 +580,10 @@ Five additional Company administrator guides show unsent monthly limited-call, b
 
 Use [Membership Draft Reviews](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/51-company-administrator-membership-draft-reviews.md) for the five paths, complete native terms and limits.
 
+## Institutional workplan registers
+
+Ten guides show field intervention recording and corrections, monthly and quarterly report submissions, and workshop designations. [Register walkthroughs](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/53-company-administrator-institutional-workplan-registers.md).
+
 ## Institutional workplan targets
 
 Six guides cover annual deliverables, saving targets, saved preview, refresh choices, clearing a target and year or brand selection. [Institutional workplan walkthrough](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/52-company-administrator-institutional-workplan.md).

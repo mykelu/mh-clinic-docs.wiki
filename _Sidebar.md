@@ -103,6 +103,7 @@
 - [Company Administrator Assessment Publication](Short-Deck-Library#company-administrator-assessment-publication)
 - [Company Administrator Brand Programs](Short-Deck-Library#company-administrator-brand-programs)
 - [Company Administrator Self-Pay Plans](Short-Deck-Library#company-administrator-self-pay-plans)
+- [Company Administrator Institutional Workplan Registers](Short-Deck-Library#institutional-workplan-registers)
 - [Company Administrator Institutional Workplan](Short-Deck-Library#institutional-workplan-targets)
 - [Company Administrator Membership Draft Reviews](Short-Deck-Library#company-administrator-membership-draft-reviews)
 - [Professional Note Decks](Short-Deck-Library#assigned-appointment-notes)
