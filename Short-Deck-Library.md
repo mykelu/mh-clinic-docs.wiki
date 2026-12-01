@@ -514,6 +514,12 @@ Eight Company administrator guides cover original inactive assessment drafts, un
 
 Use [Company Administrator Assessment Drafts](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/40-company-administrator-assessment-drafts.md) for the eight tasks and evidence limits.
 
+## Company administrator assessment rights
+
+Seven Company administrator guides cover original-form rights fields, unsent reload, mismatched confirmation, whitespace-only references, a retained rights record, rejected reviewed-scoring changes and a separate unreviewed v2. Both versions remain inactive; professional reviews, real instrument rights, activation and retirement are separate.
+
+Use [Company Administrator Assessment Rights](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/41-company-administrator-assessment-rights.md) for the seven tasks and evidence limits.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →

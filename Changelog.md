@@ -8,6 +8,8 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 1 December 2026
 
+- Added seven original-form rights tasks for unsent/invalid entries, a retained exact-version rights record, protected scoring and separate unreviewed v2. Both versions stay inactive; professional review and real instrument rights remain separate.
+
 - Added eight original inactive assessment-draft tasks for unsent reload, syntax checks, same-version revision, saved draft scoring and the pending-review gate. Real clinical instruments, rights/professional review and activation are separate.
 
 - Added five covered-read audit tasks for metadata interpretation, latest/older pages, reload/return navigation and viewer self-auditing. Page and returned-record counts are not client totals.

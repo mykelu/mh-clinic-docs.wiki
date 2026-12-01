@@ -92,6 +92,7 @@
 - [Company Administrator Branch Access](Short-Deck-Library#company-administrator-branch-access)
 - [Company Administrator Read-Access Audit](Short-Deck-Library#company-administrator-read-access-audit)
 - [Company Administrator Assessment Drafts](Short-Deck-Library#company-administrator-assessment-drafts)
+- [Company Administrator Assessment Rights](Short-Deck-Library#company-administrator-assessment-rights)
 - [Professional Note Decks](Short-Deck-Library#assigned-appointment-notes)
 - [Specialty Prerequisite Decks](Short-Deck-Library#specialty-prerequisites)
 - [Nutrition Chart Draft Decks](Short-Deck-Library#nutrition-chart-drafts)

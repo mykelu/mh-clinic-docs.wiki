@@ -537,6 +537,10 @@ No. The [read-audit examples](https://github.com/mykelu/mh-clinic-docs/blob/docs
 
 No. The [original fictional draft examples](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/40-company-administrator-assessment-drafts.md) retain one inactive v1 with all four review types pending. Draft configuration does not establish real instrument rights, clinical validity or a final safety classification.
 
+## Does a source-rights record apply to a revised assessment draft?
+
+The [checked original practice example](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/41-company-administrator-assessment-rights.md) keeps the original v1 and rights record while creating a separate inactive v2 with no scoring or reviews. Professional review and real instrument reuse terms remain separate.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →
