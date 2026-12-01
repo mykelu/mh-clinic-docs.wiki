@@ -8,6 +8,8 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 1 December 2026
 
+- Added seven Company administrator staff-domain tasks covering reads, unsent reload choices, invalid input, separate role eligibility and unused-rule disabling. Eligibility does not configure authentication or create access.
+
 - Added twelve Company administrator cancellation-case tasks covering decisions, positive/explicit-zero external-total funding and retained manual tracking through failed follow-up, resume, reconciliation and closure. All evidence is synthetic; no actual money transfer is demonstrated.
 
 - Added seven Company administrator cancellation-policy tasks: empty read, unsent removal, brand recommendation saves, service inheritance, separate override and clearing rules with retained policy/history. Case decisions, funding and external actions remain separate.

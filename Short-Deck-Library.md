@@ -472,6 +472,12 @@ Twelve Company administrator cancellation-case guides cover pending reads, an un
 
 Use [Company Administrator Cancellation Financial Cases](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/33-company-cancellation-cases.md) for all twelve tasks and exact limits.
 
+## Company administrator staff-domain eligibility
+
+Seven Company administrator staff-domain guides check scoped reads, unsent reload choices, invalid input, Coordinator eligibility and unused-rule disabling, a separate Professional rule and read-only comparisons. Eligibility does not configure authentication or grant staff or clinical access.
+
+Use [Company Administrator Staff-Domain Eligibility](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/34-company-staff-domain-eligibility.md) for the seven tasks and exact limits.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →

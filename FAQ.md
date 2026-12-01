@@ -509,6 +509,10 @@ The [cancellation-policy guide](https://github.com/mykelu/mh-clinic-docs/blob/do
 
 The [checked cancellation-case tasks](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/33-company-cancellation-cases.md) retain the original external reference, date/time and amount through failed follow-up, resume and reconciliation. The app records fictional manual evidence rather than transferring money; an explicit verified-zero review is separate from missing receipt records.
 
+## Does a domain-eligibility rule grant staff or clinical access?
+
+The [checked staff-domain tasks](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/34-company-staff-domain-eligibility.md) save separate company/role eligibility rules without creating accounts or grants. The same fictional domain can retain different Coordinator and Professional rules and histories.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →
