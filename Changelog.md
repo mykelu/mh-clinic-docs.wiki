@@ -8,6 +8,7 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 2 December 2026
 
+- The [appointment signing guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-appointment-signing-without-recent-mfa) show the blocked signing messages and unchanged records after reload.
 - The [sponsor period and fallback guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/11-configurations-and-reference.md#checked-sponsor-periods-and-exhausted-balance-settings) show four settings retained after reopening the program.
 - The [session note draft guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-starting-and-revising-session-note-drafts) show where six professional roles start a new draft, edit it and check the revised version.
 - The [sponsor program and paid equivalent guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/11-configurations-and-reference.md#checked-sponsor-program-and-paid-equivalent) cover saved terms, matching and the unmatched result.

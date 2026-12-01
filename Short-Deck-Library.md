@@ -726,6 +726,8 @@ The [session note draft guides](https://github.com/mykelu/mh-clinic-docs/blob/do
 
 The [sponsor period and fallback guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/11-configurations-and-reference.md#checked-sponsor-periods-and-exhausted-balance-settings) show four settings retained after reopening the program.
 
+The [appointment signing guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-appointment-signing-without-recent-mfa) show the blocked signing messages and unchanged records after reload.
+
 ## Process and capture findings
 
 Use the [findings register](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md) for observed flow concerns, missing evidence, suggested engineering/solutions follow-up and current status. Its observation ledger covers every checked deck; pending candidates remain unverified.
