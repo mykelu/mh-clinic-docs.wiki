@@ -8,6 +8,7 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 2 December 2026
 
+- The [professional worklist guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-professional-worklist-states) cover the empty or unavailable states seen in ten exact professional roles.
 - The [note access decision guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-note-access-request-decisions) show the requester and author paths and the separate approval, denial and expiry effects.
 - The [note access request queue guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-empty-note-access-requests) show the empty review queue and the stated reviewer and expiry rules.
 - The [couples chart signing readiness guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-couples-chart-signing-refusal) cover the care prerequisite and the refused signature in three exact native roles.
