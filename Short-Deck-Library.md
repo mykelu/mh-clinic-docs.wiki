@@ -652,6 +652,8 @@ Eight [Coach and Counselor identity guides](https://github.com/mykelu/mh-clinic-
 
 Five [professional consultation queue guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-consultation-queue-review) show ended and upcoming appointments for independently verified synthetic accounts.
 
+Additional [professional consultation queue guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-consultation-queue-review) show the ended and upcoming visit states for each new role.
+
 ## Process and capture findings
 
 Use the [findings register](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md) for observed flow concerns, missing evidence, suggested engineering/solutions follow-up and current status. Its observation ledger covers every checked deck; pending candidates remain unverified.
