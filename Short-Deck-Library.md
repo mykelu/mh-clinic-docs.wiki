@@ -562,6 +562,12 @@ Eight Company administrator guides cover original assessment publication and ret
 
 Use [Company Administrator Assessment Publication](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/48-company-administrator-assessment-publication.md) for the eight tasks and exact evidence limits.
 
+## Company administrator brand programs
+
+Twelve Company administrator guides cover brand-program draft guards, in-app verification, frozen review, unsent editing/discard, two acknowledged publications and retained history. The examples distinguish defaults and local drafts from published versions; existing-request behavior and booking admission remain separate.
+
+Use [Company Administrator Brand Programs](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/49-company-administrator-brand-programs.md) for the twelve tasks and exact evidence limits.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →

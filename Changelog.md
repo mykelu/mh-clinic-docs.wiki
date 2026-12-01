@@ -8,6 +8,8 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 1 December 2026
 
+- Added twelve Company administrator brand-program tasks for draft guards, verification, frozen review, two publications and retained history. Editor defaults and local drafts are distinguished from published versions; browser confirmations are observed but not pictured.
+
 - Added eight Company administrator original-practice assessment publication/retirement tasks, including confirmation safeguards, newer-version replacement and retained records after cards disappear. All review records are prepared fictional prerequisites; real clinical readiness is not demonstrated.
 
 - Added nine assigned-Psychologist patient-result release tasks covering feedback selection/attestation, unsent reload, release, cancellation and retained revocation. Synthetic compatibility results do not establish real clinical validity or actual patient downloads.
