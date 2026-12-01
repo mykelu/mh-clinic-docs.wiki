@@ -8,6 +8,8 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 1 December 2026
 
+- Added eight original inactive assessment-draft tasks for unsent reload, syntax checks, same-version revision, saved draft scoring and the pending-review gate. Real clinical instruments, rights/professional review and activation are separate.
+
 - Added five covered-read audit tasks for metadata interpretation, latest/older pages, reload/return navigation and viewer self-auditing. Page and returned-record counts are not client totals.
 
 - Added nine reviewed branch-administrator access tasks for unsent reviews, a two-brand grant, selective revocation, reactivation, history and revalidation. Historical receipts and current access remain separate checks.

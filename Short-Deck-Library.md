@@ -508,6 +508,12 @@ Five Company administrator read-audit guides cover metadata interpretation, the 
 
 Use [Company Administrator Read-Access Audit](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/39-company-administrator-read-audit.md) for the five tasks and exact limits.
 
+## Company administrator assessment drafts
+
+Eight Company administrator guides cover original inactive assessment drafts, unsent reload, item/scoring JSON syntax, same-version unreviewed revision, draft scoring and the pending-review gate. The fictional form remains v1 Draft; no real clinical instrument, rights/professional review, activation or retirement is demonstrated.
+
+Use [Company Administrator Assessment Drafts](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/40-company-administrator-assessment-drafts.md) for the eight tasks and evidence limits.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →

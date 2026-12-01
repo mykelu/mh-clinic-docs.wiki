@@ -533,6 +533,10 @@ No. The [branch-access examples](https://github.com/mykelu/mh-clinic-docs/blob/d
 
 No. The [read-audit examples](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/39-company-administrator-read-audit.md) distinguish a current 50-entry page from an earlier viewer read’s returned metadata count. The source directory example counts 3 returned objects. Audit viewing records metadata of its own while staff, business and clinical data stay unchanged.
 
+## Does saving draft scoring activate an assessment?
+
+No. The [original fictional draft examples](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/40-company-administrator-assessment-drafts.md) retain one inactive v1 with all four review types pending. Draft configuration does not establish real instrument rights, clinical validity or a final safety classification.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →
