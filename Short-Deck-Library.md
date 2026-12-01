@@ -668,6 +668,8 @@ Two [appointment certificate guides](https://github.com/mykelu/mh-clinic-docs/bl
 
 The [role-specific appointment certificate guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-certificate-availability-without-supervisor-co-sign) show the checked certificate scope for Psychologist and Psychiatrist.
 
+The [assessment score change guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-assessment-score-change-report) show the reviewed-assignment prerequisite and a privacy-withheld report in a closed Manila month.
+
 ## Process and capture findings
 
 Use the [findings register](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md) for observed flow concerns, missing evidence, suggested engineering/solutions follow-up and current status. Its observation ledger covers every checked deck; pending candidates remain unverified.
