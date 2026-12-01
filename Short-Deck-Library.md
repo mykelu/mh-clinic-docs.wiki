@@ -526,6 +526,12 @@ Nine Psychiatrist guides cover exact original draft inspection, missing scoring,
 
 Use [Psychiatrist Assessment Draft Reviews](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/42-psychiatrist-assessment-reviews.md) for the nine tasks and evidence limits.
 
+## Psychologist assessment draft reviews
+
+Nine Psychologist guides cover exact original draft inspection, missing scoring, unsent reload, mismatched confirmation, whitespace references, separate clinical/scoring records and both safety choices. All practice versions remain inactive; real clinical validity, rights, response workflows and patient-result release remain separate.
+
+Use [Psychologist Assessment Draft Reviews](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/43-psychologist-assessment-reviews.md) for the nine tasks and evidence limits.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →

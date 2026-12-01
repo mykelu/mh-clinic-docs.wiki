@@ -543,7 +543,7 @@ The [checked original practice example](https://github.com/mykelu/mh-clinic-docs
 
 ## Does an assessment draft review release a patient result?
 
-The [checked Psychiatrist practice tasks](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/42-psychiatrist-assessment-reviews.md) record exact-version clinical, scoring and safety reviews while all drafts stay inactive. They have no client answers or scores. Patient-result release/revocation and administrator rights/activation remain separate workflows.
+The checked [Psychiatrist practice tasks](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/42-psychiatrist-assessment-reviews.md) and [Psychologist practice tasks](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/43-psychologist-assessment-reviews.md) retain separate exact-version draft reviews while their practice forms stay inactive, without client answers or scores. Patient-result release/revocation and administrator rights/activation remain separate workflows.
 
 ---
 

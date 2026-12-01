@@ -94,6 +94,7 @@
 - [Company Administrator Assessment Drafts](Short-Deck-Library#company-administrator-assessment-drafts)
 - [Company Administrator Assessment Rights](Short-Deck-Library#company-administrator-assessment-rights)
 - [Psychiatrist Assessment Draft Reviews](Short-Deck-Library#psychiatrist-assessment-draft-reviews)
+- [Psychologist Assessment Draft Reviews](Short-Deck-Library#psychologist-assessment-draft-reviews)
 - [Professional Note Decks](Short-Deck-Library#assigned-appointment-notes)
 - [Specialty Prerequisite Decks](Short-Deck-Library#specialty-prerequisites)
 - [Nutrition Chart Draft Decks](Short-Deck-Library#nutrition-chart-drafts)
