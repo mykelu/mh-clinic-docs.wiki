@@ -8,6 +8,7 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 2 December 2026
 
+- The [Report Studio download guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/06-reporting-and-analytics-guide.md#checked-report-studio-downloads) cover CSV, Excel, PDF and PowerPoint output from the saved preview.
 - The [institutional workplan report guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/06-reporting-and-analytics-guide.md#checked-institutional-workplan-reports) show authorized scope, report periods and the small-cohort privacy outcome.
 - The [operations reports and Report Studio guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/06-reporting-and-analytics-guide.md#checked-operations-reports-and-report-studio) cover scoped report runs, recipe saves and preview states.
 - The [Company administrator reporting guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/06-reporting-and-analytics-guide.md#checked-company-administrator-report-workflows) cover report scope, loading results and correcting default month filters.
