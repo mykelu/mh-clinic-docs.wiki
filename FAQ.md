@@ -505,6 +505,10 @@ The [checked cancellation-policy tasks](https://github.com/mykelu/mh-clinic-docs
 
 The [cancellation-policy guide](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/32-company-cancellation-policies.md) distinguishes policy-editor scope from the separate company-wide financial queues. This batch uses empty queues; populated case filtering is not demonstrated.
 
+## Does failed refund follow-up discard the original evidence?
+
+The [checked cancellation-case tasks](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/33-company-cancellation-cases.md) retain the original external reference, date/time and amount through failed follow-up, resume and reconciliation. The app records fictional manual evidence rather than transferring money; an explicit verified-zero review is separate from missing receipt records.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →

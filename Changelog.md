@@ -8,6 +8,8 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 1 December 2026
 
+- Added twelve Company administrator cancellation-case tasks covering decisions, positive/explicit-zero external-total funding and retained manual tracking through failed follow-up, resume, reconciliation and closure. All evidence is synthetic; no actual money transfer is demonstrated.
+
 - Added seven Company administrator cancellation-policy tasks: empty read, unsent removal, brand recommendation saves, service inheritance, separate override and clearing rules with retained policy/history. Case decisions, funding and external actions remain separate.
 
 - Added six Company administrator booking-policy tasks: defaults, field/relationship validation, retained review drafts and separate reviewed window/currency saves. Actual appointment and financial outcomes remain separate.

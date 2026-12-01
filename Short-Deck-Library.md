@@ -466,6 +466,12 @@ Seven Company administrator cancellation-policy guides check empty reads, unsent
 
 Use [Company Administrator Cancellation Policies](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/32-company-cancellation-policies.md) for the seven tasks and exact limits.
 
+## Company administrator cancellation financial cases
+
+Twelve Company administrator cancellation-case guides cover pending reads, an unsent draft, no-refund/refund decisions, positive and explicit-zero funding, retained external evidence, failed follow-up, resume, reconciliation, zero-action closure and read-only filters/refresh. All evidence is synthetic manual tracking; actual bank/provider settlement or money transfer is not demonstrated.
+
+Use [Company Administrator Cancellation Financial Cases](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/33-company-cancellation-cases.md) for all twelve tasks and exact limits.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →

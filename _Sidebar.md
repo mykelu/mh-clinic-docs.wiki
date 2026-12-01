@@ -84,6 +84,7 @@
 - [Company Administrator Location Equipment](Short-Deck-Library#company-administrator-location-equipment)
 - [Company Administrator Booking Policies](Short-Deck-Library#company-administrator-booking-policies)
 - [Company Administrator Cancellation Policies](Short-Deck-Library#company-administrator-cancellation-policies)
+- [Company Administrator Cancellation Financial Cases](Short-Deck-Library#company-administrator-cancellation-financial-cases)
 - [Professional Note Decks](Short-Deck-Library#assigned-appointment-notes)
 - [Specialty Prerequisite Decks](Short-Deck-Library#specialty-prerequisites)
 - [Nutrition Chart Draft Decks](Short-Deck-Library#nutrition-chart-drafts)
