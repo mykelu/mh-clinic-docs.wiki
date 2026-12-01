@@ -82,6 +82,7 @@
 - [Company Administrator Brand Locations](Short-Deck-Library#company-administrator-brand-locations)
 - [Company Administrator Location Rooms](Short-Deck-Library#company-administrator-location-rooms)
 - [Company Administrator Location Equipment](Short-Deck-Library#company-administrator-location-equipment)
+- [Company Administrator Booking Policies](Short-Deck-Library#company-administrator-booking-policies)
 - [Professional Note Decks](Short-Deck-Library#assigned-appointment-notes)
 - [Specialty Prerequisite Decks](Short-Deck-Library#specialty-prerequisites)
 - [Nutrition Chart Draft Decks](Short-Deck-Library#nutrition-chart-drafts)

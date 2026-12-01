@@ -454,6 +454,12 @@ Six Company administrator equipment guides check an empty catalog, unsent Cancel
 
 Use [Company Administrator Location Equipment](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/30-company-equipment.md) for the six tasks and exact limits.
 
+## Company administrator booking policies
+
+Six Company administrator booking-policy guides distinguish default reads, invalid horizon and cross-field drafts, retained edits after review, reviewed window saves and a separate policy-currency save. Actual booking, cancellation and financial outcomes remain separate.
+
+Use [Company Administrator Booking Policies](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/31-company-booking-policies.md) for the six tasks and exact limits.
+
 ---
 
 ← Previous: [Training and Labs](Training-and-Labs) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Features Overview](Features-Overview) →

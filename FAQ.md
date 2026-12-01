@@ -493,6 +493,10 @@ The [checked room guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/per
 
 The [checked equipment tasks](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/30-company-equipment.md) separately remove the current optional tag and later deactivate unused equipment, retaining its saved definition and history. Fictional labels do not verify actual inventory or appointment reservations.
 
+## Does Keep editing save or discard booking-policy changes?
+
+The [checked review-return task](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/31-company-booking-policies.md) closes review while retaining unsent windows. Saving requires a separate explicit confirmation; appointment and financial outcomes are not demonstrated by configuration alone.
+
 ---
 
 ← Previous: [Getting Started](Getting-Started) · [Home](Home) · [Getting Started](Getting-Started) · [FAQ](FAQ) · Next: [Glossary](Glossary) →
