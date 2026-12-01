@@ -722,6 +722,8 @@ The [care pathway lifecycle guides](https://github.com/mykelu/mh-clinic-docs/blo
 
 The [sponsor program and paid equivalent guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/11-configurations-and-reference.md#checked-sponsor-program-and-paid-equivalent) cover saved terms, matching and the unmatched result.
 
+The [session note draft guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-starting-and-revising-session-note-drafts) show where six professional roles start a new draft, edit it and check the revised version.
+
 ## Process and capture findings
 
 Use the [findings register](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md) for observed flow concerns, missing evidence, suggested engineering/solutions follow-up and current status. Its observation ledger covers every checked deck; pending candidates remain unverified.
