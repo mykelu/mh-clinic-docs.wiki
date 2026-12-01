@@ -716,6 +716,8 @@ The [intake type guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/pers
 
 The [R21 reportable and suppressed results](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/06-reporting-and-analytics-guide.md#checked-r21-reportable-and-suppressed-results) show a synthetic reintegration count with four suppressed hardship milestone counts.
 
+The [Clinical history disclosure guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-disclosure-and-participation-from-clinical-history) show the embedded entry, concern and participation outcomes across six roles.
+
 ## Process and capture findings
 
 Use the [findings register](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md) for observed flow concerns, missing evidence, suggested engineering/solutions follow-up and current status. Its observation ledger covers every checked deck; pending candidates remain unverified.
