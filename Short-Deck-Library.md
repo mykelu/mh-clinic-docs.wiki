@@ -660,6 +660,8 @@ The [sponsored encounter guides](https://github.com/mykelu/mh-clinic-docs/blob/d
 
 The [Lifestyle medicine schedule and encounter comparison](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-lifestyle-schedule-and-encounter-lookup) shows an upcoming confirmed visit, the empty review queue and the direct-link message.
 
+The [guided MSE narrative guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-guided-mse-narrative-review) show review and clear for three eligible roles and the preview-only message for Coach and Counselor.
+
 ## Process and capture findings
 
 Use the [findings register](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md) for observed flow concerns, missing evidence, suggested engineering/solutions follow-up and current status. Its observation ledger covers every checked deck; pending candidates remain unverified.
