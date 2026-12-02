@@ -758,6 +758,8 @@ The [IHC Today and walk-in desk guides](https://github.com/mykelu/mh-clinic-docs
 
 The [institutional session note guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/05-ihc-and-case-management.md#checked-institutional-session-note-drafts) show the assigned counselor’s draft saves, SOAP and 5Ps switching, and ethics fields.
 
+The [specialty assessment review guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/04-assessments-and-specialty-tracks.md#checked-specialty-assessment-draft-availability) show the checked review workspace and where draft approval controls are absent.
+
 ## Process and capture findings
 
 Use the [findings register](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md) for observed flow concerns, missing evidence, suggested engineering/solutions follow-up and current status. Its observation ledger covers every checked deck; pending candidates remain unverified.
