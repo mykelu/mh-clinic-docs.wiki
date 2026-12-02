@@ -784,6 +784,8 @@ The [coordinator workspace guides](https://github.com/mykelu/mh-clinic-docs/blob
 
 The [linked adult booking guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/09-client-patient-and-guardian.md#checked-booking-decisions-in-the-linked-adult-portal) show how to decline the booking conditions and check availability again. The [linked adult resource guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/09-client-patient-and-guardian.md#checked-resources-in-the-linked-adult-portal) show the checked empty and initial states.
 
+The [adult service catalog guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/09-client-patient-and-guardian.md#checked-service-catalog-and-available-times) cover the service handoff and the empty catalog. The [clinical administrator guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/01-company-and-branch-administrator.md#checked-clinical-administration-and-consult-reasons) show the checked tasks and role boundaries.
+
 ## Process and capture findings
 
 Use the [findings register](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md) for observed flow concerns, missing evidence, suggested engineering/solutions follow-up and current status. Its observation ledger covers every checked deck; pending candidates remain unverified.
