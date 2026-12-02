@@ -780,6 +780,8 @@ The [specialty group chart guides](https://github.com/mykelu/mh-clinic-docs/blob
 
 The [institutional couples appointment guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/05-ihc-and-case-management.md#checked-institutional-couples-chart-and-roster) show the roster, chart prerequisites and individual addenda.
 
+The [coordinator workspace guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/02-front-desk-coordinator.md#checked-coordinator-workspaces-and-reference-limits) show the available pages and checked access limits. The [waitlist guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/02-scheduling-and-hmo-operations.md#checked-waitlist-preferences-offers-and-confirmation) show the separate offer, request and confirmation steps.
+
 ## Process and capture findings
 
 Use the [findings register](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md) for observed flow concerns, missing evidence, suggested engineering/solutions follow-up and current status. Its observation ledger covers every checked deck; pending candidates remain unverified.
