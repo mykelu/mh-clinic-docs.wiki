@@ -814,6 +814,8 @@ The controlled prescription guides compare the checked access messages, recordin
 
 The clinical tracking guides show the appointment save result for six roles. The prescription review guides show the requirement in Clinical history for five roles. [Appointment tracking guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-appointment-safety-tracking) · [Findings F-251 through F-253](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md#f-251).
 
+The client and visitor guides show sponsor benefit results, recorded check-ins, the unlinked guardian view and the separate public brand directory. [Client, guardian and visitor guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/09-client-patient-and-guardian.md#checked-sponsor-benefits-and-guardian-portal-access) · [Findings F-254 through F-261](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md#f-254).
+
 ## Process and capture findings
 
 Use the [findings register](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md) for observed flow concerns, missing evidence, suggested engineering/solutions follow-up and current status. Its observation ledger covers every checked deck; pending candidates remain unverified.
