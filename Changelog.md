@@ -8,6 +8,7 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 2 December 2026
 
+- Corrected the cover agendas in 727 printable PDFs and verified the five walkthrough pages in each replacement. [Visual Guide Review](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/DECK_REVIEW.md#2-findings-and-actions).
 - Recorded documentation findings, completed fixes and remaining release checks. [Elephant-Goldfish review](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/DECK_REVIEW.md).
 - Updated the application and role starting points, corrected the current coverage and observation counts, and clarified guardian, video, risk triage and helpline access guidance. [Role guides](Role-Guides) · [FAQ](FAQ) · [Short Deck Library](Short-Deck-Library).
 - The [appointment preparation guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/05-ihc-and-case-management.md#checked-preparation-for-an-institutional-appointment) show the client controls and counselor readback. The [guardian access guide](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/09-client-patient-and-guardian.md#checked-guardian-enrollment-and-portal-access) shows the portal after staff review.
