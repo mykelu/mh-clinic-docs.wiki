@@ -2,7 +2,7 @@
 
 > **Navigation:** [Home](Home) · [Getting Started](Getting-Started) · [Role Guides](Role-Guides) · [FAQ](FAQ) · [Glossary](Glossary)
 >
-> **Doc ID:** `MHD-WIK-03` · **Type:** How-to guide · **Audience:** Everyone · **Revised:** 25 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-WIK-03` · **Type:** How-to guide · **Audience:** Everyone · **Revised:** 2 December 2026 · All examples use synthetic data.
 
 Pick your role. Each page is a one-screen summary; the linked persona guide in the repository has the full workflows.
 
@@ -19,7 +19,11 @@ Pick your role. Each page is a one-screen summary; the linked persona guide in t
 | [Client, Patient & Guardian](Patient-and-Guardian-Guide) | You book and prepare for visits, join telehealth, complete assessments, download documents and use self-help resources. |
 | [Corporate Sponsor & HR Viewer](Corporate-Sponsor-Guide) | You represent an employer or program sponsor and monitor utilisation and anonymised well-being trends. |
 
-Helpline responders use the [Case Manager & Safety Responder](Case-Manager-and-Safety-Responder-Guide) guide. Answers to common problems by role are in the [FAQ](FAQ).
+For standalone Accounting, use the role shown for the selected book. [Opening journal roles and actions](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/08-accounting-invoicing-and-payouts.md#isolated-role-opening-journal-and-register-paths).
+
+For standalone CRM, use the role shown in the selected workspace. [CRM workspace and contact guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/09-crm-inquiries-and-outreach.md).
+
+The two repository links open the current draft release. Helpline responders use the [Case Manager & Safety Responder](Case-Manager-and-Safety-Responder-Guide) guide. Answers to common problems by role are in the [FAQ](FAQ).
 
 ---
 

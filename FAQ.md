@@ -26,11 +26,11 @@ No. Saved checks describe the selected historical close; a later reopening and c
 **Does statutory module acceptance release an edition or file it externally?**
 No. The fictional example remains **Acceptance recorded · awaiting release**. The [Short Deck Library](Short-Deck-Library) separates independent review, current-designation signoff and acceptance from release or filing.
 
-**Are all planned guides finished?**
-No. The library shows pending content review and screenshot gaps separately from checked exports. A preview or unavailable screen does not demonstrate a live clinical service.
+**Are all guides in the current plan finished?**
+Yes. The current Clinic, Accounting and CRM plan has 1,968 checked paths. Open the [Short Deck Library](Short-Deck-Library) for the guide formats and its checked outcomes.
 
 **I signed in but see "no access". What now?**
-Signing in proves who you are; it does not grant access. Ask your administrator to assign your role for the right company and brand.
+Ask the administrator for the application you use to confirm your account’s scope and role. Check the selected company and brand in Clinic, your selected book in Accounting, or your workspace in CRM.
 
 **My MFA code is rejected.**
 Check that your phone's clock is set automatically, then use the newest code. If you lost your device, contact your administrator; do not share codes with anyone. See [Manual 01](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/01-getting-started-and-mfa.md).
@@ -47,13 +47,13 @@ No. Every example is synthetic.
 Use the brand link your clinic gave you, `/client-access/[brand]`. Each brand has its own page.
 
 **How do I join a video visit?**
-Open your appointment in the portal, complete the **Prepare** step, then join from `/telehealth/[appointmentId]` a few minutes early. Test your camera and microphone first.
+Follow the visit instructions from your clinic. The native telehealth route showed an unavailable notice in the checked January 2027 pilot. Contact the clinic to confirm how to attend. [Check the pilot notice](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/decks/persona-features/0023-adult-client-not-available-in-the-january-2027-pilot.md).
 
 **Where are my prescription and certificate?**
 In your portal's documents. Certificates carry a QR code anyone can check without seeing clinical details.
 
 **Can I manage my child's appointments?**
-Yes, once the clinic has verified you as the linked guardian.
+Ask the clinic to verify your authority and explain the supported process for the child. A staff-reviewed guardian case and the child’s portal access are separate. See the [Client, Patient and Guardian Guide](Patient-and-Guardian-Guide).
 
 **Who do I contact about my personal data?**
 The Data Protection Officer: see [Security and Privacy](Security-and-Privacy).
@@ -103,7 +103,7 @@ That cell has fewer than 5 people and is suppressed to protect privacy.
 ## Case manager
 
 **A high-risk client missed their appointment.**
-Start outreach from `/staff/risk-triage` and log every attempt (phone, SMS, portal) so the time stamps are recorded. See the [Case Manager guide](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/07-case-manager-and-safety-responder.md).
+Follow your clinic’s missed-appointment and outreach procedure. If your role has the active triage designation, sign in with the required verification and check the worklist for the designated brand. See the [Case Manager and Safety Responder Guide](Case-Manager-and-Safety-Responder-Guide).
 
 **How do I bring in other disciplines?**
 Open or update a case episode at `/case-manager/episodes` and add the referral.
@@ -603,7 +603,7 @@ The preview reads the saved targets for the selected brand and year. Close it to
 
 ## Where can engineering see confusing flows and missing variations?
 
-Use the [process findings register](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md) for observations, evidence, suggested actions and resolution status. Its linked ledger preserves all 1,020 checked decks’ process notes, while the coverage tracker keeps unverified candidates separate from confirmed defects.
+Use the [process findings register](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md) for observations, evidence, suggested actions and resolution status. Its linked observation ledger records one process note for each of the 1,968 checked guides in the current plan. The coverage tracker records task and export status.
 
 ## Does Review plan save a membership or grant benefits?
 
