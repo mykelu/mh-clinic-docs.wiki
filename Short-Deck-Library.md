@@ -6,6 +6,8 @@
 
 The checked guides below are on the current draft release branch. Use the [short deck library](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/decks/04-persona-feature-library.md) when you want one persona, one task and one outcome. Exported guides have Markdown, a browser presentation, a printable PDF and an editable PowerPoint file.
 
+For the library findings and release checks, open the [Elephant-Goldfish review](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/DECK_REVIEW.md).
+
 ## Find your guide
 
 1. Open the [library and format links](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/decks/04-persona-feature-library.md).
