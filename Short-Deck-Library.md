@@ -752,6 +752,8 @@ The [Counselor and Coach certificate guides](https://github.com/mykelu/mh-clinic
 
 The [Company administrator setup guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/11-configurations-and-reference.md#checked-company-administrator-setup-and-access) show where to find configuration screens and describe the separate training and preview access requirements.
 
+The [institutional calendar import guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/05-ihc-and-case-management.md#checked-institutional-calendar-import) show how to preview, correct a reference, review unresolved events and apply exact appointment matches.
+
 ## Process and capture findings
 
 Use the [findings register](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md) for observed flow concerns, missing evidence, suggested engineering/solutions follow-up and current status. Its observation ledger covers every checked deck; pending candidates remain unverified.

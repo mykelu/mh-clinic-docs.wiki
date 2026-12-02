@@ -8,6 +8,7 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 2 December 2026
 
+- The [institutional calendar import guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/05-ihc-and-case-management.md#checked-institutional-calendar-import) show how to preview, correct a reference, review unresolved events and apply exact appointment matches.
 - The [Company administrator setup guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/11-configurations-and-reference.md#checked-company-administrator-setup-and-access) show where to find configuration screens and describe the separate training and preview access requirements.
 - The [Counselor and Coach certificate guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-counselor-and-coach-appointment-certificate-paths) show when the appointment draft is available and where signing asks for MFA enrollment.
 - The [independent certificate issuance guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-independent-certificate-issuance-and-verification) show how Psychologist and Psychiatrist accounts issued a certificate and published a verification link after adult client permission.
