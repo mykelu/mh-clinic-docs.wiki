@@ -806,6 +806,8 @@ The referral guides show the author’s print entry and the client’s separate 
 
 The checked couples guides show the served and verified-signature prerequisites and the separate individual-chart result. [Couples charts and addenda](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/05-counselor-and-ihc-specialist.md#checked-couples-chart-signature-and-addenda) · [Findings F-240 through F-241](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md#f-240).
 
+The institutional counselor guides show the visit snapshot, intake PDF status and protected code workflow. [Institutional counselor guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/05-counselor-and-ihc-specialist.md#checked-institutional-profile-intake-pdf-and-client-code) · [Findings F-242 through F-244](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md#f-242).
+
 ## Process and capture findings
 
 Use the [findings register](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md) for observed flow concerns, missing evidence, suggested engineering/solutions follow-up and current status. Its observation ledger covers every checked deck; pending candidates remain unverified.
