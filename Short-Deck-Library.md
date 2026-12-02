@@ -818,6 +818,8 @@ The client and visitor guides show sponsor benefit results, recorded check-ins, 
 
 The latest guides cover signed issuer decisions and prescription encoding support, clinical follow-up reviewers, and unsigned coordinator drafts. [Company administrator guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/01-company-and-branch-administrator.md#checked-issuer-and-clinical-administration) · [Coordinator guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/02-front-desk-coordinator.md#checked-unsigned-prescription-drafts) · [Findings F-262 through F-265](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md#f-262).
 
+The administrator guides show brand setup publication, booking diagnostics and clinical completion correction, and reviewed contract previews, including Learning Hub visibility. [Company administrator guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/01-company-and-branch-administrator.md#checked-brand-publication-configuration-and-previews) · [Findings F-266 through F-270](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md#f-266).
+
 ## Process and capture findings
 
 Use the [findings register](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md) for observed flow concerns, missing evidence, suggested engineering/solutions follow-up and current status. Its observation ledger covers every checked deck; pending candidates remain unverified.
