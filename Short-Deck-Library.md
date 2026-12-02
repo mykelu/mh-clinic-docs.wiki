@@ -772,6 +772,8 @@ The [adult appointment intake guides](https://github.com/mykelu/mh-clinic-docs/b
 
 The [appointment preparation guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/05-ihc-and-case-management.md#checked-preparation-for-an-institutional-appointment) show the client controls and counselor readback. The [guardian access guide](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/09-client-patient-and-guardian.md#checked-guardian-enrollment-and-portal-access) shows the portal after staff review.
 
+The [guardian feature guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/09-client-patient-and-guardian.md#checked-access-to-specific-features-in-the-guardian-portal) show what a guardian sees and how to ask the clinic for help. The [administrator guide](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/11-configurations-and-reference.md#checked-guardian-role-in-administration) shows the Staff-assisted status.
+
 ## Process and capture findings
 
 Use the [findings register](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md) for observed flow concerns, missing evidence, suggested engineering/solutions follow-up and current status. Its observation ledger covers every checked deck; pending candidates remain unverified.
