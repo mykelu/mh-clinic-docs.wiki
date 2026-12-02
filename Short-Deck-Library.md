@@ -748,6 +748,8 @@ The [certificate verification access guides](https://github.com/mykelu/mh-clinic
 
 The [independent certificate issuance guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-independent-certificate-issuance-and-verification) show how Psychologist and Psychiatrist accounts issued a certificate and published a verification link after adult client permission.
 
+The [Counselor and Coach certificate guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-counselor-and-coach-appointment-certificate-paths) show when the appointment draft is available and where signing asks for MFA enrollment.
+
 ## Process and capture findings
 
 Use the [findings register](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md) for observed flow concerns, missing evidence, suggested engineering/solutions follow-up and current status. Its observation ledger covers every checked deck; pending candidates remain unverified.
