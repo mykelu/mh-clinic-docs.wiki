@@ -740,6 +740,8 @@ The [certificate link expiry guides](https://github.com/mykelu/mh-clinic-docs/bl
 
 The [prescription review and medication status section](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-prescription-review-and-medication-status) explains the signing requirement.
 
+The [issued prescription access guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-issued-prescription-and-medication-reconciliation-access) show the separate print and reconciliation checks for each role.
+
 ## Process and capture findings
 
 Use the [findings register](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md) for observed flow concerns, missing evidence, suggested engineering/solutions follow-up and current status. Its observation ledger covers every checked deck; pending candidates remain unverified.
