@@ -8,6 +8,7 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 2 December 2026
 
+- The [certificate link expiry guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-certificate-link-expiry-and-unrecognized-links) show the outcomes of expired and unrecognized links.
 - The [certificate verification guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-certificate-verification-permission-and-link-status) show the issuer, adult client and external verifier steps.
 - The [certificate verification findings](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md#f-137) include the withdrawal labels and the request form fields.
 - The [signed appointment workflows](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-signed-monitoring-and-lifestyle-plans) show saved monitoring observations, external-form scores and shared lifestyle revisions.
