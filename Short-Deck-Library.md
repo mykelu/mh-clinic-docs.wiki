@@ -830,6 +830,8 @@ The latest checked guides cover published sponsor reports, scoped Clinic returns
 
 The latest checked guides cover brand-scoped client and group booking, institutional assessment access, HMO pricing and prepaid fee retries. [Coordinator booking guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/02-front-desk-coordinator.md#checked-client-and-participant-saves) · [Findings F-289 through F-294](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md#f-289).
 
+The latest checked guides cover guardian appointment handoffs, institutional counselor workflows, assessment ownership, safety designations and public verification. [Guardian handoff guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/09-client-patient-and-guardian.md#checked-guardian-appointment-and-verification-handoffs) · [Findings F-295 through F-303](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md#f-295).
+
 ## Process and capture findings
 
 Use the [findings register](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md) for observed flow concerns, missing evidence, suggested engineering/solutions follow-up and current status. Its observation ledger covers every checked deck; pending candidates remain unverified.
