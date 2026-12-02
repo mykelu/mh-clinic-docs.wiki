@@ -732,6 +732,8 @@ The [Clinical history document draft and MSE guides](https://github.com/mykelu/m
 
 The [signed appointment workflows](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-signed-monitoring-and-lifestyle-plans) show saved monitoring observations, external-form scores and shared lifestyle revisions.
 
+The [certificate verification findings](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md#f-137) include the withdrawal labels and the request form fields.
+
 ## Process and capture findings
 
 Use the [findings register](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md) for observed flow concerns, missing evidence, suggested engineering/solutions follow-up and current status. Its observation ledger covers every checked deck; pending candidates remain unverified.
