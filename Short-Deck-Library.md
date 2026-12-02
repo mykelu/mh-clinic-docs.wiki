@@ -782,6 +782,8 @@ The [institutional couples appointment guides](https://github.com/mykelu/mh-clin
 
 The [coordinator workspace guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/02-front-desk-coordinator.md#checked-coordinator-workspaces-and-reference-limits) show the available pages and checked access limits. The [waitlist guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/02-scheduling-and-hmo-operations.md#checked-waitlist-preferences-offers-and-confirmation) show the separate offer, request and confirmation steps.
 
+The [linked adult booking guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/09-client-patient-and-guardian.md#checked-booking-decisions-in-the-linked-adult-portal) show how to decline the booking conditions and check availability again. The [linked adult resource guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/09-client-patient-and-guardian.md#checked-resources-in-the-linked-adult-portal) show the checked empty and initial states.
+
 ## Process and capture findings
 
 Use the [findings register](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md) for observed flow concerns, missing evidence, suggested engineering/solutions follow-up and current status. Its observation ledger covers every checked deck; pending candidates remain unverified.
