@@ -810,6 +810,8 @@ The institutional counselor guides show the visit snapshot, intake PDF status an
 
 The certificate guides show successful issue and verification flows for the counselor and institutional counselor and the coach’s signing refusal on the checked draft. [Counselor and coach guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/05-counselor-and-ihc-specialist.md#checked-counselor-and-coach-certificate-outcomes) · [Findings F-245 and F-246](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md#f-245).
 
+The controlled prescription guides compare the checked access messages, recording authority and retained history after a pause. [Controlled prescription authority guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/03-psychiatrist-and-prescriber.md#checked-controlled-prescription-authority-and-external-records) · [Findings F-247 through F-250](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md#f-247).
+
 ## Process and capture findings
 
 Use the [findings register](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md) for observed flow concerns, missing evidence, suggested engineering/solutions follow-up and current status. Its observation ledger covers every checked deck; pending candidates remain unverified.
