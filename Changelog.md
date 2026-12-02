@@ -8,6 +8,7 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 2 December 2026
 
+- The [signed appointment workflows](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-signed-monitoring-and-lifestyle-plans) show saved monitoring observations, external-form scores and shared lifestyle revisions.
 - The [Clinical history document draft and MSE guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-unsigned-document-drafts-and-mse-entry) show saved unsigned drafts and where to find the visit’s MSE entry.
 - The [appointment signing guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-appointment-signing-without-recent-mfa) show the blocked signing messages and unchanged records after reload.
 - The [sponsor period and fallback guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/11-configurations-and-reference.md#checked-sponsor-periods-and-exhausted-balance-settings) show four settings retained after reopening the program.
