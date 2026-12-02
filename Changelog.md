@@ -8,6 +8,7 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 2 December 2026
 
+- The [sponsored specialty chart guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-specialty-charts-for-confirmed-sponsored-visits) show the correct chart entry for each checked specialty.
 - The [assessment portability guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/04-assessments-and-specialty-tracks.md#checked-portability-controls-for-reviewed-assessments) show clinical history access in accounts without portability controls.
 - The [sponsored encounter guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-sponsored-encounter-actions) show the presenting concern and the separate staff benefit decision.
 - The [professional invitation guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/01-getting-started-and-mfa.md#checked-professional-invitations-and-brand-activation) show the invited-account entry, exact brand activation, and planned role details.

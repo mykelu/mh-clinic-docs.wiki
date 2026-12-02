@@ -766,6 +766,8 @@ The [sponsored encounter guides](https://github.com/mykelu/mh-clinic-docs/blob/d
 
 The [assessment portability guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/04-assessments-and-specialty-tracks.md#checked-portability-controls-for-reviewed-assessments) show clinical history access in accounts without portability controls.
 
+The [sponsored specialty chart guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-specialty-charts-for-confirmed-sponsored-visits) show the correct chart entry for each checked specialty.
+
 ## Process and capture findings
 
 Use the [findings register](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md) for observed flow concerns, missing evidence, suggested engineering/solutions follow-up and current status. Its observation ledger covers every checked deck; pending candidates remain unverified.
