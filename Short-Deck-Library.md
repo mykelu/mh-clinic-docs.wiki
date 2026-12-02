@@ -776,6 +776,8 @@ The [guardian feature guides](https://github.com/mykelu/mh-clinic-docs/blob/docs
 
 The [front desk guide](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/02-front-desk-coordinator.md#checked-guardian-enrollment-for-the-front-desk) covers the held-case handoff. The [reviewer guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/01-getting-started-and-mfa.md#checked-authority-linking-and-consent-for-a-guardian-case) show authority, linking and consent as separate steps.
 
+The [specialty group chart guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-specialty-group-chart-and-care-assignment-availability) show chart and ongoing care availability. The [Coach guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-couples-chart-signing-refusal) show the served prerequisite and signature refusal.
+
 ## Process and capture findings
 
 Use the [findings register](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md) for observed flow concerns, missing evidence, suggested engineering/solutions follow-up and current status. Its observation ledger covers every checked deck; pending candidates remain unverified.
