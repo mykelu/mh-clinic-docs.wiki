@@ -8,6 +8,7 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 2 December 2026
 
+- The [independent certificate issuance guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-independent-certificate-issuance-and-verification) show how Psychologist and Psychiatrist accounts issued a certificate and published a verification link after adult client permission.
 - The [certificate verification access guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-certificate-verification-access-for-assigned-professionals) show which assigned clinicians could open the issued print view and why verification goes through the issuer.
 - The [specialty prescription access guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-prescription-access-after-an-assigned-specialty-visit) show what four specialty roles could see after an assigned visit and how to ask the care team for help.
 - The [issued prescription access guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-issued-prescription-and-medication-reconciliation-access) show the separate print and reconciliation checks for each role.
