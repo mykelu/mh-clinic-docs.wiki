@@ -8,6 +8,7 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 2 December 2026
 
+- The [appointment preparation guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/05-ihc-and-case-management.md#checked-preparation-for-an-institutional-appointment) show the client controls and counselor readback. The [guardian access guide](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/09-client-patient-and-guardian.md#checked-guardian-enrollment-and-portal-access) shows the portal after staff review.
 - The [adult appointment intake guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/02-scheduling-and-hmo-operations.md#checked-appointment-intake-for-an-adult-client) show how the checked client found and submitted the assigned form.
 - The [sponsored specialty chart guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-specialty-charts-for-confirmed-sponsored-visits) show the correct chart entry for each checked specialty.
 - The [assessment portability guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/04-assessments-and-specialty-tracks.md#checked-portability-controls-for-reviewed-assessments) show clinical history access in accounts without portability controls.
