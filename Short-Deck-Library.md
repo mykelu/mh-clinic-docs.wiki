@@ -826,6 +826,8 @@ The latest checked guides cover institutional intake preparation, specialty repo
 
 The latest checked guides cover administrator previews, responder setup, anonymous event attendance, and specialty report access, and released evaluation reports. [Specialty guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/06-specialty-clinicians-neuro-rnd-cma.md#checked-specialty-access-to-assessment-score-changes) · [Findings F-279 through F-285](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md#f-279).
 
+The latest checked guides cover published sponsor reports, scoped Clinic returns, and specialty certificate availability. [Sponsor report viewer](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/66-sponsor-report-viewer.md#checked-published-sponsor-reports) · [Findings F-286 through F-288](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md#f-286).
+
 ## Process and capture findings
 
 Use the [findings register](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md) for observed flow concerns, missing evidence, suggested engineering/solutions follow-up and current status. Its observation ledger covers every checked deck; pending candidates remain unverified.
