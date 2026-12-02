@@ -8,6 +8,7 @@ Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](htt
 
 ## 2 December 2026
 
+- The [institutional session note guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/05-ihc-and-case-management.md#checked-institutional-session-note-drafts) show the assigned counselor’s draft saves, SOAP and 5Ps switching, and ethics fields.
 - The [IHC Today and walk-in desk guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/05-ihc-and-case-management.md#checked-ihc-today-and-walk-in-desk) show the assigned counselor’s calendar and the coordinator’s brand-scoped client search.
 - The [institutional calendar import guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/05-ihc-and-case-management.md#checked-institutional-calendar-import) show how to preview, correct a reference, review unresolved events and apply exact appointment matches.
 - The [Company administrator setup guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/11-configurations-and-reference.md#checked-company-administrator-setup-and-access) show where to find configuration screens and describe the separate training and preview access requirements.
