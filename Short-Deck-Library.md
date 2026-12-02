@@ -822,6 +822,8 @@ The administrator guides show brand setup publication, booking diagnostics and c
 
 The checked guides cover unlinked guardian appointment access and coordinator payment and care scope, plus clinic team invitation intent. [Guardian guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/09-client-patient-and-guardian.md#checked-direct-appointment-access-for-an-unlinked-guardian) · [Findings F-271 through F-273](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md#f-271).
 
+The latest checked guides cover institutional intake preparation, specialty reports, nutrition medication rule governance, and statutory sale evidence. [Specialty guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/06-specialty-clinicians-neuro-rnd-cma.md#checked-specialty-reports-and-nutrition-rule-scope) · [Findings F-274 through F-278](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md#f-274).
+
 ## Process and capture findings
 
 Use the [findings register](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md) for observed flow concerns, missing evidence, suggested engineering/solutions follow-up and current status. Its observation ledger covers every checked deck; pending candidates remain unverified.
