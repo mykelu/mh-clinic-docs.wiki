@@ -734,6 +734,8 @@ The [signed appointment workflows](https://github.com/mykelu/mh-clinic-docs/blob
 
 The [certificate verification findings](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md#f-137) include the withdrawal labels and the request form fields.
 
+The [certificate verification guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-certificate-verification-permission-and-link-status) show the issuer, adult client and external verifier steps.
+
 ## Process and capture findings
 
 Use the [findings register](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md) for observed flow concerns, missing evidence, suggested engineering/solutions follow-up and current status. Its observation ledger covers every checked deck; pending candidates remain unverified.
