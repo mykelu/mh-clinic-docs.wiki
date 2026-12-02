@@ -804,6 +804,8 @@ The checked guides show private supervision requests and separate feedback ackno
 
 The referral guides show the author’s print entry and the client’s separate decision and confirmation. [Clinician referral guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/04-psychologist-and-psychometrician.md#checked-referral-consent-and-print) · [Client sharing decisions](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/09-client-patient-and-guardian.md#checked-referral-sharing-decisions) · [Findings F-237 through F-239](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md#f-237).
 
+The checked couples guides show the served and verified-signature prerequisites and the separate individual-chart result. [Couples charts and addenda](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/05-counselor-and-ihc-specialist.md#checked-couples-chart-signature-and-addenda) · [Findings F-240 through F-241](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md#f-240).
+
 ## Process and capture findings
 
 Use the [findings register](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md) for observed flow concerns, missing evidence, suggested engineering/solutions follow-up and current status. Its observation ledger covers every checked deck; pending candidates remain unverified.
