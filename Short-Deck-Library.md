@@ -760,6 +760,8 @@ The [institutional session note guides](https://github.com/mykelu/mh-clinic-docs
 
 The [specialty assessment review guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/04-assessments-and-specialty-tracks.md#checked-specialty-assessment-draft-availability) show the checked review workspace and where draft approval controls are absent.
 
+The [professional invitation guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/01-getting-started-and-mfa.md#checked-professional-invitations-and-brand-activation) show the invited-account entry, exact brand activation, and planned role details.
+
 ## Process and capture findings
 
 Use the [findings register](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md) for observed flow concerns, missing evidence, suggested engineering/solutions follow-up and current status. Its observation ledger covers every checked deck; pending candidates remain unverified.
