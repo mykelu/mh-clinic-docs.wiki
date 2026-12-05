@@ -2,7 +2,7 @@
 
 > **Navigation:** [Home](Home) · [Getting Started](Getting-Started) · [Role Guides](Role-Guides) · [FAQ](FAQ) · [Glossary](Glossary)
 >
-> **Doc ID:** `MHD-WIK-10` · **Type:** How-to guide · **Audience:** The named role · **Revised:** 2 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-WIK-10` · **Type:** How-to guide · **Audience:** The named role · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 You coordinate high-acuity care, outreach after no-shows or discharge, safety-plan follow-ups, multidisciplinary referrals, and anonymous helpline escalations.
 
@@ -15,9 +15,9 @@ You coordinate high-acuity care, outreach after no-shows or discharge, safety-pl
 
 ## What you can see
 
-Use the case and workload tools assigned to your role. Risk contact and triage requires the current designation for the brand and a verified sign-in. An empty worklist describes that designation. [Check the designated worklist](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/07-case-manager-and-safety-responder.md#checked-risk-triage-designation).
+Use the case and workload tools assigned to your role. Risk contact and triage requires the current designation for the brand and a verified sign-in. An empty worklist describes that designation. [Check the designated worklist](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/07-case-manager-and-safety-responder.md#checked-risk-triage-designation).
 
-Ask the company administrator to confirm the operational helpline desk and approved responder account. The checked general coordinator and professional accounts saw an unavailable page. [Check the desk access example](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/07-case-manager-and-safety-responder.md#checked-helpline-desk-access).
+Ask the company administrator to confirm the operational helpline desk and approved responder account. The checked general coordinator and professional accounts saw an unavailable page. [Check the desk access example](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/07-case-manager-and-safety-responder.md#checked-helpline-desk-access).
 
 ## Your core tasks
 

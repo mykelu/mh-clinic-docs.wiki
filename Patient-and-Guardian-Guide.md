@@ -2,7 +2,7 @@
 
 > **Navigation:** [Home](Home) · [Getting Started](Getting-Started) · [Role Guides](Role-Guides) · [FAQ](FAQ) · [Glossary](Glossary)
 >
-> **Doc ID:** `MHD-WIK-12` · **Type:** How-to guide · **Audience:** The named role · **Revised:** 2 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-WIK-12` · **Type:** How-to guide · **Audience:** The named role · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 Use the clinic’s instructions to book and prepare for visits, complete assigned assessments, find available documents and use self-help resources.
 
@@ -18,7 +18,7 @@ Use the clinic’s instructions to book and prepare for visits, complete assigne
 
 Use the tools available for your own authorized account. If you act for a child, ask the clinic to verify your authority and explain how to book, provide consent or complete forms for the child.
 
-Clinic staff can link the reviewed guardian case to the child while the guardian account still has no separate portal access. If the child’s form is unavailable, contact the clinic for assisted access. The self-registration form is for adults. [Check the reviewed guardian example](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/decks/persona-features/1572-guardian-check-portal-access-after-guardian-authority-has-been-recorded.md).
+Clinic staff can link the reviewed guardian case to the child while the guardian account still has no separate portal access. If the child’s form is unavailable, contact the clinic for assisted access. The self-registration form is for adults. [Check the reviewed guardian example](https://github.com/mykelu/mh-clinic-docs/blob/main/decks/persona-features/1572-guardian-check-portal-access-after-guardian-authority-has-been-recorded.md).
 
 ## Your core tasks
 

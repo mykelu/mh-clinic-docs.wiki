@@ -2,7 +2,7 @@
 
 > **Navigation:** [Home](Home) · [Getting Started](Getting-Started) · [Role Guides](Role-Guides) · [FAQ](FAQ) · [Glossary](Glossary)
 >
-> **Doc ID:** `MHD-WIK-14` · **Type:** Reference · **Audience:** Everyone, grouped by role · **Revised:** 2 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-WIK-14` · **Type:** Reference · **Audience:** Everyone, grouped by role · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 Questions real users ask, grouped by role. Each answer is short and links to the full procedure. Jump to: [Everyone](#everyone) · [Patient and guardian](#patient-and-guardian) · [Front desk](#front-desk) · [Clinician](#clinician) · [Administrator](#administrator) · [Case manager](#case-manager) · [Corporate sponsor](#corporate-sponsor) · [Helpline](#helpline)
 
@@ -47,7 +47,7 @@ No. Every example is synthetic.
 Use the brand link your clinic gave you, `/client-access/[brand]`. Each brand has its own page.
 
 **How do I join a video visit?**
-Follow the visit instructions from your clinic. The native telehealth route showed an unavailable notice in the checked January 2027 pilot. Contact the clinic to confirm how to attend. [Check the pilot notice](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/decks/persona-features/0023-adult-client-not-available-in-the-january-2027-pilot.md).
+Follow the visit instructions from your clinic. The native telehealth route showed an unavailable notice in the checked January 2027 pilot. Contact the clinic to confirm how to attend. [Check the pilot notice](https://github.com/mykelu/mh-clinic-docs/blob/main/decks/persona-features/0023-adult-client-not-available-in-the-january-2027-pilot.md).
 
 **Where are my prescription and certificate?**
 In your portal's documents. Certificates carry a QR code anyone can check without seeing clinical details.
@@ -403,11 +403,11 @@ Yes. The [four authenticator guides](Short-Deck-Library#authenticator-setup-and-
 
 ## Why does my workspace show Coordinator when I am assigned as Case manager?
 
-The verified synthetic account displayed **Coordinator** in **Your workspace** and could open **Case episodes** for its assigned brand. [Case manager identity guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/01-getting-started-and-mfa.md#checked-case-manager-identity-paths) show the verification flow and where to check that access. Ask your administrator to confirm the case assignment if Case episodes is missing.
+The verified synthetic account displayed **Coordinator** in **Your workspace** and could open **Case episodes** for its assigned brand. [Case manager identity guides](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/01-getting-started-and-mfa.md#checked-case-manager-identity-paths) show the verification flow and where to check that access. Ask your administrator to confirm the case assignment if Case episodes is missing.
 
 ## Why did a staff authenticator link return me to My schedule?
 
-In the [checked Coach and Counselor examples](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/01-getting-started-and-mfa.md#checked-coach-and-counselor-identity-paths), the signed-in accounts had no pending authenticator requirement. The generic setup and verification links returned to **My schedule**. Follow the prompts for your own account, since additional duties or a pending identity check can change the flow.
+In the [checked Coach and Counselor examples](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/01-getting-started-and-mfa.md#checked-coach-and-counselor-identity-paths), the signed-in accounts had no pending authenticator requirement. The generic setup and verification links returned to **My schedule**. Follow the prompts for your own account, since additional duties or a pending identity check can change the flow.
 
 ## Does Verify MFA again create a passkey?
 
@@ -423,211 +423,211 @@ The [six oversight authentication guides](Short-Deck-Library#company-oversight-v
 
 ## Which guide covers company oversight client records?
 
-Use the [Company oversight viewer guide](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/12-company-oversight-viewer.md) for the checked read-only client reader, matching/empty filters, exact evidence and Next/Previous record pages. Overview filters reset on reload, the exact-evidence disclosure collapses, and the selected record-page offset remains; the fictional client/history stay unchanged.
+Use the [Company oversight viewer guide](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/12-company-oversight-viewer.md) for the checked read-only client reader, matching/empty filters, exact evidence and Next/Previous record pages. Overview filters reset on reload, the exact-evidence disclosure collapses, and the selected record-page offset remains; the fictional client/history stay unchanged.
 
 ## Can the platform reader edit a saved note by refreshing?
 
-The [checked platform-only examples](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/13-platform-administrator-clinical-review.md) retain the plain training note and its saved versions, with no editing or Request access workflow. **Reload notes** refreshes that saved view; a known empty client retains its no-notes message without creating a record or changing permissions.
+The [checked platform-only examples](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/13-platform-administrator-clinical-review.md) retain the plain training note and its saved versions, with no editing or Request access workflow. **Reload notes** refreshes that saved view; a known empty client retains its no-notes message without creating a record or changing permissions.
 
 ## Why are grant and reactivation unavailable in the checked company-access example?
 
-The [checked company-access tasks](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/14-platform-company-administrator-access.md) show an empty recipient picker, so **Grant access** stays disabled even with a reason filled. Only the reasoned native revocation of a prepared fictional company grant and its actual recent **revoked** event are demonstrated. No grant/reactivation success or onboarding remedy is claimed; the company picker does not filter recent history.
+The [checked company-access tasks](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/14-platform-company-administrator-access.md) show an empty recipient picker, so **Grant access** stays disabled even with a reason filled. Only the reasoned native revocation of a prepared fictional company grant and its actual recent **revoked** event are demonstrated. No grant/reactivation success or onboarding remedy is claimed; the company picker does not filter recent history.
 
 ## Does every HMO account have the staff authenticator check?
 
-The [checked HMO-only identity](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/01-getting-started-and-mfa.md#checked-hmo-only-password-and-passkey-access) uses its actual **Sign out and verify again** action and a fresh password session. It has no required authenticator enrollment or MFA receipt. Accounts with additional roles can differ. Virtual passkey registration, sign-in and removal are checked separately; real-device prompts and recovery are not pictured.
+The [checked HMO-only identity](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/01-getting-started-and-mfa.md#checked-hmo-only-password-and-passkey-access) uses its actual **Sign out and verify again** action and a fresh password session. It has no required authenticator enrollment or MFA receipt. Accounts with additional roles can differ. Virtual passkey registration, sign-in and removal are checked separately; real-device prompts and recovery are not pictured.
 
 ## Does signing in as Branch administrator grant company-wide or clinical access?
 
-The [checked account](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/15-branch-administrator-authentication.md) retains its one explicit branch grant through its six authentication tasks. It has no company-wide administrator or clinical role; configuration saves and delegation remain separate workflows.
+The [checked account](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/15-branch-administrator-authentication.md) retains its one explicit branch grant through its six authentication tasks. It has no company-wide administrator or clinical role; configuration saves and delegation remain separate workflows.
 
 ## Is a reviewed branch draft already saved?
 
-The [checked branch tasks](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/16-branch-configuration.md) show that **Back to draft** retains unsent fields without a save request; confirmed discard/reload keeps the original profile. The separate profile/policy save guides use **Confirm reviewed save**, the verified-receipt notice and reopened retained values after reload. Booking/cancellation outcomes and uncertain-save recovery remain separate tasks.
+The [checked branch tasks](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/16-branch-configuration.md) show that **Back to draft** retains unsent fields without a save request; confirmed discard/reload keeps the original profile. The separate profile/policy save guides use **Confirm reviewed save**, the verified-receipt notice and reopened retained values after reload. Booking/cancellation outcomes and uncertain-save recovery remain separate tasks.
 
 ## Does a zero service override inherit the branch rule?
 
-The [checked service edit](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/17-branch-services.md) retains an explicit zero-hour override; blank inherits the branch rule. Its separate archived-service example stays listed after reload, while existing appointments remain unchanged. No new booking, cancellation outcome or reactivation is demonstrated.
+The [checked service edit](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/17-branch-services.md) retains an explicit zero-hour override; blank inherits the branch rule. Its separate archived-service example stays listed after reload, while existing appointments remain unchanged. No new booking, cancellation outcome or reactivation is demonstrated.
 
 ## Does the location time-zone example reschedule appointments?
 
-The [checked location edit](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/18-branch-locations.md) retains its revised name and UTC after reload, while existing appointment rows, availability rules and calendar blocks stay unchanged. Its synthetic location has no linked appointments, and the existing Online definition stays separate. Linked-record behavior and actual bookings need separate checks.
+The [checked location edit](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/18-branch-locations.md) retains its revised name and UTC after reload, while existing appointment rows, availability rules and calendar blocks stay unchanged. Its synthetic location has no linked appointments, and the existing Online definition stays separate. Linked-record behavior and actual bookings need separate checks.
 
 ## Is a saved consent draft already published or accepted?
 
-The [checked consent tasks](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/19-branch-consent.md) keep a saved draft unpublished until a separate explicit publication. Publication retains the fictional version/content but does not prove client delivery or acceptance; existing decisions stay unchanged. Real wording needs the clinic’s responsible review, including a lawyer or Data Protection Officer (DPO) for legal/privacy requirements.
+The [checked consent tasks](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/19-branch-consent.md) keep a saved draft unpublished until a separate explicit publication. Publication retains the fictional version/content but does not prove client delivery or acceptance; existing decisions stay unchanged. Real wording needs the clinic’s responsible review, including a lawyer or Data Protection Officer (DPO) for legal/privacy requirements.
 
 ## Does selecting an Intake question create a client answer?
 
-The [checked Intake definition](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/20-branch-intake.md) selects one optional question and retains it through draft save and publication. Its administrative preview answer stays empty and disabled, while existing client answers stay unchanged. After a full page reload, reselect Intake before checking its definition.
+The [checked Intake definition](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/20-branch-intake.md) selects one optional question and retains it through draft save and publication. Its administrative preview answer stays empty and disabled, while existing client answers stay unchanged. After a full page reload, reselect Intake before checking its definition.
 
 ## Does retiring a consult reason remove its existing notes?
 
-The [checked Branch catalog retirement](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/21-branch-consult-reasons.md) keeps the definition listed as Retired while its note/version tables remain empty; populated historical notes are not exercised. Save reason submits directly; actual clinician selection and uncertain outcomes require separate checked examples.
+The [checked Branch catalog retirement](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/21-branch-consult-reasons.md) keeps the definition listed as Retired while its note/version tables remain empty; populated historical notes are not exercised. Save reason submits directly; actual clinician selection and uncertain outcomes require separate checked examples.
 
 ## Does branch formulary preparation publish a product?
 
-The [checked branch tasks](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/22-branch-formulary-preparation.md) retain Awaiting review entries, not published versions. Reselect the saved entry after a full reload; worksheet preview is local and its separate preparation action still requires clinical review. All product examples are fictional and do not verify regulatory evidence.
+The [checked branch tasks](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/22-branch-formulary-preparation.md) retain Awaiting review entries, not published versions. Reselect the saved entry after a full reload; worksheet preview is local and its separate preparation action still requires clinical review. All product examples are fictional and do not verify regulatory evidence.
 
 ## Does copying professional hours save or reserve them?
 
-The [checked branch tasks](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/23-branch-professional-configuration.md) copy local draft hours; review and explicit confirmation are still required. Keep skips occupied target days and Replace changes matching target-day intervals. No appointment, reservation or actual payment is created.
+The [checked branch tasks](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/23-branch-professional-configuration.md) copy local draft hours; review and explicit confirmation are still required. Keep skips occupied target days and Replace changes matching target-day intervals. No appointment, reservation or actual payment is created.
 
 ## Does cancelling a coordinator review clear its selection or change access?
 
-The [checked branch workflow](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/24-branch-coordinator-access.md) retains the local selected brand after **Cancel unsent review**; a separate reload/discard clears it without an access command. Confirmed grant, revoke and same-assignment reactivation retain history, while other roles and brands stay unchanged. The target’s MFA enrollment and actual coordinator use remain separate.
+The [checked branch workflow](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/24-branch-coordinator-access.md) retains the local selected brand after **Cancel unsent review**; a separate reload/discard clears it without an access command. Confirmed grant, revoke and same-assignment reactivation retain history, while other roles and brands stay unchanged. The target’s MFA enrollment and actual coordinator use remain separate.
 
 ## Does the brand profile preview publish a visitor page?
 
-The [administrator-only preview](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/25-company-brand-profiles.md) explicitly does not publish a visitor page or change access. Brand profile saves are direct; the preview shows saved address/phone but omits configured email, while closing an unsent editor and reopening restores saved values.
+The [administrator-only preview](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/25-company-brand-profiles.md) explicitly does not publish a visitor page or change access. Brand profile saves are direct; the preview shows saved address/phone but omits configured email, while closing an unsent editor and reopening restores saved values.
 
 ## Do color suggestions save automatically or change every brand?
 
-The [checked theme workflows](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/26-company-brand-themes.md) keep accessible-color suggestions unsent until **Save theme**. Company and brand saves/resets target separate records, and editor swatches do not establish visitor appearance, publication or inheritance.
+The [checked theme workflows](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/26-company-brand-themes.md) keep accessible-color suggestions unsent until **Save theme**. Company and brand saves/resets target separate records, and editor swatches do not establish visitor appearance, publication or inheritance.
 
 ## Do private issuer defaults approve payer documents or clear every brand?
 
-The [checked private-header workflows](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/27-company-document-headers.md) save defaults separately from payer proposal approval and invoice issuance. Brand inheritance creates no local override, and the company-clear example affects an already-cleared brand’s fallback without writing a new brand revision.
+The [checked private-header workflows](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/27-company-document-headers.md) save defaults separately from payer proposal approval and invoice issuance. Brand inheritance creates no local override, and the company-clear example affects an already-cleared brand’s fallback without writing a new brand revision.
 
 ## Does the Company administrator location editor use a separate review screen?
 
-The [checked company location tasks](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/28-company-locations.md) save directly with a fixed reason. Selecting a brand targets a location definition while the account remains company-wide; deactivation retains the row/history, but the empty appointment fixture does not establish populated historical preservation or actual booking-choice behavior.
+The [checked company location tasks](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/28-company-locations.md) save directly with a fixed reason. Selecting a brand targets a location definition while the account remains company-wide; deactivation retains the row/history, but the empty appointment fixture does not establish populated historical preservation or actual booking-choice behavior.
 
 ## Does saving a room demonstrate appointment booking or overlap enforcement?
 
-The [checked room guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/29-company-rooms.md) verify configuration under one selected fictional brand and preconfigured physical location. Actual bookings, room assignment, buffers, overlap enforcement, populated historical preservation and active-appointment rejection require separate checked workflows.
+The [checked room guides](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/29-company-rooms.md) verify configuration under one selected fictional brand and preconfigured physical location. Actual bookings, room assignment, buffers, overlap enforcement, populated historical preservation and active-appointment rejection require separate checked workflows.
 
 ## Can I clear an equipment tag without deleting or disabling the item?
 
-The [checked equipment tasks](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/30-company-equipment.md) separately remove the current optional tag and later deactivate unused equipment, retaining its saved definition and history. Fictional labels do not verify actual inventory or appointment reservations.
+The [checked equipment tasks](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/30-company-equipment.md) separately remove the current optional tag and later deactivate unused equipment, retaining its saved definition and history. Fictional labels do not verify actual inventory or appointment reservations.
 
 ## Does Keep editing save or discard booking-policy changes?
 
-The [checked review-return task](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/31-company-booking-policies.md) closes review while retaining unsent windows. Saving requires a separate explicit confirmation; appointment and financial outcomes are not demonstrated by configuration alone.
+The [checked review-return task](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/31-company-booking-policies.md) closes review while retaining unsent windows. Saving requires a separate explicit confirmation; appointment and financial outcomes are not demonstrated by configuration alone.
 
 ## Does an empty service rule list restore brand inheritance?
 
-The [checked cancellation-policy tasks](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/32-company-cancellation-policies.md) retain a separately saved empty override and its history. Brand inheritance requires having no local override; actual case decisions and financial actions remain separate.
+The [checked cancellation-policy tasks](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/32-company-cancellation-policies.md) retain a separately saved empty override and its history. Brand inheritance requires having no local override; actual case decisions and financial actions remain separate.
 
 ## Do policy scope selectors narrow the financial queues?
 
-The [cancellation-policy guide](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/32-company-cancellation-policies.md) distinguishes policy-editor scope from the separate company-wide financial queues. This batch uses empty queues; populated case filtering is not demonstrated.
+The [cancellation-policy guide](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/32-company-cancellation-policies.md) distinguishes policy-editor scope from the separate company-wide financial queues. This batch uses empty queues; populated case filtering is not demonstrated.
 
 ## Does failed refund follow-up discard the original evidence?
 
-The [checked cancellation-case tasks](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/33-company-cancellation-cases.md) retain the original external reference, date/time and amount through failed follow-up, resume and reconciliation. The app records fictional manual evidence rather than transferring money; an explicit verified-zero review is separate from missing receipt records.
+The [checked cancellation-case tasks](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/33-company-cancellation-cases.md) retain the original external reference, date/time and amount through failed follow-up, resume and reconciliation. The app records fictional manual evidence rather than transferring money; an explicit verified-zero review is separate from missing receipt records.
 
 ## Does a domain-eligibility rule grant staff or clinical access?
 
-The [checked staff-domain tasks](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/34-company-staff-domain-eligibility.md) save separate company/role eligibility rules without creating accounts or grants. The same fictional domain can retain different Coordinator and Professional rules and histories.
+The [checked staff-domain tasks](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/34-company-staff-domain-eligibility.md) save separate company/role eligibility rules without creating accounts or grants. The same fictional domain can retain different Coordinator and Professional rules and histories.
 
 ## Does a case-management assignment replace a staff role?
 
-The [checked assignment tasks](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/35-company-case-management-assignments.md) grant, revoke or restore a separate operational designation while retaining the preconfigured brand staff role. Clinical note access and the colleague’s operational workspace are separate from these administrator examples.
+The [checked assignment tasks](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/35-company-case-management-assignments.md) grant, revoke or restore a separate operational designation while retaining the preconfigured brand staff role. Clinical note access and the colleague’s operational workspace are separate from these administrator examples.
 
 ## Are Case manager episode tiers clinical recommendations?
 
-The [operational episode examples](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/36-case-manager-operational-episodes.md) use fictional clients and existing staff/case-management access. They illustrate recorded status and review windows, not clinical recommendations, performed follow-up care or notifications. Reopening starts a new window; On hold/Closed have no review scheduled.
+The [operational episode examples](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/36-case-manager-operational-episodes.md) use fictional clients and existing staff/case-management access. They illustrate recorded status and review windows, not clinical recommendations, performed follow-up care or notifications. Reopening starts a new window; On hold/Closed have no review scheduled.
 
 ## Does a withheld care-gap cell mean zero?
 
-No. The [care-gap summary examples](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/37-case-manager-care-gap-summary.md) show that empty, small and complementary cohorts can be withheld. Reported values count active episodes that passed the distinct-client privacy gate; they are not unique-client totals. These are read-only synthetic examples, with closed records excluded from the active projection.
+No. The [care-gap summary examples](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/37-case-manager-care-gap-summary.md) show that empty, small and complementary cohorts can be withheld. Reported values count active episodes that passed the distinct-client privacy gate; they are not unique-client totals. These are read-only synthetic examples, with closed records excluded from the active projection.
 
 ## Does cancelling a branch-administrator review clear the selected brands?
 
-No. The [branch-access examples](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/38-company-administrator-branch-access.md) show that cancelling an unsent review retains the checkbox choices without recording a grant. Accepting the separate reload-discard confirmation clears them. Explicit confirmation and fresh current-access checks are separate from unsent choices and historical receipts.
+No. The [branch-access examples](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/38-company-administrator-branch-access.md) show that cancelling an unsent review retains the checkbox choices without recording a grant. Accepting the separate reload-discard confirmation clears them. Explicit confirmation and fresh current-access checks are separate from unsent choices and historical receipts.
 
 ## Does an audit-view count of 50 mean 50 clients?
 
-No. The [read-audit examples](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/39-company-administrator-read-audit.md) distinguish a current 50-entry page from an earlier viewer read’s returned metadata count. The source directory example counts 3 returned objects. Audit viewing records metadata of its own while staff, business and clinical data stay unchanged.
+No. The [read-audit examples](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/39-company-administrator-read-audit.md) distinguish a current 50-entry page from an earlier viewer read’s returned metadata count. The source directory example counts 3 returned objects. Audit viewing records metadata of its own while staff, business and clinical data stay unchanged.
 
 ## Does saving draft scoring activate an assessment?
 
-No. The [original fictional draft examples](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/40-company-administrator-assessment-drafts.md) retain one inactive v1 with all four review types pending. Draft configuration does not establish real instrument rights, clinical validity or a final safety classification.
+No. The [original fictional draft examples](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/40-company-administrator-assessment-drafts.md) retain one inactive v1 with all four review types pending. Draft configuration does not establish real instrument rights, clinical validity or a final safety classification.
 
 ## Does a source-rights record apply to a revised assessment draft?
 
-The [checked original practice example](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/41-company-administrator-assessment-rights.md) keeps the original v1 and rights record while creating a separate inactive v2 with no scoring or reviews. Professional review and real instrument reuse terms remain separate.
+The [checked original practice example](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/41-company-administrator-assessment-rights.md) keeps the original v1 and rights record while creating a separate inactive v2 with no scoring or reviews. Professional review and real instrument reuse terms remain separate.
 
 ## Why does my assessment workspace show no drafts or recording controls?
 
-The checked [Counselor and Coach examples](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/46-counselor-coach-assessment-workspaces.md) show empty draft, progress and assigned-response sections for two separate accounts with only their own verified qualification. A prepared original draft remains stored, so the empty text does not prove global absence; additional qualifications, assignments and account scope can change availability.
+The checked [Counselor and Coach examples](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/46-counselor-coach-assessment-workspaces.md) show empty draft, progress and assigned-response sections for two separate accounts with only their own verified qualification. A prepared original draft remains stored, so the empty text does not prove global absence; additional qualifications, assignments and account scope can change availability.
 
 ## Why does a saved workplan record still show Withheld for privacy?
 
-The register can retain an individual record while the annual total remains withheld. A released total depends on the applicable evidence and privacy conditions. [Workplan register walkthroughs](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/53-company-administrator-institutional-workplan-registers.md).
+The register can retain an individual record while the annual total remains withheld. A released total depends on the applicable evidence and privacy conditions. [Workplan register walkthroughs](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/53-company-administrator-institutional-workplan-registers.md).
 
 ## How do staff set up or reset a password?
 
-Use the private setup or reset link sent to the invited or staff mailbox. Password setup and staff access review have separate results. [Invited staff guide](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/63-invited-staff-password-entry.md) · [Coordinator guide](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/64-coordinator-password-recovery.md).
+Use the private setup or reset link sent to the invited or staff mailbox. Password setup and staff access review have separate results. [Invited staff guide](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/63-invited-staff-password-entry.md) · [Coordinator guide](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/64-coordinator-password-recovery.md).
 
 ## Where should a Lifestyle medicine physician check intake follow-up?
 
-Check entry-point availability for a physician with only the reviewed Lifestyle medicine specialty. [Walkthroughs](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/61-lifestyle-medicine-physician-intake-followup.md).
+Check entry-point availability for a physician with only the reviewed Lifestyle medicine specialty. [Walkthroughs](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/61-lifestyle-medicine-physician-intake-followup.md).
 
 ## Where should a Institutional counselor check intake follow-up?
 
-Find confirmed and pending visits in **IHC Today**, and add intake follow-up to the assigned confirmed appointment. [Walkthroughs](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/62-ihc-professional-intake-followup.md).
+Find confirmed and pending visits in **IHC Today**, and add intake follow-up to the assigned confirmed appointment. [Walkthroughs](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/62-ihc-professional-intake-followup.md).
 
 ## Where can a Psychiatrist add intake follow-up?
 
-Open **Session notes** for the assigned appointment from **Schedule**. **Clinical history** shows the read-only intake record. Use **Save current draft** after adding and reviewing the follow-up. [Walkthroughs](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/60-psychiatrist-intake-followup.md).
+Open **Session notes** for the assigned appointment from **Schedule**. **Clinical history** shows the read-only intake record. Use **Save current draft** after adding and reviewing the follow-up. [Walkthroughs](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/60-psychiatrist-intake-followup.md).
 
 ## Where can a Psychotherapist add intake follow-up?
 
-Open **Session notes** for the assigned appointment from **Schedule**. **Clinical history** shows the read-only intake record. Use **Save current draft** after adding and reviewing the follow-up. [Walkthroughs](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/58-psychotherapist-intake-followup.md).
+Open **Session notes** for the assigned appointment from **Schedule**. **Clinical history** shows the read-only intake record. Use **Save current draft** after adding and reviewing the follow-up. [Walkthroughs](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/58-psychotherapist-intake-followup.md).
 
 ## Where can a Psychologist add intake follow-up?
 
-Open **Session notes** for the assigned appointment from **Schedule**. **Clinical history** shows the read-only intake record. Use **Save current draft** after adding and reviewing the follow-up. [Walkthroughs](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/59-psychologist-intake-followup.md).
+Open **Session notes** for the assigned appointment from **Schedule**. **Clinical history** shows the read-only intake record. Use **Save current draft** after adding and reviewing the follow-up. [Walkthroughs](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/59-psychologist-intake-followup.md).
 
 ## Where can a Counselor add intake follow-up?
 
-Open **Session notes** for the assigned appointment from **Schedule**. **Clinical history** provides the read-only intake record. Use **Save current draft** after adding and reviewing the follow-up. [Counselor walkthroughs](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/57-counselor-intake-followup.md).
+Open **Session notes** for the assigned appointment from **Schedule**. **Clinical history** provides the read-only intake record. Use **Save current draft** after adding and reviewing the follow-up. [Counselor walkthroughs](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/57-counselor-intake-followup.md).
 
 ## Where can a Coach add intake follow-up?
 
-Open **Session notes** for the assigned appointment from **Schedule**. **Clinical history** provides the read-only intake record. Use **Save current draft** after adding and reviewing the follow-up. [Coach walkthroughs](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/56-coach-intake-followup.md).
+Open **Session notes** for the assigned appointment from **Schedule**. **Clinical history** provides the read-only intake record. Use **Save current draft** after adding and reviewing the follow-up. [Coach walkthroughs](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/56-coach-intake-followup.md).
 
 ## Does Preview roster replace the current roster?
 
-**Preview roster** shows the proposed replacement. **Apply reviewed roster** is the separate action that saves the replacement for the selected brand. [Roster walkthroughs](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/55-company-administrator-institutional-roster-training.md).
+**Preview roster** shows the proposed replacement. **Apply reviewed roster** is the separate action that saves the replacement for the selected brand. [Roster walkthroughs](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/55-company-administrator-institutional-roster-training.md).
 
 ## What does Print workplan include?
 
-It uses the saved quantitative preview for the selected brand and Manila year. The checked print output includes annual deliverables and actual states. The editor, unsent target values and evidence registers stay out of the printout. [Workplan print examples](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/54-company-administrator-institutional-workplan-print.md).
+It uses the saved quantitative preview for the selected brand and Manila year. The checked print output includes annual deliverables and actual states. The editor, unsent target values and evidence registers stay out of the printout. [Workplan print examples](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/54-company-administrator-institutional-workplan-print.md).
 
 ## Which annual targets appear in the institutional workplan preview?
 
-The preview reads the saved targets for the selected brand and year. Close it to return to any unsent edit still in the editor. [Workplan walkthrough](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/52-company-administrator-institutional-workplan.md).
+The preview reads the saved targets for the selected brand and year. Close it to return to any unsent edit still in the editor. [Workplan walkthrough](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/52-company-administrator-institutional-workplan.md).
 
 ## Where can engineering see confusing flows and missing variations?
 
-Use the [process findings register](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md) for observations, evidence, suggested actions and resolution status. Its linked observation ledger records one process note for each of the 1,968 checked guides in the current plan. The coverage tracker records task and export status.
+Use the [process findings register](https://github.com/mykelu/mh-clinic-docs/blob/main/PROCESS_FINDINGS.md) for observations, evidence, suggested actions and resolution status. Its linked observation ledger records one process note for each of the 1,968 checked guides in the current plan. The coverage tracker records task and export status.
 
 ## Does Review plan save a membership or grant benefits?
 
-**Review plan** shows the chosen terms before a separate **Confirm save** decision. The [membership draft examples](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/51-company-administrator-membership-draft-reviews.md) leave every review unsent, so they create no plan, funded membership, learning entitlement or helpline access; returning to editing retains only the local draft.
+**Review plan** shows the chosen terms before a separate **Confirm save** decision. The [membership draft examples](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/51-company-administrator-membership-draft-reviews.md) leave every review unsent, so they create no plan, funded membership, learning entitlement or helpline access; returning to editing retains only the local draft.
 
 ## Does saving a self-pay plan issue credits or helpline access?
 
-The [checked self-pay catalog examples](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/50-company-administrator-self-pay-plans.md) save commercial terms and exact-revision late-credit choices. They create no purchase, payment, usable client credits, funded membership, learning grant or helpline token; issuer-key **Sign and save** is a separate pending workflow.
+The [checked self-pay catalog examples](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/50-company-administrator-self-pay-plans.md) save commercial terms and exact-revision late-credit choices. They create no purchase, payment, usable client credits, funded membership, learning grant or helpline token; issuer-key **Sign and save** is a separate pending workflow.
 
 ## Why does program verification retain my draft while browser Reload clears it?
 
-The [checked brand-program examples](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/49-company-administrator-brand-programs.md) show that **Verify account and reload current programs** rechecks the account and current configuration while retaining the mounted local draft. Full browser Reload, after its native leave-page confirmation, discards the unsent draft or clears the local reason while loading the published current values.
+The [checked brand-program examples](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/49-company-administrator-brand-programs.md) show that **Verify account and reload current programs** rechecks the account and current configuration while retaining the mounted local draft. Full browser Reload, after its native leave-page confirmation, discards the unsent draft or clears the local reason while loading the published current values.
 
 ## Why did the previous assessment version disappear after publication or retirement?
 
-In the checked [Company administrator examples](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/48-company-administrator-assessment-publication.md), publishing a newer same-brand/code version automatically retires the earlier active version, and explicit retirement also removes that card from the refreshed list. The version rows and review records remain stored; an absent card does not mean deletion.
+In the checked [Company administrator examples](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/48-company-administrator-assessment-publication.md), publishing a newer same-brand/code version automatically retires the earlier active version, and explicit retirement also removes that card from the refreshed list. The version rows and review records remain stored; an absent card does not mean deletion.
 
 ## Does revoking a patient-result release delete an existing download?
 
-The checked [Psychologist revocation examples](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/47-psychologist-patient-result-release.md) remove the fixture result from eligibility for future approved exports while retaining the original release history. The exercise creates no patient download and does not demonstrate deleting any existing file; export authorization and delivery are separate workflows.
+The checked [Psychologist revocation examples](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/47-psychologist-patient-result-release.md) remove the fixture result from eligibility for future approved exports while retaining the original release history. The exercise creates no patient download and does not demonstrate deleting any existing file; export authorization and delivery are separate workflows.
 
 ## Does an assessment draft review release a patient result?
 
-The checked Psychiatrist, Psychologist, Psychotherapist and [Psychometrician practice tasks](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/45-psychometrician-assessment-reviews.md) retain separate exact-version draft reviews while their practice forms stay inactive, without client answers or scores. Patient-result release/revocation and administrator rights/activation remain separate workflows.
+The checked Psychiatrist, Psychologist, Psychotherapist and [Psychometrician practice tasks](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/45-psychometrician-assessment-reviews.md) retain separate exact-version draft reviews while their practice forms stay inactive, without client answers or scores. Patient-result release/revocation and administrator rights/activation remain separate workflows.
 
 ---
 

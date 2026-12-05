@@ -2,15 +2,15 @@
 
 > **Navigation:** [Home](Home) · [Getting Started](Getting-Started) · [Role Guides](Role-Guides) · [FAQ](FAQ)
 >
-> **Doc ID:** `MHD-WIK-20` · **Type:** Reference · **Audience:** Everyone · **Revised:** 2 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-WIK-20` · **Type:** Reference · **Audience:** Everyone · **Revised:** 5 December 2026 · All examples use synthetic data.
 
-The checked guides below are on the current draft release branch. Use the [short deck library](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/decks/04-persona-feature-library.md) when you want one persona, one task and one outcome. Exported guides have Markdown, a browser presentation, a printable PDF and an editable PowerPoint file.
+The checked guides below are on `main`. Use the [short deck library](https://github.com/mykelu/mh-clinic-docs/blob/main/decks/04-persona-feature-library.md) when you want one persona, one task and one outcome. Exported guides have Markdown, a browser presentation, a printable PDF and an editable PowerPoint file.
 
-For the library findings and release checks, open the [Elephant-Goldfish review](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/DECK_REVIEW.md).
+For the library findings and release checks, open the [Elephant-Goldfish review](https://github.com/mykelu/mh-clinic-docs/blob/main/DECK_REVIEW.md).
 
 ## Find your guide
 
-1. Open the [library and format links](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/decks/04-persona-feature-library.md).
+1. Open the [library and format links](https://github.com/mykelu/mh-clinic-docs/blob/main/decks/04-persona-feature-library.md).
 2. Start with Clinic, Accounting or CRM. Choose the role or grant shown in that application, then find the task and outcome. Your assignment and permissions still apply.
 3. Read the expected result before continuing to another task.
 
@@ -18,7 +18,7 @@ To use the HTML library offline, download and extract the repository, then open 
 
 ## Understand coverage
 
-All 1,968 task paths in the current Clinic, Accounting and CRM plan have checked guides. The [coverage tracker](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/decks/persona-features/coverage.csv) records the current scope and formats. The gallery includes 8,024 reviewed screenshot files, with supporting close-ups. Read the guide’s expected result to confirm what the illustrated workflow checked.
+All 1,968 task paths in the current Clinic, Accounting and CRM plan have checked guides. The [coverage tracker](https://github.com/mykelu/mh-clinic-docs/blob/main/decks/persona-features/coverage.csv) records the current scope and formats. The gallery includes 8,024 reviewed screenshot files, with supporting close-ups. Read the guide’s expected result to confirm what the illustrated workflow checked.
 
 Screenshots use fictional records. Contact details are anonymized and setup values are hidden. Captions identify shared interface examples. Preview and unavailable screens show the current boundary rather than a live clinical service.
 
@@ -58,7 +58,7 @@ Period guides separate configuration, current readiness blockers, closing, reope
 
 ## Statutory preparation and review evidence
 
-Statutory guides separate drafting, contribution-schedule attachment, independent configuration review, owner designation, accountant signoff, module acceptance and designation revocation. The signatory example requires Finance approver access plus a current owner-recorded statutory designation. All sources, qualification references and contribution amounts are fictional; acceptance remains awaiting release and does not demonstrate a completed filing. See the [repository glossary](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md) for terminology.
+Statutory guides separate drafting, contribution-schedule attachment, independent configuration review, owner designation, accountant signoff, module acceptance and designation revocation. The signatory example requires Finance approver access plus a current owner-recorded statutory designation. All sources, qualification references and contribution amounts are fictional; acceptance remains awaiting release and does not demonstrate a completed filing. See the [repository glossary](https://github.com/mykelu/mh-clinic-docs/blob/main/GLOSSARY.md) for terminology.
 
 Separate role-access guides show the actual isolated book grants, a payroll-only unavailable workspace and a currently designated signatory whose edition still lacks book setup and current configuration review. A role that can view the page may lack drafting or review authority, and visible configuration-review controls do not establish edition readiness. Other statutory and withholding tasks remain separate.
 
@@ -68,7 +68,7 @@ Psychotherapist, counselor, coach, psychologist, psychometrician and psychiatris
 
 ## Continue reading
 
-For broader context, use [Role Guides](Role-Guides), [Training and Labs](Training-and-Labs), or the [repository visual guide](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/VISUAL_GUIDE.md).
+For broader context, use [Role Guides](Role-Guides), [Training and Labs](Training-and-Labs), or the [repository visual guide](https://github.com/mykelu/mh-clinic-docs/blob/main/VISUAL_GUIDE.md).
 
 ## Specialty prerequisites
 
@@ -84,7 +84,7 @@ Each specialty has separate chart-entry, draft-save and incomplete-signing guide
 
 ## Supporting screenshots
 
-The [reviewed screenshot index](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/decks/persona-features/screenshots.md) links every original capture, including supporting close-ups, to related task guides. Its searchable HTML gallery works offline after extracting the repository; captured persona, dates, shared examples and separate fictional replays stay labeled.
+The [reviewed screenshot index](https://github.com/mykelu/mh-clinic-docs/blob/main/decks/persona-features/screenshots.md) links every original capture, including supporting close-ups, to related task guides. Its searchable HTML gallery works offline after extracting the repository; captured persona, dates, shared examples and separate fictional replays stay labeled.
 
 ## Protocol reference decisions
 
@@ -340,505 +340,505 @@ The passkey examples use a virtual training device; real device, chooser, biomet
 
 Five Company oversight viewer record guides check matching filters, empty-search recovery, structured client identity history, the exact-evidence disclosure and Next/Previous pagination. Brand and Search reset on reload; record-page offsets persist. The captured client has 27 fixture-generated identity-history records, which remain unchanged throughout the read-only tasks.
 
-See the [dedicated Company oversight viewer guide](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/12-company-oversight-viewer.md) for the five distinct tasks, exact scope, canonical/legacy reader addresses and evidence limits. The existing sign-in-method deck now points to this role guide.
+See the [dedicated Company oversight viewer guide](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/12-company-oversight-viewer.md) for the five distinct tasks, exact scope, canonical/legacy reader addresses and evidence limits. The existing sign-in-method deck now points to this role guide.
 
 ## Platform note-history review
 
 Three Platform administrator guides separate a saved plain training note and retained versions, native Reload notes and a known empty client history. The exact platform-only account has no additional clinical role. The original fictional wording and correction remain unchanged; the reader offers no editing or Request access workflow, and other note formats remain separate.
 
-Use the [Platform Administrator Clinical Review guide](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/13-platform-administrator-clinical-review.md) for the three distinct tasks and their evidence limits.
+Use the [Platform Administrator Clinical Review guide](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/13-platform-administrator-clinical-review.md) for the three distinct tasks and their evidence limits.
 
 ## Platform company administrator access
 
 Four Platform administrator guides separate an unavailable initial grant, the actual reasoned revocation of a prepared fictional company grant, unavailable reactivation, and the native recent revocation-history record. The empty account picker prevents a pictured grant or reactivation; other grants stay unchanged. The company picker does not filter recent history.
 
-Use the [Platform Company Administrator Access guide](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/14-platform-company-administrator-access.md) for the four distinct tasks, recipient prerequisites and evidence limits.
+Use the [Platform Company Administrator Access guide](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/14-platform-company-administrator-access.md) for the four distinct tasks, recipient prerequisites and evidence limits.
 
 ## HMO-only password and passkeys
 
 Five HMO scheduler guides check password access to one assigned program, the authenticator-setup boundary, the actual offered sign-out/password recheck, and virtual passkey registration, sign-in and removal. This HMO-only account has no required authenticator enrollment or MFA verification receipt; its contract grant stays unchanged and no consultation request is created.
 
-See the [authentication manual](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/01-getting-started-and-mfa.md#checked-hmo-only-password-and-passkey-access) for the five short guides and exact evidence limits.
+See the [authentication manual](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/01-getting-started-and-mfa.md#checked-hmo-only-password-and-passkey-access) for the five short guides and exact evidence limits.
 
 ## Branch administrator authentication
 
 Six Branch administrator guides separate authenticator enrollment, the inline password challenge, the offered passkeys-purpose identity recheck, and virtual passkey registration, sign-in and removal. This exact account has one explicit branch grant; native verified sessions retain the same assigned branch and leave its grant and configuration unchanged.
 
-Use the [Branch Administrator Authentication guide](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/15-branch-administrator-authentication.md) for the six tasks and evidence limits.
+Use the [Branch Administrator Authentication guide](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/15-branch-administrator-authentication.md) for the six tasks and evidence limits.
 
 ## Branch configuration and unsaved drafts
 
 Four Branch administrator configuration guides check current read/reload, returning a review to an unsaved draft and confirmed discard, and actual separately confirmed public-profile and booking-rule saves. Matched native receipts, retained reopened values and unchanged other branches, appointments and grant are checked for one explicitly assigned fictional branch.
 
-Use [Branch Configuration](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/16-branch-configuration.md) for the four tasks and exact evidence limits.
+Use [Branch Configuration](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/16-branch-configuration.md) for the four tasks and exact evidence limits.
 
 ## Branch service definitions and activation
 
 Five Branch administrator service guides check an empty catalog read/reload, an unsaved review/back-to-draft/discard and actual separately confirmed create, edit and archive commands. Matched receipts and retained reload/reopened values are checked for one assigned fictional branch; existing appointments, professional rates, other branches’ services and the grant remain unchanged.
 
-Use [Branch Services](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/17-branch-services.md) for the five tasks and exact limits.
+Use [Branch Services](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/17-branch-services.md) for the five tasks and exact limits.
 
 ## Branch location definitions and activation
 
 Five Branch administrator location guides check the default Online read/reload, an unsaved review/back-to-draft/discard and actual separately confirmed physical-location create, name/time-zone edit and archive. Matched receipts and retained reload/reopened values are checked for one assigned fictional branch; its default Online definition, other branches, existing appointments, availability rules, calendar blocks and grant stay unchanged.
 
-Use [Branch Locations](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/18-branch-locations.md) for the five tasks and exact limits.
+Use [Branch Locations](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/18-branch-locations.md) for the five tasks and exact limits.
 
 ## Branch consent drafts and publication
 
 Four Branch administrator consent guides distinguish initially unpublished read/reload, an unsent review/back-to-draft/discard, confirmed unpublished draft save and explicit publication of the same version. Native previews, matched receipts and retained content/reasons are checked for one assigned fictional branch; intake, existing client answers/decisions, appointments and grant remain unchanged.
 
-Use [Branch Consent](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/19-branch-consent.md) for the four tasks and exact limits.
+Use [Branch Consent](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/19-branch-consent.md) for the four tasks and exact limits.
 
 ## Branch Intake and optional questions
 
 Four Branch administrator Intake guides check explicit document selection/read, unsent review/back-to-draft/discard, a confirmed unpublished draft save and explicit publication with one optional preferred-name question. Native previews keep its answer empty and disabled; reload plus Intake reselection retains the definition. Separate Consent, existing client answers/decisions, appointments and grant remain unchanged.
 
-Use [Branch Intake](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/20-branch-intake.md) for the four tasks and exact limits.
+Use [Branch Intake](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/20-branch-intake.md) for the four tasks and exact limits.
 
 ## Branch consult-reason catalog
 
 Five Branch administrator consult-reason guides check inherited catalog read/reload, cancelling an unsent draft, and three direct saves: create, edit and retire. Native receipts and reload retain the same reason and availability; other scopes and grant stay unchanged; note/version/appointment tables stay empty. Actual clinician selection and clinical record writes are separate.
 
-Use [Branch Consult-Reason Catalog](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/21-branch-consult-reasons.md) for the five tasks and limits.
+Use [Branch Consult-Reason Catalog](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/21-branch-consult-reasons.md) for the five tasks and limits.
 
 ## Branch formulary preparation
 
 Seven Branch administrator formulary guides check preparation read/filter, unsent reload, single-item revisions, local worksheet preview, a two-row preparation batch and the separate clinical-publication boundary. Saved entries remain Awaiting review. All product names, references and classifications are fictional; no regulatory verification, clinical publication or prescription is demonstrated.
 
-Use [Branch Formulary Preparation](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/22-branch-formulary-preparation.md) for the seven tasks and exact limits.
+Use [Branch Formulary Preparation](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/22-branch-formulary-preparation.md) for the seven tasks and exact limits.
 
 ## Branch professional rates and hours
 
 Seven Branch administrator professional-configuration guides check an already-assigned fictional counselor: unconfigured read, unsent review/back/discard, explicit rates and regular online hours, explicit zero payout, by-appointment hours and separate keep/replace copying. Copying stays local until review and confirmation; no appointment or actual payment is created.
 
-Use [Branch Professional Rates and Hours](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/23-branch-professional-configuration.md) for the seven tasks and limits.
+Use [Branch Professional Rates and Hours](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/23-branch-professional-configuration.md) for the seven tasks and limits.
 
 ## Branch coordinator access
 
 Five Branch administrator coordinator-access guides check scoped read, unsent review cancellation and separate discard, confirmed grant/revoke and reactivation of the same assignment. Other roles and branches stay unchanged. The target remains not MFA-enrolled; granting an eligible existing staff account does not demonstrate using coordinator access.
 
-Use [Branch Coordinator Access](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/24-branch-coordinator-access.md) for the five tasks and exact limits.
+Use [Branch Coordinator Access](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/24-branch-coordinator-access.md) for the five tasks and exact limits.
 
 ## Company administrator brand profiles
 
 Five Company administrator brand-profile guides check saved identity, unsent editor close/reopen, direct save, administrator-only preview and optional-contact removal. Company authority stays company-wide; the preview does not publish a visitor page. Company and other-brand profiles stay unchanged.
 
-Use [Company Administrator Brand Profiles](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/25-company-brand-profiles.md) for the five tasks and exact limits.
+Use [Company Administrator Brand Profiles](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/25-company-brand-profiles.md) for the five tasks and exact limits.
 
 ## Company and brand color themes
 
 Six Company administrator theme guides check defaults, unsent low-contrast correction/discard and separate brand/company palette saves and resets. Editor contrast feedback does not establish visitor-page appearance, publication, inheritance or whole-page accessibility.
 
-Use [Company and Brand Color Themes](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/26-company-brand-themes.md) for the six tasks and exact limits.
+Use [Company and Brand Color Themes](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/26-company-brand-themes.md) for the six tasks and exact limits.
 
 ## Private company and brand document headers
 
 Seven Company administrator private-header guides check empty defaults, unsent discard, company save, brand inheritance/override and separate clear actions. Fictional issuer labels are defaults for later proposals, not legal verification, payer approval or invoice issuance.
 
-Use [Private Company and Brand Document Headers](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/27-company-document-headers.md) for the seven tasks and exact limits.
+Use [Private Company and Brand Document Headers](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/27-company-document-headers.md) for the seven tasks and exact limits.
 
 ## Company administrator brand locations
 
 Five Company administrator location guides check the default Online definition, unsent Cancel/reopen, direct physical-location create/edit and deactivation with retained history. The company editor has no separate review confirmation; location definitions remain separate from rooms, availability and appointments.
 
-Use [Company Administrator Brand Locations](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/28-company-locations.md) for the five tasks and exact limits.
+Use [Company Administrator Brand Locations](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/28-company-locations.md) for the five tasks and exact limits.
 
 ## Company administrator location rooms
 
 Five Company administrator room guides check an empty catalog, unsent Cancel/reopen, direct creation, rename and deactivation with retained history. The selected brand and preconfigured physical site are pictured; room configuration remains separate from appointment booking and overlap checks.
 
-Use [Company Administrator Location Rooms](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/29-company-rooms.md) for the five tasks and exact limits.
+Use [Company Administrator Location Rooms](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/29-company-rooms.md) for the five tasks and exact limits.
 
 ## Company administrator location equipment
 
 Six Company administrator equipment guides check an empty catalog, unsent Cancel/reopen, creation with a fictional tag, rename, separate tag removal and deactivation with retained history. The selected site is pictured; configuration remains separate from real inventory and appointment reservations.
 
-Use [Company Administrator Location Equipment](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/30-company-equipment.md) for the six tasks and exact limits.
+Use [Company Administrator Location Equipment](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/30-company-equipment.md) for the six tasks and exact limits.
 
 ## Company administrator booking policies
 
 Six Company administrator booking-policy guides distinguish default reads, invalid horizon and cross-field drafts, retained edits after review, reviewed window saves and a separate policy-currency save. Actual booking, cancellation and financial outcomes remain separate.
 
-Use [Company Administrator Booking Policies](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/31-company-booking-policies.md) for the six tasks and exact limits.
+Use [Company Administrator Booking Policies](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/31-company-booking-policies.md) for the six tasks and exact limits.
 
 ## Company administrator cancellation policies
 
 Seven Company administrator cancellation-policy guides check empty reads, unsent rule removal, brand recommendation saves, service inheritance, a separate override and clearing its rules while retaining the policy and history. Actual case decisions, funding and external financial actions remain separate.
 
-Use [Company Administrator Cancellation Policies](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/32-company-cancellation-policies.md) for the seven tasks and exact limits.
+Use [Company Administrator Cancellation Policies](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/32-company-cancellation-policies.md) for the seven tasks and exact limits.
 
 ## Company administrator cancellation financial cases
 
 Twelve Company administrator cancellation-case guides cover pending reads, an unsent draft, no-refund/refund decisions, positive and explicit-zero funding, retained external evidence, failed follow-up, resume, reconciliation, zero-action closure and read-only filters/refresh. All evidence is synthetic manual tracking; actual bank/provider settlement or money transfer is not demonstrated.
 
-Use [Company Administrator Cancellation Financial Cases](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/33-company-cancellation-cases.md) for all twelve tasks and exact limits.
+Use [Company Administrator Cancellation Financial Cases](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/33-company-cancellation-cases.md) for all twelve tasks and exact limits.
 
 ## Company administrator staff-domain eligibility
 
 Seven Company administrator staff-domain guides check scoped reads, unsent reload choices, invalid input, Coordinator eligibility and unused-rule disabling, a separate Professional rule and read-only comparisons. Eligibility does not configure authentication or grant staff or clinical access.
 
-Use [Company Administrator Staff-Domain Eligibility](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/34-company-staff-domain-eligibility.md) for the seven tasks and exact limits.
+Use [Company Administrator Staff-Domain Eligibility](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/34-company-staff-domain-eligibility.md) for the seven tasks and exact limits.
 
 ## Company administrator case-management assignments
 
 Seven Company administrator case-management assignment guides check unassigned/empty rosters, unsent brand switching, whitespace-only reason validation and direct grant/revoke/restore changes. The underlying staff role stays unchanged and clinical note access remains separate.
 
-Use [Company Administrator Case-Management Assignments](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/35-company-case-management-assignments.md) for the seven tasks and exact limits.
+Use [Company Administrator Case-Management Assignments](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/35-company-case-management-assignments.md) for the seven tasks and exact limits.
 
 ## Case manager operational episodes
 
 Twelve Case manager operational episode guides cover empty reads, search, unsent/invalid reasons, four tier openings, hold/reopen/close changes and queue filtering/refresh. Existing staff access and a separate case-management assignment are required; the examples are not clinical recommendations or completed follow-up care.
 
-Use [Case Manager Operational Episodes](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/36-case-manager-operational-episodes.md) for the twelve tasks and exact evidence limits.
+Use [Case Manager Operational Episodes](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/36-case-manager-operational-episodes.md) for the twelve tasks and exact evidence limits.
 
 ## Case manager care-gap summary
 
 Ten Case manager care-gap summary guides cover eligible reported counts, withheld small and complementary cohorts, repeated-client episodes, closed exclusion, refresh and scoped navigation. All examples are read-only synthetic fixtures. Withheld for privacy is not zero, and reported values count active episodes rather than unique clients.
 
-Use [Case Manager Care-Gap Summary](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/37-case-manager-care-gap-summary.md) for the ten tasks and exact limits.
+Use [Case Manager Care-Gap Summary](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/37-case-manager-care-gap-summary.md) for the ten tasks and exact limits.
 
 ## Company administrator branch access
 
 Nine Company administrator branch-access guides cover unsent reviews and discard, a two-brand grant, selective revocation, reactivation, retained history and settled revalidation. Explicit confirmation, verified historical receipts and fresh current access are separate checks; other staff and clinical permissions stay separate.
 
-Use [Company Administrator Branch Access](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/38-company-administrator-branch-access.md) for the nine tasks and exact limits.
+Use [Company Administrator Branch Access](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/38-company-administrator-branch-access.md) for the nine tasks and exact limits.
 
 ## Company administrator read-access audit
 
 Five Company administrator read-audit guides cover metadata interpretation, the latest company page, older entries and reload, return to latest entries and an earlier viewer self-audit. The page counts 50 and 15 metadata entries; the source directory count is 3 returned objects, not clients.
 
-Use [Company Administrator Read-Access Audit](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/39-company-administrator-read-audit.md) for the five tasks and exact limits.
+Use [Company Administrator Read-Access Audit](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/39-company-administrator-read-audit.md) for the five tasks and exact limits.
 
 ## Company administrator assessment drafts
 
 Eight Company administrator guides cover original inactive assessment drafts, unsent reload, item/scoring JSON syntax, same-version unreviewed revision, draft scoring and the pending-review gate. The fictional form remains v1 Draft; no real clinical instrument, rights/professional review, activation or retirement is demonstrated.
 
-Use [Company Administrator Assessment Drafts](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/40-company-administrator-assessment-drafts.md) for the eight tasks and evidence limits.
+Use [Company Administrator Assessment Drafts](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/40-company-administrator-assessment-drafts.md) for the eight tasks and evidence limits.
 
 ## Company administrator assessment rights
 
 Seven Company administrator guides cover original-form rights fields, unsent reload, mismatched confirmation, whitespace-only references, a retained rights record, rejected reviewed-scoring changes and a separate unreviewed v2. Both versions remain inactive; professional reviews, real instrument rights, activation and retirement are separate.
 
-Use [Company Administrator Assessment Rights](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/41-company-administrator-assessment-rights.md) for the seven tasks and evidence limits.
+Use [Company Administrator Assessment Rights](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/41-company-administrator-assessment-rights.md) for the seven tasks and evidence limits.
 
 ## Psychiatrist assessment draft reviews
 
 Nine Psychiatrist guides cover exact original draft inspection, missing scoring, unsent reload, mismatched confirmation, whitespace references, separate clinical/scoring records and both safety choices. All practice versions remain inactive; real clinical validity, rights, response workflows and patient-result release remain separate.
 
-Use [Psychiatrist Assessment Draft Reviews](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/42-psychiatrist-assessment-reviews.md) for the nine tasks and evidence limits.
+Use [Psychiatrist Assessment Draft Reviews](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/42-psychiatrist-assessment-reviews.md) for the nine tasks and evidence limits.
 
 ## Psychologist assessment draft reviews
 
 Nine Psychologist guides cover exact original draft inspection, missing scoring, unsent reload, mismatched confirmation, whitespace references, separate clinical/scoring records and both safety choices. All practice versions remain inactive; real clinical validity, rights, response workflows and patient-result release remain separate.
 
-Use [Psychologist Assessment Draft Reviews](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/43-psychologist-assessment-reviews.md) for the nine tasks and evidence limits.
+Use [Psychologist Assessment Draft Reviews](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/43-psychologist-assessment-reviews.md) for the nine tasks and evidence limits.
 
 ## Psychotherapist assessment draft reviews
 
 Nine Psychotherapist guides cover exact original draft inspection, missing scoring, unsent reload, mismatched confirmation, whitespace references, separate clinical/scoring records and both safety choices. All practice versions remain inactive; real clinical validity, rights, response workflows and patient-result release remain separate.
 
-Use [Psychotherapist Assessment Draft Reviews](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/44-psychotherapist-assessment-reviews.md) for the nine tasks and evidence limits.
+Use [Psychotherapist Assessment Draft Reviews](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/44-psychotherapist-assessment-reviews.md) for the nine tasks and evidence limits.
 
 ## Psychometrician assessment draft reviews
 
 Nine Psychometrician guides cover exact original draft inspection, missing scoring, unsent reload, mismatched confirmation, whitespace references, separate clinical/scoring records and both safety choices. All practice versions remain inactive; real clinical validity, rights, response workflows and patient-result release remain separate.
 
-Use [Psychometrician Assessment Draft Reviews](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/45-psychometrician-assessment-reviews.md) for the nine tasks and evidence limits.
+Use [Psychometrician Assessment Draft Reviews](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/45-psychometrician-assessment-reviews.md) for the nine tasks and evidence limits.
 
 ## Counselor and Coach assessment workspace checks
 
 Two Counselor and Coach guides distinguish empty draft, progress and assigned-response sections. Each account is checked separately; absent recording controls are not counted as a successful review, and empty text is not a zero score or a global absence claim.
 
-Use [Counselor and Coach Assessment Workspace Checks](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/46-counselor-coach-assessment-workspaces.md) for the two tasks and exact evidence limits.
+Use [Counselor and Coach Assessment Workspace Checks](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/46-counselor-coach-assessment-workspaces.md) for the two tasks and exact evidence limits.
 
 ## Psychologist patient-result release
 
 Nine Psychologist guides cover explicit patient-result release: visit and attestation safeguards, changing selection, unsent reload, release, current status, cancelled and confirmed revocation, and retained revoked status. Synthetic compatibility fixtures do not establish real clinical validity, actual feedback or patient downloads.
 
-Use [Psychologist Patient-Result Release](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/47-psychologist-patient-result-release.md) for the nine tasks and exact evidence limits.
+Use [Psychologist Patient-Result Release](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/47-psychologist-patient-result-release.md) for the nine tasks and exact evidence limits.
 
 ## Company administrator assessment publication
 
 Eight Company administrator guides cover original assessment publication and retirement: exact-version controls, unsent reloads, corrected confirmation errors, first publication, newer-version replacement and explicit retirement. Prepared fictional reviews do not establish real clinical readiness; retired cards remain stored while excluded from the refreshed list.
 
-Use [Company Administrator Assessment Publication](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/48-company-administrator-assessment-publication.md) for the eight tasks and exact evidence limits.
+Use [Company Administrator Assessment Publication](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/48-company-administrator-assessment-publication.md) for the eight tasks and exact evidence limits.
 
 ## Company administrator brand programs
 
 Twelve Company administrator guides cover brand-program draft guards, in-app verification, frozen review, unsent editing/discard, two acknowledged publications and retained history. The examples distinguish defaults and local drafts from published versions; existing-request behavior and booking admission remain separate.
 
-Use [Company Administrator Brand Programs](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/49-company-administrator-brand-programs.md) for the twelve tasks and exact evidence limits.
+Use [Company Administrator Brand Programs](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/49-company-administrator-brand-programs.md) for the twelve tasks and exact evidence limits.
 
 ## Company administrator self-pay plans
 
 Fourteen Company administrator guides distinguish unsent self-pay drafts, duplicate-service correction, frozen review, saved bundle revisions, signed exact-revision late-credit policies, one monthly membership and retained retirement. Catalog terms remain separate from purchases, payments, client credits and issued helpline access.
 
-Use [Company Administrator Self-Pay Plans](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/50-company-administrator-self-pay-plans.md) for the fourteen tasks and evidence limits.
+Use [Company Administrator Self-Pay Plans](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/50-company-administrator-self-pay-plans.md) for the fourteen tasks and evidence limits.
 
 ## Company administrator membership draft reviews
 
 Five additional Company administrator guides show unsent monthly limited-call, basic, unlimited-term and annual membership reviews, plus return to the retained annual draft. Complete review and learning-control close-ups distinguish chosen terms from a saved catalog plan or granted benefits.
 
-Use [Membership Draft Reviews](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/51-company-administrator-membership-draft-reviews.md) for the five paths, complete native terms and limits.
+Use [Membership Draft Reviews](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/51-company-administrator-membership-draft-reviews.md) for the five paths, complete native terms and limits.
 
 ## Staff entry and password recovery
 
-Five guides cover password setup, the password-only invitation boundary and reset. [Invited staff](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/63-invited-staff-password-entry.md) · [Coordinator](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/64-coordinator-password-recovery.md).
+Five guides cover password setup, the password-only invitation boundary and reset. [Invited staff](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/63-invited-staff-password-entry.md) · [Coordinator](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/64-coordinator-password-recovery.md).
 
 ## Lifestyle medicine intake availability
 
-Check entry-point availability for a physician with only the reviewed Lifestyle medicine specialty. [Walkthroughs](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/61-lifestyle-medicine-physician-intake-followup.md).
+Check entry-point availability for a physician with only the reviewed Lifestyle medicine specialty. [Walkthroughs](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/61-lifestyle-medicine-physician-intake-followup.md).
 
 ## Institutional counselor intake follow-up
 
-Find confirmed and pending visits in **IHC Today**, and add intake follow-up to the assigned confirmed appointment. [Walkthroughs](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/62-ihc-professional-intake-followup.md).
+Find confirmed and pending visits in **IHC Today**, and add intake follow-up to the assigned confirmed appointment. [Walkthroughs](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/62-ihc-professional-intake-followup.md).
 
 ## Psychiatrist intake follow-up
 
-Eight guides cover four source choices, clearing, saving, reopening a saved draft and navigating from Clinical history. [Walkthroughs](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/60-psychiatrist-intake-followup.md).
+Eight guides cover four source choices, clearing, saving, reopening a saved draft and navigating from Clinical history. [Walkthroughs](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/60-psychiatrist-intake-followup.md).
 
 ## Psychotherapist intake follow-up
 
-Eight guides cover four source choices, clearing, saving, reopening a saved draft and navigating from Clinical history. [Walkthroughs](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/58-psychotherapist-intake-followup.md).
+Eight guides cover four source choices, clearing, saving, reopening a saved draft and navigating from Clinical history. [Walkthroughs](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/58-psychotherapist-intake-followup.md).
 
 ## Psychologist intake follow-up
 
-Eight guides cover four source choices, clearing, saving, reopening a saved draft and navigating from Clinical history. [Walkthroughs](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/59-psychologist-intake-followup.md).
+Eight guides cover four source choices, clearing, saving, reopening a saved draft and navigating from Clinical history. [Walkthroughs](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/59-psychologist-intake-followup.md).
 
 ## Counselor intake follow-up
 
-Eight guides cover four source choices, clearing, saving, reopening a saved draft and navigating from Clinical history. [Counselor walkthroughs](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/57-counselor-intake-followup.md).
+Eight guides cover four source choices, clearing, saving, reopening a saved draft and navigating from Clinical history. [Counselor walkthroughs](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/57-counselor-intake-followup.md).
 
 ## Coach intake follow-up
 
-Eight guides cover the four source choices, clearing, saving, reopening a saved draft and navigating from Clinical history. [Coach walkthroughs](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/56-coach-intake-followup.md).
+Eight guides cover the four source choices, clearing, saving, reopening a saved draft and navigating from Clinical history. [Coach walkthroughs](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/56-coach-intake-followup.md).
 
 ## Institutional roster and training evidence
 
-Seven guides cover roster review and apply, workbook validation, and roster-backed workshop evidence. [Roster and training guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/55-company-administrator-institutional-roster-training.md).
+Seven guides cover roster review and apply, workbook validation, and roster-backed workshop evidence. [Roster and training guides](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/55-company-administrator-institutional-roster-training.md).
 
 ## Institutional workplan print
 
-Two guides show the saved current-year and future-year quantitative print flows. [Print walkthroughs](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/54-company-administrator-institutional-workplan-print.md).
+Two guides show the saved current-year and future-year quantitative print flows. [Print walkthroughs](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/54-company-administrator-institutional-workplan-print.md).
 
 ## Institutional workplan registers
 
-Ten guides show field intervention recording and corrections, monthly and quarterly report submissions, and workshop designations. [Register walkthroughs](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/53-company-administrator-institutional-workplan-registers.md).
+Ten guides show field intervention recording and corrections, monthly and quarterly report submissions, and workshop designations. [Register walkthroughs](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/53-company-administrator-institutional-workplan-registers.md).
 
 ## Institutional workplan targets
 
-Six guides cover annual deliverables, saving targets, saved preview, refresh choices, clearing a target and year or brand selection. [Institutional workplan walkthrough](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/52-company-administrator-institutional-workplan.md).
+Six guides cover annual deliverables, saving targets, saved preview, refresh choices, clearing a target and year or brand selection. [Institutional workplan walkthrough](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/52-company-administrator-institutional-workplan.md).
 
 ## Neurologist, Lifestyle medicine, and Institutional counselor identity
 
-The [Neurologist, Lifestyle medicine, and Institutional counselor identity guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/01-getting-started-and-mfa.md#checked-neurologist-lifestyle-medicine-and-institutional-counselor-identity-paths) cover their independently checked schedule destinations and passkey controls.
+The [Neurologist, Lifestyle medicine, and Institutional counselor identity guides](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/01-getting-started-and-mfa.md#checked-neurologist-lifestyle-medicine-and-institutional-counselor-identity-paths) cover their independently checked schedule destinations and passkey controls.
 
 ## Psychologist, Psychotherapist, and Psychiatrist identity
 
-The [Psychologist, Psychotherapist, and Psychiatrist guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/01-getting-started-and-mfa.md#checked-psychologist-psychotherapist-and-psychiatrist-identity-paths) show the verified destinations and passkey controls for three independent synthetic accounts.
+The [Psychologist, Psychotherapist, and Psychiatrist guides](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/01-getting-started-and-mfa.md#checked-psychologist-psychotherapist-and-psychiatrist-identity-paths) show the verified destinations and passkey controls for three independent synthetic accounts.
 
 ## Medical acupuncturist and dietitian identity
 
-The [Medical acupuncturist and dietitian identity guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/01-getting-started-and-mfa.md#checked-medical-acupuncturist-and-dietitian-identity-paths) show the actual prompts and outcomes for each verified specialty.
+The [Medical acupuncturist and dietitian identity guides](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/01-getting-started-and-mfa.md#checked-medical-acupuncturist-and-dietitian-identity-paths) show the actual prompts and outcomes for each verified specialty.
 
 ## Case manager identity
 
-Five [Case manager identity guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/01-getting-started-and-mfa.md#checked-case-manager-identity-paths) cover native setup, sign-in verification, passkey review, identity recheck and virtual registration.
+Five [Case manager identity guides](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/01-getting-started-and-mfa.md#checked-case-manager-identity-paths) cover native setup, sign-in verification, passkey review, identity recheck and virtual registration.
 
 ## Coach and Counselor identity
 
-Eight [Coach and Counselor identity guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/01-getting-started-and-mfa.md#checked-coach-and-counselor-identity-paths) cover passkey review, registration and the two generic authenticator redirects for the tested brand-scoped accounts.
+Eight [Coach and Counselor identity guides](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/01-getting-started-and-mfa.md#checked-coach-and-counselor-identity-paths) cover passkey review, registration and the two generic authenticator redirects for the tested brand-scoped accounts.
 
 ## Professional consultation queue
 
-Five [professional consultation queue guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-consultation-queue-review) show ended and upcoming appointments for independently verified synthetic accounts.
+Five [professional consultation queue guides](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/03-clinical-workflows-and-prescribing.md#checked-consultation-queue-review) show ended and upcoming appointments for independently verified synthetic accounts.
 
-Additional [professional consultation queue guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-consultation-queue-review) show the ended and upcoming visit states for each new role.
+Additional [professional consultation queue guides](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/03-clinical-workflows-and-prescribing.md#checked-consultation-queue-review) show the ended and upcoming visit states for each new role.
 
-The [specialty consultation queue guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-specialty-consultation-queue-states) show three unsigned-chart cases and a verified empty Lifestyle medicine queue.
+The [specialty consultation queue guides](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/03-clinical-workflows-and-prescribing.md#checked-specialty-consultation-queue-states) show three unsigned-chart cases and a verified empty Lifestyle medicine queue.
 
-The [sponsored encounter guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-sponsored-encounter-actions) show staff benefit review and the assigned Psychotherapist concern category on the same synthetic no-show.
+The [sponsored encounter guides](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/03-clinical-workflows-and-prescribing.md#checked-sponsored-encounter-actions) show staff benefit review and the assigned Psychotherapist concern category on the same synthetic no-show.
 
-The [Lifestyle medicine schedule and encounter comparison](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-lifestyle-schedule-and-encounter-lookup) shows an upcoming confirmed visit, the empty review queue and the direct-link message.
+The [Lifestyle medicine schedule and encounter comparison](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/03-clinical-workflows-and-prescribing.md#checked-lifestyle-schedule-and-encounter-lookup) shows an upcoming confirmed visit, the empty review queue and the direct-link message.
 
-The [guided MSE narrative guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-guided-mse-narrative-review) show review and clear for three eligible roles and the preview-only message for Coach and Counselor.
+The [guided MSE narrative guides](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/03-clinical-workflows-and-prescribing.md#checked-guided-mse-narrative-review) show review and clear for three eligible roles and the preview-only message for Coach and Counselor.
 
-The [Institutional and Lifestyle MSE context guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-institutional-and-lifestyle-mse-contexts) show the brand preview and the separate notes access gap.
+The [Institutional and Lifestyle MSE context guides](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/03-clinical-workflows-and-prescribing.md#checked-institutional-and-lifestyle-mse-contexts) show the brand preview and the separate notes access gap.
 
-Two [appointment certificate guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-appointment-certificate-draft) show the served prerequisite and the saved, unsigned revision for the supervised Psychotherapist.
+Two [appointment certificate guides](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/03-clinical-workflows-and-prescribing.md#checked-appointment-certificate-draft) show the served prerequisite and the saved, unsigned revision for the supervised Psychotherapist.
 
-The [role-specific appointment certificate guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-certificate-availability-without-supervisor-co-sign) show the checked certificate scope for Psychologist and Psychiatrist.
+The [role-specific appointment certificate guides](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/03-clinical-workflows-and-prescribing.md#checked-certificate-availability-without-supervisor-co-sign) show the checked certificate scope for Psychologist and Psychiatrist.
 
-The [assessment score change guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-assessment-score-change-report) show the reviewed-assignment prerequisite and a privacy-withheld report in a closed Manila month.
+The [assessment score change guides](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/03-clinical-workflows-and-prescribing.md#checked-assessment-score-change-report) show the reviewed-assignment prerequisite and a privacy-withheld report in a closed Manila month.
 
-The [additional role guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-assessment-score-report-in-additional-roles) show the same report eligibility and privacy-withheld result for Counselor, Coach, and Institutional counselor.
+The [additional role guides](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/03-clinical-workflows-and-prescribing.md#checked-assessment-score-report-in-additional-roles) show the same report eligibility and privacy-withheld result for Counselor, Coach, and Institutional counselor.
 
-The [specialty report availability guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-specialty-assignment-report-availability) show the open review workspace and unavailable report for four exact specialty scopes.
+The [specialty report availability guides](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/03-clinical-workflows-and-prescribing.md#checked-specialty-assignment-report-availability) show the open review workspace and unavailable report for four exact specialty scopes.
 
-The [couples session chart guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-couples-session-chart-and-addenda) show access prerequisites, signing and the separate participant addenda.
+The [couples session chart guides](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/03-clinical-workflows-and-prescribing.md#checked-couples-session-chart-and-addenda) show access prerequisites, signing and the separate participant addenda.
 
-The [couples chart signing readiness guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-couples-chart-signing-refusal) cover the care prerequisite and the refused signature in three exact native roles.
+The [couples chart signing readiness guides](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/03-clinical-workflows-and-prescribing.md#checked-couples-chart-signing-refusal) cover the care prerequisite and the refused signature in three exact native roles.
 
-The [note access request queue guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-empty-note-access-requests) show the empty review queue and the stated reviewer and expiry rules.
+The [note access request queue guides](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/03-clinical-workflows-and-prescribing.md#checked-empty-note-access-requests) show the empty review queue and the stated reviewer and expiry rules.
 
-The [note access decision guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-note-access-request-decisions) show the requester and author paths and the separate approval, denial and expiry effects.
+The [note access decision guides](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/03-clinical-workflows-and-prescribing.md#checked-note-access-request-decisions) show the requester and author paths and the separate approval, denial and expiry effects.
 
-The [professional worklist guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-professional-worklist-states) cover the empty or unavailable states seen in ten exact professional roles.
+The [professional worklist guides](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/03-clinical-workflows-and-prescribing.md#checked-professional-worklist-states) cover the empty or unavailable states seen in ten exact professional roles.
 
-The [company administrator guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/11-configurations-and-reference.md#checked-company-administrator-review-paths) cover operational review screens, timer scope and consultation follow-up reporting with synthetic GCP evidence.
+The [company administrator guides](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/11-configurations-and-reference.md#checked-company-administrator-review-paths) cover operational review screens, timer scope and consultation follow-up reporting with synthetic GCP evidence.
 
-The [Company administrator configuration entry guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/11-configurations-and-reference.md#checked-company-administrator-configuration-front-doors) cover settings, scoped selection and read-only outcomes.
+The [Company administrator configuration entry guides](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/11-configurations-and-reference.md#checked-company-administrator-configuration-front-doors) cover settings, scoped selection and read-only outcomes.
 
-The [Company administrator settings actions](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/11-configurations-and-reference.md#checked-company-administrator-settings-actions) add verified scope recovery, policy saves, order-set opening and statutory invoice review.
+The [Company administrator settings actions](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/11-configurations-and-reference.md#checked-company-administrator-settings-actions) add verified scope recovery, policy saves, order-set opening and statutory invoice review.
 
-The [Company administrator reporting guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/06-reporting-and-analytics-guide.md#checked-company-administrator-report-workflows) cover report scope, loading results and correcting default month filters.
+The [Company administrator reporting guides](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/06-reporting-and-analytics-guide.md#checked-company-administrator-report-workflows) cover report scope, loading results and correcting default month filters.
 
-The [operations reports and Report Studio guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/06-reporting-and-analytics-guide.md#checked-operations-reports-and-report-studio) cover scoped report runs, recipe saves and preview states.
+The [operations reports and Report Studio guides](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/06-reporting-and-analytics-guide.md#checked-operations-reports-and-report-studio) cover scoped report runs, recipe saves and preview states.
 
-The [institutional workplan report guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/06-reporting-and-analytics-guide.md#checked-institutional-workplan-reports) show authorized scope, report periods and the small-cohort privacy outcome.
+The [institutional workplan report guides](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/06-reporting-and-analytics-guide.md#checked-institutional-workplan-reports) show authorized scope, report periods and the small-cohort privacy outcome.
 
-The [Report Studio download guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/06-reporting-and-analytics-guide.md#checked-report-studio-downloads) cover CSV, Excel, PDF and PowerPoint output from the saved preview.
+The [Report Studio download guides](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/06-reporting-and-analytics-guide.md#checked-report-studio-downloads) cover CSV, Excel, PDF and PowerPoint output from the saved preview.
 
-The [HMO LOA confirmation report guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/06-reporting-and-analytics-guide.md#checked-hmo-loa-confirmation-report-paths) cover contract availability, date correction and privacy-withheld results.
+The [HMO LOA confirmation report guides](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/06-reporting-and-analytics-guide.md#checked-hmo-loa-confirmation-report-paths) cover contract availability, date correction and privacy-withheld results.
 
-The [assigned-client disclosure and follow-up guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-assigned-client-disclosure-and-follow-up) show client scope, tracking-only saves and when review remains unassigned.
+The [assigned-client disclosure and follow-up guides](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/03-clinical-workflows-and-prescribing.md#checked-assigned-client-disclosure-and-follow-up) show client scope, tracking-only saves and when review remains unassigned.
 
-The [care pathway draft and review guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/11-configurations-and-reference.md#checked-care-pathway-draft-and-review) cover authoring, separate review requirements and a sample match.
+The [care pathway draft and review guides](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/11-configurations-and-reference.md#checked-care-pathway-draft-and-review) cover authoring, separate review requirements and a sample match.
 
-The [specialty follow-up availability guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-specialty-disclosure-and-follow-up-availability) show the boundary after a confirmed specialty booking.
+The [specialty follow-up availability guides](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/03-clinical-workflows-and-prescribing.md#checked-specialty-disclosure-and-follow-up-availability) show the boundary after a confirmed specialty booking.
 
-The [clinical review acceptance and participation guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-clinical-review-acceptance-and-participation) cover the two actions for six independently checked roles.
+The [clinical review acceptance and participation guides](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/03-clinical-workflows-and-prescribing.md#checked-clinical-review-acceptance-and-participation) cover the two actions for six independently checked roles.
 
-The [participation outcomes and recovery guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-participation-variants-and-required-context) show three additional outcomes and the required context step for six roles.
+The [participation outcomes and recovery guides](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/03-clinical-workflows-and-prescribing.md#checked-participation-variants-and-required-context) show three additional outcomes and the required context step for six roles.
 
-The [Short HMO intake guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/11-configurations-and-reference.md#checked-short-hmo-intake-draft-and-publication) cover draft retention, publication and missing confirmation.
+The [Short HMO intake guides](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/11-configurations-and-reference.md#checked-short-hmo-intake-draft-and-publication) cover draft retention, publication and missing confirmation.
 
-The [intake type guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/11-configurations-and-reference.md#checked-other-intake-types-and-question-recovery) cover Full intake, Returning client check-in, Teen intake and missing-question recovery.
+The [intake type guides](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/11-configurations-and-reference.md#checked-other-intake-types-and-question-recovery) cover Full intake, Returning client check-in, Teen intake and missing-question recovery.
 
-The [R21 reportable and suppressed results](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/06-reporting-and-analytics-guide.md#checked-r21-reportable-and-suppressed-results) show a synthetic reintegration count with four suppressed hardship milestone counts.
+The [R21 reportable and suppressed results](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/06-reporting-and-analytics-guide.md#checked-r21-reportable-and-suppressed-results) show a synthetic reintegration count with four suppressed hardship milestone counts.
 
-The [Clinical history disclosure guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-disclosure-and-participation-from-clinical-history) show the embedded entry, concern and participation outcomes across six roles.
+The [Clinical history disclosure guides](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/03-clinical-workflows-and-prescribing.md#checked-disclosure-and-participation-from-clinical-history) show the embedded entry, concern and participation outcomes across six roles.
 
-The [care pathway lifecycle guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/11-configurations-and-reference.md#checked-care-pathway-approval-publication-and-retirement) cover independent approval, publication, retirement and the related sample results.
+The [care pathway lifecycle guides](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/11-configurations-and-reference.md#checked-care-pathway-approval-publication-and-retirement) cover independent approval, publication, retirement and the related sample results.
 
-The [sponsor program and paid equivalent guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/11-configurations-and-reference.md#checked-sponsor-program-and-paid-equivalent) cover saved terms, matching and the unmatched result.
+The [sponsor program and paid equivalent guides](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/11-configurations-and-reference.md#checked-sponsor-program-and-paid-equivalent) cover saved terms, matching and the unmatched result.
 
-The [session note draft guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-starting-and-revising-session-note-drafts) show where six professional roles start a new draft, edit it and check the revised version.
+The [session note draft guides](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/03-clinical-workflows-and-prescribing.md#checked-starting-and-revising-session-note-drafts) show where six professional roles start a new draft, edit it and check the revised version.
 
-The [sponsor period and fallback guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/11-configurations-and-reference.md#checked-sponsor-periods-and-exhausted-balance-settings) show four settings retained after reopening the program.
+The [sponsor period and fallback guides](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/11-configurations-and-reference.md#checked-sponsor-periods-and-exhausted-balance-settings) show four settings retained after reopening the program.
 
-The [appointment signing guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-appointment-signing-without-recent-mfa) show the blocked signing messages and unchanged records after reload.
+The [appointment signing guides](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/03-clinical-workflows-and-prescribing.md#checked-appointment-signing-without-recent-mfa) show the blocked signing messages and unchanged records after reload.
 
-The [Clinical history document draft and MSE guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-unsigned-document-drafts-and-mse-entry) show saved unsigned drafts and where to find the visit’s MSE entry.
+The [Clinical history document draft and MSE guides](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/03-clinical-workflows-and-prescribing.md#checked-unsigned-document-drafts-and-mse-entry) show saved unsigned drafts and where to find the visit’s MSE entry.
 
-The [signed appointment workflows](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-signed-monitoring-and-lifestyle-plans) show saved monitoring observations, external-form scores and shared lifestyle revisions.
+The [signed appointment workflows](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/03-clinical-workflows-and-prescribing.md#checked-signed-monitoring-and-lifestyle-plans) show saved monitoring observations, external-form scores and shared lifestyle revisions.
 
-The [certificate verification findings](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md#f-137) include the withdrawal labels and the request form fields.
+The [certificate verification findings](https://github.com/mykelu/mh-clinic-docs/blob/main/PROCESS_FINDINGS.md#f-137) include the withdrawal labels and the request form fields.
 
-The [certificate verification guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-certificate-verification-permission-and-link-status) show the issuer, adult client and external verifier steps.
+The [certificate verification guides](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/03-clinical-workflows-and-prescribing.md#checked-certificate-verification-permission-and-link-status) show the issuer, adult client and external verifier steps.
 
-The [certificate link expiry guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-certificate-link-expiry-and-unrecognized-links) show the outcomes of expired and unrecognized links.
+The [certificate link expiry guides](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/03-clinical-workflows-and-prescribing.md#checked-certificate-link-expiry-and-unrecognized-links) show the outcomes of expired and unrecognized links.
 
-The [prescription review and medication status section](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-prescription-review-and-medication-status) explains the signing requirement.
+The [prescription review and medication status section](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/03-clinical-workflows-and-prescribing.md#checked-prescription-review-and-medication-status) explains the signing requirement.
 
-The [issued prescription access guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-issued-prescription-and-medication-reconciliation-access) show the separate print and reconciliation checks for each role.
+The [issued prescription access guides](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/03-clinical-workflows-and-prescribing.md#checked-issued-prescription-and-medication-reconciliation-access) show the separate print and reconciliation checks for each role.
 
-The [specialty prescription access guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-prescription-access-after-an-assigned-specialty-visit) show what four specialty roles could see after an assigned visit and how to ask the care team for help.
+The [specialty prescription access guides](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/03-clinical-workflows-and-prescribing.md#checked-prescription-access-after-an-assigned-specialty-visit) show what four specialty roles could see after an assigned visit and how to ask the care team for help.
 
-The [certificate verification access guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-certificate-verification-access-for-assigned-professionals) show which assigned clinicians could open the issued print view and why verification goes through the issuer.
+The [certificate verification access guides](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/03-clinical-workflows-and-prescribing.md#checked-certificate-verification-access-for-assigned-professionals) show which assigned clinicians could open the issued print view and why verification goes through the issuer.
 
-The [independent certificate issuance guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-independent-certificate-issuance-and-verification) show how Psychologist and Psychiatrist accounts issued a certificate and published a verification link after adult client permission.
+The [independent certificate issuance guides](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/03-clinical-workflows-and-prescribing.md#checked-independent-certificate-issuance-and-verification) show how Psychologist and Psychiatrist accounts issued a certificate and published a verification link after adult client permission.
 
-The [Counselor and Coach certificate guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-counselor-and-coach-appointment-certificate-paths) show when the appointment draft is available and where signing asks for MFA enrollment.
+The [Counselor and Coach certificate guides](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/03-clinical-workflows-and-prescribing.md#checked-counselor-and-coach-appointment-certificate-paths) show when the appointment draft is available and where signing asks for MFA enrollment.
 
-The [Company administrator setup guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/11-configurations-and-reference.md#checked-company-administrator-setup-and-access) show where to find configuration screens and describe the separate training and preview access requirements.
+The [Company administrator setup guides](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/11-configurations-and-reference.md#checked-company-administrator-setup-and-access) show where to find configuration screens and describe the separate training and preview access requirements.
 
-The [institutional calendar import guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/05-ihc-and-case-management.md#checked-institutional-calendar-import) show how to preview, correct a reference, review unresolved events and apply exact appointment matches.
+The [institutional calendar import guides](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/05-ihc-and-case-management.md#checked-institutional-calendar-import) show how to preview, correct a reference, review unresolved events and apply exact appointment matches.
 
-The [IHC Today and walk-in desk guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/05-ihc-and-case-management.md#checked-ihc-today-and-walk-in-desk) show the assigned counselor’s calendar and the coordinator’s brand-scoped client search.
+The [IHC Today and walk-in desk guides](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/05-ihc-and-case-management.md#checked-ihc-today-and-walk-in-desk) show the assigned counselor’s calendar and the coordinator’s brand-scoped client search.
 
-The [institutional session note guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/05-ihc-and-case-management.md#checked-institutional-session-note-drafts) show the assigned counselor’s draft saves, SOAP and 5Ps switching, and ethics fields.
+The [institutional session note guides](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/05-ihc-and-case-management.md#checked-institutional-session-note-drafts) show the assigned counselor’s draft saves, SOAP and 5Ps switching, and ethics fields.
 
-The [specialty assessment review guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/04-assessments-and-specialty-tracks.md#checked-specialty-assessment-draft-availability) show the checked review workspace and where draft approval controls are absent.
+The [specialty assessment review guides](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/04-assessments-and-specialty-tracks.md#checked-specialty-assessment-draft-availability) show the checked review workspace and where draft approval controls are absent.
 
-The [professional invitation guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/01-getting-started-and-mfa.md#checked-professional-invitations-and-brand-activation) show the invited-account entry, exact brand activation, and planned role details.
+The [professional invitation guides](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/01-getting-started-and-mfa.md#checked-professional-invitations-and-brand-activation) show the invited-account entry, exact brand activation, and planned role details.
 
-The [sponsored encounter guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-sponsored-encounter-actions) show the presenting concern and the separate staff benefit decision.
+The [sponsored encounter guides](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/03-clinical-workflows-and-prescribing.md#checked-sponsored-encounter-actions) show the presenting concern and the separate staff benefit decision.
 
-The [assessment portability guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/04-assessments-and-specialty-tracks.md#checked-portability-controls-for-reviewed-assessments) show clinical history access in accounts without portability controls.
+The [assessment portability guides](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/04-assessments-and-specialty-tracks.md#checked-portability-controls-for-reviewed-assessments) show clinical history access in accounts without portability controls.
 
-The [sponsored specialty chart guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-specialty-charts-for-confirmed-sponsored-visits) show the correct chart entry for each checked specialty.
+The [sponsored specialty chart guides](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/03-clinical-workflows-and-prescribing.md#checked-specialty-charts-for-confirmed-sponsored-visits) show the correct chart entry for each checked specialty.
 
-The [adult appointment intake guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/02-scheduling-and-hmo-operations.md#checked-appointment-intake-for-an-adult-client) show how the checked client found and submitted the assigned form.
+The [adult appointment intake guides](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/02-scheduling-and-hmo-operations.md#checked-appointment-intake-for-an-adult-client) show how the checked client found and submitted the assigned form.
 
-The [appointment preparation guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/05-ihc-and-case-management.md#checked-preparation-for-an-institutional-appointment) show the client controls and counselor readback. The [guardian access guide](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/09-client-patient-and-guardian.md#checked-guardian-enrollment-and-portal-access) shows the portal after staff review.
+The [appointment preparation guides](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/05-ihc-and-case-management.md#checked-preparation-for-an-institutional-appointment) show the client controls and counselor readback. The [guardian access guide](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/09-client-patient-and-guardian.md#checked-guardian-enrollment-and-portal-access) shows the portal after staff review.
 
-The [guardian feature guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/09-client-patient-and-guardian.md#checked-access-to-specific-features-in-the-guardian-portal) show what a guardian sees and how to ask the clinic for help. The [administrator guide](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/11-configurations-and-reference.md#checked-guardian-role-in-administration) shows the Staff-assisted status.
+The [guardian feature guides](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/09-client-patient-and-guardian.md#checked-access-to-specific-features-in-the-guardian-portal) show what a guardian sees and how to ask the clinic for help. The [administrator guide](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/11-configurations-and-reference.md#checked-guardian-role-in-administration) shows the Staff-assisted status.
 
-The [front desk guide](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/02-front-desk-coordinator.md#checked-guardian-enrollment-for-the-front-desk) covers the held-case handoff. The [reviewer guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/01-getting-started-and-mfa.md#checked-authority-linking-and-consent-for-a-guardian-case) show authority, linking and consent as separate steps.
+The [front desk guide](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/02-front-desk-coordinator.md#checked-guardian-enrollment-for-the-front-desk) covers the held-case handoff. The [reviewer guides](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/01-getting-started-and-mfa.md#checked-authority-linking-and-consent-for-a-guardian-case) show authority, linking and consent as separate steps.
 
-The [specialty group chart guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-specialty-group-chart-and-care-assignment-availability) show chart and ongoing care availability. The [Coach guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-couples-chart-signing-refusal) show the served prerequisite and signature refusal.
+The [specialty group chart guides](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/03-clinical-workflows-and-prescribing.md#checked-specialty-group-chart-and-care-assignment-availability) show chart and ongoing care availability. The [Coach guides](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/03-clinical-workflows-and-prescribing.md#checked-couples-chart-signing-refusal) show the served prerequisite and signature refusal.
 
-The [institutional couples appointment guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/05-ihc-and-case-management.md#checked-institutional-couples-chart-and-roster) show the roster, chart prerequisites and individual addenda.
+The [institutional couples appointment guides](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/05-ihc-and-case-management.md#checked-institutional-couples-chart-and-roster) show the roster, chart prerequisites and individual addenda.
 
-The [coordinator workspace guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/02-front-desk-coordinator.md#checked-coordinator-workspaces-and-reference-limits) show the available pages and checked access limits. The [waitlist guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/02-scheduling-and-hmo-operations.md#checked-waitlist-preferences-offers-and-confirmation) show the separate offer, request and confirmation steps.
+The [coordinator workspace guides](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/02-front-desk-coordinator.md#checked-coordinator-workspaces-and-reference-limits) show the available pages and checked access limits. The [waitlist guides](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/02-scheduling-and-hmo-operations.md#checked-waitlist-preferences-offers-and-confirmation) show the separate offer, request and confirmation steps.
 
-The [linked adult booking guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/09-client-patient-and-guardian.md#checked-booking-decisions-in-the-linked-adult-portal) show how to decline the booking conditions and check availability again. The [linked adult resource guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/09-client-patient-and-guardian.md#checked-resources-in-the-linked-adult-portal) show the checked empty and initial states.
+The [linked adult booking guides](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/09-client-patient-and-guardian.md#checked-booking-decisions-in-the-linked-adult-portal) show how to decline the booking conditions and check availability again. The [linked adult resource guides](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/09-client-patient-and-guardian.md#checked-resources-in-the-linked-adult-portal) show the checked empty and initial states.
 
-The [adult service catalog guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/09-client-patient-and-guardian.md#checked-service-catalog-and-available-times) cover the service handoff and the empty catalog. The [clinical administrator guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/01-company-and-branch-administrator.md#checked-clinical-administration-and-consult-reasons) show the checked tasks and role boundaries.
+The [adult service catalog guides](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/09-client-patient-and-guardian.md#checked-service-catalog-and-available-times) cover the service handoff and the empty catalog. The [clinical administrator guides](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/01-company-and-branch-administrator.md#checked-clinical-administration-and-consult-reasons) show the checked tasks and role boundaries.
 
-The [linked adult institutional feedback guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/09-client-patient-and-guardian.md#checked-institutional-post-session-feedback) show the empty list and a submitted rating for the selected served visit. The [record request and download guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/09-client-patient-and-guardian.md#checked-request-and-download-clinic-records) and [administrator guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/01-company-and-branch-administrator.md#checked-professional-age-ranges-and-record-exports) show the separate paths. The [specialty clinical records guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/06-specialty-clinicians-neuro-rnd-cma.md#checked-specialty-clinical-record-and-appointment-notes) show the separately verified role results.
+The [linked adult institutional feedback guides](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/09-client-patient-and-guardian.md#checked-institutional-post-session-feedback) show the empty list and a submitted rating for the selected served visit. The [record request and download guides](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/09-client-patient-and-guardian.md#checked-request-and-download-clinic-records) and [administrator guides](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/01-company-and-branch-administrator.md#checked-professional-age-ranges-and-record-exports) show the separate paths. The [specialty clinical records guides](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/06-specialty-clinicians-neuro-rnd-cma.md#checked-specialty-clinical-record-and-appointment-notes) show the separately verified role results.
 
-The [booking diagnostic guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/02-front-desk-coordinator.md#checked-booking-diagnostics-and-guardian-handoff) show the guardian handoff. The [administrator guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/01-company-and-branch-administrator.md#checked-booking-policy-dated-hours-and-biography) show the separate draft and dated publication actions. The [professional profile status guide](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/04-psychologist-and-psychometrician.md#checked-professional-biography-status) shows the clinician’s view.
+The [booking diagnostic guides](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/02-front-desk-coordinator.md#checked-booking-diagnostics-and-guardian-handoff) show the guardian handoff. The [administrator guides](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/01-company-and-branch-administrator.md#checked-booking-policy-dated-hours-and-biography) show the separate draft and dated publication actions. The [professional profile status guide](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/04-psychologist-and-psychometrician.md#checked-professional-biography-status) shows the clinician’s view.
 
-The checked paths include headache score instrument governance, neurological diagnostic orders, HMO referral and authorization, service booking channels. [HMO coordination guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/02-front-desk-coordinator.md#checked-hmo-referral-capture-and-held-slot-confirmation) · [Clinical configuration and booking policy guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/01-company-and-branch-administrator.md#checked-booking-channel-policy-and-clinical-governance) · [Neurology guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/06-specialty-clinicians-neuro-rnd-cma.md#checked-headache-score-governance-and-diagnostic-orders).
+The checked paths include headache score instrument governance, neurological diagnostic orders, HMO referral and authorization, service booking channels. [HMO coordination guides](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/02-front-desk-coordinator.md#checked-hmo-referral-capture-and-held-slot-confirmation) · [Clinical configuration and booking policy guides](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/01-company-and-branch-administrator.md#checked-booking-channel-policy-and-clinical-governance) · [Neurology guides](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/06-specialty-clinicians-neuro-rnd-cma.md#checked-headache-score-governance-and-diagnostic-orders).
 
-The checked guides show the role handoffs for formulary publication and event management. [Formulary preparation and corporate event guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/01-company-and-branch-administrator.md#checked-formulary-preparation-and-corporate-events) · [Statutory benefit evidence guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/02-front-desk-coordinator.md#checked-statutory-benefit-evidence-and-event-access) · [Psychiatric formulary guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/03-psychiatrist-and-prescriber.md#checked-formulary-review-and-publication) · [Specialty formulary availability guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/06-specialty-clinicians-neuro-rnd-cma.md#checked-formulary-availability).
+The checked guides show the role handoffs for formulary publication and event management. [Formulary preparation and corporate event guides](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/01-company-and-branch-administrator.md#checked-formulary-preparation-and-corporate-events) · [Statutory benefit evidence guides](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/02-front-desk-coordinator.md#checked-statutory-benefit-evidence-and-event-access) · [Psychiatric formulary guides](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/03-psychiatrist-and-prescriber.md#checked-formulary-review-and-publication) · [Specialty formulary availability guides](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/06-specialty-clinicians-neuro-rnd-cma.md#checked-formulary-availability).
 
-The checked guides show the exact evaluation report signature order and the clinic evidence and add-on workflows. [Psychological evaluation guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/04-psychologist-and-psychometrician.md#checked-evaluation-scores-drafts-and-signatures) · [Coordinator payment evidence guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/02-front-desk-coordinator.md#checked-appointment-payment-evidence-and-add-ons) · [Finance payment evidence guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/08-hmo-billing-and-finance-officer.md#checked-appointment-payment-evidence-and-add-ons).
+The checked guides show the exact evaluation report signature order and the clinic evidence and add-on workflows. [Psychological evaluation guides](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/04-psychologist-and-psychometrician.md#checked-evaluation-scores-drafts-and-signatures) · [Coordinator payment evidence guides](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/02-front-desk-coordinator.md#checked-appointment-payment-evidence-and-add-ons) · [Finance payment evidence guides](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/08-hmo-billing-and-finance-officer.md#checked-appointment-payment-evidence-and-add-ons).
 
-The checked guides cover instrument approval and retirement, the turnaround reporting restrictions, and both empty and confirmed appointment states. [Evaluation governance](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/04-psychologist-and-psychometrician.md#checked-instrument-governance-and-turnaround) · [Institutional counselor schedules](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/05-counselor-and-ihc-specialist.md#checked-professional-schedule-states) · [Findings F-221 through F-226](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md#f-221).
+The checked guides cover instrument approval and retirement, the turnaround reporting restrictions, and both empty and confirmed appointment states. [Evaluation governance](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/04-psychologist-and-psychometrician.md#checked-instrument-governance-and-turnaround) · [Institutional counselor schedules](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/05-counselor-and-ihc-specialist.md#checked-professional-schedule-states) · [Findings F-221 through F-226](https://github.com/mykelu/mh-clinic-docs/blob/main/PROCESS_FINDINGS.md#f-221).
 
-The checked guides show the case manager’s shared plan handoff and the separate staff and clinical views after a sponsored no-show. [Treating-role shared care plan guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/05-counselor-and-ihc-specialist.md#checked-professional-shared-care-plan-access) · [Specialty encounter guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/06-specialty-clinicians-neuro-rnd-cma.md#checked-sponsored-no-show-handoff) · [Findings F-227 through F-231](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md#f-227).
+The checked guides show the case manager’s shared plan handoff and the separate staff and clinical views after a sponsored no-show. [Treating-role shared care plan guides](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/05-counselor-and-ihc-specialist.md#checked-professional-shared-care-plan-access) · [Specialty encounter guides](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/06-specialty-clinicians-neuro-rnd-cma.md#checked-sponsored-no-show-handoff) · [Findings F-227 through F-231](https://github.com/mykelu/mh-clinic-docs/blob/main/PROCESS_FINDINGS.md#f-227).
 
-The checked guides show private supervision requests and separate feedback acknowledgement, along with verified monitoring, brand scoring readiness and lifestyle plan sharing. [Supervision guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/04-psychologist-and-psychometrician.md#checked-supervision-request-and-feedback) · [Monitoring guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/05-counselor-and-ihc-specialist.md#checked-appointment-monitoring-and-lifestyle-plans) · [Findings F-232 through F-236](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md#f-232).
+The checked guides show private supervision requests and separate feedback acknowledgement, along with verified monitoring, brand scoring readiness and lifestyle plan sharing. [Supervision guides](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/04-psychologist-and-psychometrician.md#checked-supervision-request-and-feedback) · [Monitoring guides](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/05-counselor-and-ihc-specialist.md#checked-appointment-monitoring-and-lifestyle-plans) · [Findings F-232 through F-236](https://github.com/mykelu/mh-clinic-docs/blob/main/PROCESS_FINDINGS.md#f-232).
 
-The referral guides show the author’s print entry and the client’s separate decision and confirmation. [Clinician referral guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/04-psychologist-and-psychometrician.md#checked-referral-consent-and-print) · [Client sharing decisions](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/09-client-patient-and-guardian.md#checked-referral-sharing-decisions) · [Findings F-237 through F-239](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md#f-237).
+The referral guides show the author’s print entry and the client’s separate decision and confirmation. [Clinician referral guides](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/04-psychologist-and-psychometrician.md#checked-referral-consent-and-print) · [Client sharing decisions](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/09-client-patient-and-guardian.md#checked-referral-sharing-decisions) · [Findings F-237 through F-239](https://github.com/mykelu/mh-clinic-docs/blob/main/PROCESS_FINDINGS.md#f-237).
 
-The checked couples guides show the served and verified-signature prerequisites and the separate individual-chart result. [Couples charts and addenda](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/05-counselor-and-ihc-specialist.md#checked-couples-chart-signature-and-addenda) · [Findings F-240 through F-241](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md#f-240).
+The checked couples guides show the served and verified-signature prerequisites and the separate individual-chart result. [Couples charts and addenda](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/05-counselor-and-ihc-specialist.md#checked-couples-chart-signature-and-addenda) · [Findings F-240 through F-241](https://github.com/mykelu/mh-clinic-docs/blob/main/PROCESS_FINDINGS.md#f-240).
 
-The institutional counselor guides show the visit snapshot, intake PDF status and protected code workflow. [Institutional counselor guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/05-counselor-and-ihc-specialist.md#checked-institutional-profile-intake-pdf-and-client-code) · [Findings F-242 through F-244](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md#f-242).
+The institutional counselor guides show the visit snapshot, intake PDF status and protected code workflow. [Institutional counselor guides](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/05-counselor-and-ihc-specialist.md#checked-institutional-profile-intake-pdf-and-client-code) · [Findings F-242 through F-244](https://github.com/mykelu/mh-clinic-docs/blob/main/PROCESS_FINDINGS.md#f-242).
 
-The certificate guides show successful issue and verification flows for the counselor and institutional counselor and the coach’s signing refusal on the checked draft. [Counselor and coach guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/05-counselor-and-ihc-specialist.md#checked-counselor-and-coach-certificate-outcomes) · [Findings F-245 and F-246](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md#f-245).
+The certificate guides show successful issue and verification flows for the counselor and institutional counselor and the coach’s signing refusal on the checked draft. [Counselor and coach guides](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/05-counselor-and-ihc-specialist.md#checked-counselor-and-coach-certificate-outcomes) · [Findings F-245 and F-246](https://github.com/mykelu/mh-clinic-docs/blob/main/PROCESS_FINDINGS.md#f-245).
 
-The controlled prescription guides compare the checked access messages, recording authority and retained history after a pause. [Controlled prescription authority guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/03-psychiatrist-and-prescriber.md#checked-controlled-prescription-authority-and-external-records) · [Findings F-247 through F-250](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md#f-247).
+The controlled prescription guides compare the checked access messages, recording authority and retained history after a pause. [Controlled prescription authority guides](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/03-psychiatrist-and-prescriber.md#checked-controlled-prescription-authority-and-external-records) · [Findings F-247 through F-250](https://github.com/mykelu/mh-clinic-docs/blob/main/PROCESS_FINDINGS.md#f-247).
 
-The clinical tracking guides show the appointment save result for six roles. The prescription review guides show the requirement in Clinical history for five roles. [Appointment tracking guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/manuals/03-clinical-workflows-and-prescribing.md#checked-appointment-safety-tracking) · [Findings F-251 through F-253](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md#f-251).
+The clinical tracking guides show the appointment save result for six roles. The prescription review guides show the requirement in Clinical history for five roles. [Appointment tracking guides](https://github.com/mykelu/mh-clinic-docs/blob/main/manuals/03-clinical-workflows-and-prescribing.md#checked-appointment-safety-tracking) · [Findings F-251 through F-253](https://github.com/mykelu/mh-clinic-docs/blob/main/PROCESS_FINDINGS.md#f-251).
 
-The client and visitor guides show sponsor benefit results, recorded check-ins, the unlinked guardian view and the separate public brand directory. [Client, guardian and visitor guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/09-client-patient-and-guardian.md#checked-sponsor-benefits-and-guardian-portal-access) · [Findings F-254 through F-261](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md#f-254).
+The client and visitor guides show sponsor benefit results, recorded check-ins, the unlinked guardian view and the separate public brand directory. [Client, guardian and visitor guides](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/09-client-patient-and-guardian.md#checked-sponsor-benefits-and-guardian-portal-access) · [Findings F-254 through F-261](https://github.com/mykelu/mh-clinic-docs/blob/main/PROCESS_FINDINGS.md#f-254).
 
-The latest guides cover signed issuer decisions and prescription encoding support, clinical follow-up reviewers, and unsigned coordinator drafts. [Company administrator guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/01-company-and-branch-administrator.md#checked-issuer-and-clinical-administration) · [Coordinator guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/02-front-desk-coordinator.md#checked-unsigned-prescription-drafts) · [Findings F-262 through F-265](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md#f-262).
+The latest guides cover signed issuer decisions and prescription encoding support, clinical follow-up reviewers, and unsigned coordinator drafts. [Company administrator guides](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/01-company-and-branch-administrator.md#checked-issuer-and-clinical-administration) · [Coordinator guides](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/02-front-desk-coordinator.md#checked-unsigned-prescription-drafts) · [Findings F-262 through F-265](https://github.com/mykelu/mh-clinic-docs/blob/main/PROCESS_FINDINGS.md#f-262).
 
-The administrator guides show brand setup publication, booking diagnostics and clinical completion correction, and reviewed contract previews, including Learning Hub visibility. [Company administrator guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/01-company-and-branch-administrator.md#checked-brand-publication-configuration-and-previews) · [Findings F-266 through F-270](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md#f-266).
+The administrator guides show brand setup publication, booking diagnostics and clinical completion correction, and reviewed contract previews, including Learning Hub visibility. [Company administrator guides](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/01-company-and-branch-administrator.md#checked-brand-publication-configuration-and-previews) · [Findings F-266 through F-270](https://github.com/mykelu/mh-clinic-docs/blob/main/PROCESS_FINDINGS.md#f-266).
 
-The checked guides cover unlinked guardian appointment access and coordinator payment and care scope, plus clinic team invitation intent. [Guardian guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/09-client-patient-and-guardian.md#checked-direct-appointment-access-for-an-unlinked-guardian) · [Findings F-271 through F-273](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md#f-271).
+The checked guides cover unlinked guardian appointment access and coordinator payment and care scope, plus clinic team invitation intent. [Guardian guides](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/09-client-patient-and-guardian.md#checked-direct-appointment-access-for-an-unlinked-guardian) · [Findings F-271 through F-273](https://github.com/mykelu/mh-clinic-docs/blob/main/PROCESS_FINDINGS.md#f-271).
 
-The latest checked guides cover institutional intake preparation, specialty reports, nutrition medication rule governance, and statutory sale evidence. [Specialty guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/06-specialty-clinicians-neuro-rnd-cma.md#checked-specialty-reports-and-nutrition-rule-scope) · [Findings F-274 through F-278](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md#f-274).
+The latest checked guides cover institutional intake preparation, specialty reports, nutrition medication rule governance, and statutory sale evidence. [Specialty guides](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/06-specialty-clinicians-neuro-rnd-cma.md#checked-specialty-reports-and-nutrition-rule-scope) · [Findings F-274 through F-278](https://github.com/mykelu/mh-clinic-docs/blob/main/PROCESS_FINDINGS.md#f-274).
 
-The latest checked guides cover administrator previews, responder setup, anonymous event attendance, and specialty report access, and released evaluation reports. [Specialty guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/06-specialty-clinicians-neuro-rnd-cma.md#checked-specialty-access-to-assessment-score-changes) · [Findings F-279 through F-285](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md#f-279).
+The latest checked guides cover administrator previews, responder setup, anonymous event attendance, and specialty report access, and released evaluation reports. [Specialty guides](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/06-specialty-clinicians-neuro-rnd-cma.md#checked-specialty-access-to-assessment-score-changes) · [Findings F-279 through F-285](https://github.com/mykelu/mh-clinic-docs/blob/main/PROCESS_FINDINGS.md#f-279).
 
-The latest checked guides cover published sponsor reports, scoped Clinic returns, and specialty certificate availability. [Sponsor report viewer](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/66-sponsor-report-viewer.md#checked-published-sponsor-reports) · [Findings F-286 through F-288](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md#f-286).
+The latest checked guides cover published sponsor reports, scoped Clinic returns, and specialty certificate availability. [Sponsor report viewer](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/66-sponsor-report-viewer.md#checked-published-sponsor-reports) · [Findings F-286 through F-288](https://github.com/mykelu/mh-clinic-docs/blob/main/PROCESS_FINDINGS.md#f-286).
 
-The latest checked guides cover brand-scoped client and group booking, institutional assessment access, HMO pricing and prepaid fee retries. [Coordinator booking guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/02-front-desk-coordinator.md#checked-client-and-participant-saves) · [Findings F-289 through F-294](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md#f-289).
+The latest checked guides cover brand-scoped client and group booking, institutional assessment access, HMO pricing and prepaid fee retries. [Coordinator booking guides](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/02-front-desk-coordinator.md#checked-client-and-participant-saves) · [Findings F-289 through F-294](https://github.com/mykelu/mh-clinic-docs/blob/main/PROCESS_FINDINGS.md#f-289).
 
-The latest checked guides cover guardian appointment handoffs, institutional counselor workflows, assessment ownership, safety designations and public verification. [Guardian handoff guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/09-client-patient-and-guardian.md#checked-guardian-appointment-and-verification-handoffs) · [Findings F-295 through F-303](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md#f-295).
+The latest checked guides cover guardian appointment handoffs, institutional counselor workflows, assessment ownership, safety designations and public verification. [Guardian handoff guides](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/09-client-patient-and-guardian.md#checked-guardian-appointment-and-verification-handoffs) · [Findings F-295 through F-303](https://github.com/mykelu/mh-clinic-docs/blob/main/PROCESS_FINDINGS.md#f-295).
 
-The latest checked guides cover institutional prescription print and medication reconciliation handoffs. [Institutional counselor guides](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/personas/05-counselor-and-ihc-specialist.md#checked-institutional-prescription-handoffs) · [Findings F-304 through F-304](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md#f-304).
+The latest checked guides cover institutional prescription print and medication reconciliation handoffs. [Institutional counselor guides](https://github.com/mykelu/mh-clinic-docs/blob/main/personas/05-counselor-and-ihc-specialist.md#checked-institutional-prescription-handoffs) · [Findings F-304 through F-304](https://github.com/mykelu/mh-clinic-docs/blob/main/PROCESS_FINDINGS.md#f-304).
 
 ## Process and capture findings
 
-Use the [findings register](https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/PROCESS_FINDINGS.md) for observed flow concerns, missing evidence, suggested engineering/solutions follow-up and current status. Its observation ledger covers every checked deck; pending candidates remain unverified.
+Use the [findings register](https://github.com/mykelu/mh-clinic-docs/blob/main/PROCESS_FINDINGS.md) for observed flow concerns, missing evidence, suggested engineering/solutions follow-up and current status. Its observation ledger covers every checked deck; pending candidates remain unverified.
 
 ---
 
