@@ -2,9 +2,14 @@
 
 > **Navigation:** [Home](Home) · [Getting Started](Getting-Started) · [Role Guides](Role-Guides) · [FAQ](FAQ) · [Glossary](Glossary)
 >
-> **Doc ID:** `MHD-WIK-19` · **Type:** Reference · **Audience:** Everyone · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-WIK-19` · **Type:** Reference · **Audience:** Everyone · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 Dates are in Philippine Time (PHT). Repository changes are in [CHANGELOG.md](https://github.com/mykelu/mh-clinic-docs/blob/main/CHANGELOG.md).
+
+## 6 December 2026
+
+- Upgraded exported slide framing for 800 ultra-wide banner captures and selectable banner copy (`F-003`, `F-112`), preserved `CRM`/`HMO` casing and Slide 6 action grammar (`F-005`), added Slide 5/gallery outcome evidence notes across 18 sampled captures (`EGM-05`), and added direct cross-role continuation links across 15 Bookkeeper ↔ Finance approver and CRM ↔ Accounting decks (`EGM-09`).
+- Grouped all 261 flat Q&As in [FAQ.md](https://github.com/mykelu/mh-clinic-docs/blob/main/FAQ.md) under 9 role/domain headings (`EGM-12`).
 
 ## 5 December 2026
 

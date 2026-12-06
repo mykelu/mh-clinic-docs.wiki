@@ -2,7 +2,7 @@
 
 > **Navigation:** [Home](Home) · [Getting Started](Getting-Started) · [Role Guides](Role-Guides) · [FAQ](FAQ)
 >
-> **Doc ID:** `MHD-WIK-20` · **Type:** Reference · **Audience:** Everyone · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-WIK-20` · **Type:** Reference · **Audience:** Everyone · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 The checked guides below are on `main`. Use the [short deck library](https://github.com/mykelu/mh-clinic-docs/blob/main/decks/04-persona-feature-library.md) when you want one persona, one task and one outcome. Exported guides have Markdown, a browser presentation, a printable PDF and an editable PowerPoint file.
 
@@ -12,7 +12,7 @@ For the library findings and release checks, open the [Elephant-Goldfish review]
 
 1. Open the [library and format links](https://github.com/mykelu/mh-clinic-docs/blob/main/decks/04-persona-feature-library.md).
 2. Start with Clinic, Accounting or CRM. Choose the role or grant shown in that application, then find the task and outcome. Your assignment and permissions still apply.
-3. Read the expected result before continuing to another task.
+3. Read the expected result (and Slide 5 evidence scope note, plus Slide 6 cross-role continuations where applicable) before continuing to another task.
 
 To use the HTML library offline, download and extract the repository, then open `decks/persona-features/index.html`. Keep the extracted folders together so screenshots load.
 
